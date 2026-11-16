@@ -232,7 +232,7 @@ impl App {
             pending: HashSet::new(),
             req_tx,
             built_rx,
-            keys: HashSet::new(),
+            keys: if has_flag("--autowalk") { [KeyCode::KeyW].into_iter().collect() } else { HashSet::new() },
             yaw: 0.0,
             pitch: 16.7_f32.to_radians(),
             radius: (10.0f32 * 10.0 + 30.0 * 30.0).sqrt(),
@@ -548,7 +548,7 @@ impl App {
 
     /// Billboard quad (6 vertices) for the player sprite, or None when assets are missing.
     fn build_player_sprite(&mut self, cam_yaw: f32) -> Option<wgpu::Buffer> {
-        if !has_flag("--sprite") { return None; }
+        if has_flag("--box") { return None; }
         let gfx = self.gfx.as_ref()?;
         gfx.char_atlas.as_ref()?;
         let verts = player_sprite_verts(self.assets.as_ref()?, &self.player, self.facing, cam_yaw, self.anim_time, self.air_time)?;
@@ -966,7 +966,7 @@ fn build_tree_gfx(device: &wgpu::Device, queue: &wgpu::Queue, format: wgpu::Text
             depth_write_enabled: Some(true),
             depth_compare: Some(wgpu::CompareFunction::Less),
             stencil: Default::default(),
-            bias: Default::default(),
+            bias: wgpu::DepthBiasState { constant: -4, slope_scale: -1.0, clamp: 0.0 },
         }),
         multisample: Default::default(),
         multiview_mask: None,

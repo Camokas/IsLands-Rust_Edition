@@ -69,10 +69,13 @@ fn to_local(r: &SpriteRenderer, v: [f32; 2]) -> [f32; 3] {
     p.to_array()
 }
 
-fn local_mesh(r: &SpriteRenderer) -> LocalMesh {
+/// Layer offset along the sprite normal (towards the viewer, -Z), so the top sprite is drawn in front of the main one.
+pub const LAYER_OFFSET: f32 = 0.01;
+
+fn local_mesh(r: &SpriteRenderer, layer: u32) -> LocalMesh {
     LocalMesh {
         texture: texture_key(&r.texture),
-        verts: r.vertices.iter().map(|&v| to_local(r, v)).collect(),
+        verts: r.vertices.iter().map(|&v| { let mut p = to_local(r, v); p[2] -= LAYER_OFFSET * layer as f32; p }).collect(),
         // Unity uv origin is bottom-left; the exported image has its origin at the top-left
         uvs: r.uv.iter().map(|uv| [uv[0], 1.0 - uv[1]]).collect(),
         tris: r.triangles.clone(),
@@ -96,9 +99,9 @@ pub fn load_visuals(json: &str) -> HashMap<String, Vec<LocalMesh>> {
     let f: File = serde_json::from_str(json).expect("trees_visual.json");
     let mut out = HashMap::new();
     for p in f.protos {
-        let mut meshes = vec![local_mesh(&p.main)];
+        let mut meshes = vec![local_mesh(&p.main, 0)];
         if let Some(top) = &p.top {
-            meshes.push(local_mesh(top));
+            meshes.push(local_mesh(top, 1));
         }
         out.insert(p.id, meshes);
     }
