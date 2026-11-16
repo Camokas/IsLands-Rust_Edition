@@ -18,8 +18,9 @@ struct VIn {
 struct VOut {
     @builtin(position) clip: vec4<f32>,
     @location(0) uv: vec2<f32>,
-    @location(1) tile: vec2<f32>,
-    @location(2) face: f32,
+    // tile and face are per-quad integers: flat, so no interpolated value can truncate to a neighbouring tile
+    @location(1) @interpolate(flat) tile: vec2<f32>,
+    @location(2) @interpolate(flat) face: f32,
     @location(3) world: vec3<f32>,
 };
 
@@ -50,13 +51,13 @@ fn fs_main(i: VOut) -> @location(0) vec4<f32> {
     let f = fract(i.uv);
     let px = min(i32(f.x * 16.0), 15);
     let py = min(i32(f.y * 16.0), 15);
-    let tx = i32(i.tile.x) * 16 + px;
-    let ty_unity = i32(i.tile.y) * 16 + py;
+    let tx = i32(round(i.tile.x)) * 16 + px;
+    let ty_unity = i32(round(i.tile.y)) * 16 + py;
     let ty = 1023 - ty_unity; // Unity atlas rows count from the bottom
     let tex = textureLoad(atlas, vec2<i32>(tx, ty), 0);
     if (tex.a < 0.5) { discard; }
 
-    let n = face_normal(i32(i.face + 0.5));
+    let n = face_normal(i32(round(i.face)));
     let diffuse = max(dot(n, normalize(g.sun_dir.xyz)), 0.0);
     let light = g.sun_dir.w + (1.0 - g.sun_dir.w) * diffuse;
     var col = tex.rgb * light;
