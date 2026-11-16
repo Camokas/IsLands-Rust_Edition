@@ -1,0 +1,2902 @@
+{
+"protos": [
+{
+"id": "Cactus",
+"code_hash": 1330104959,
+"kind": "cactus",
+"noise_seed": 22,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.25,
+"noise_octaves": 2,
+"height01": [
+0.30000001192092896,
+1.0
+],
+"spawn_chance": 0.3499999940395355,
+"grid_step": 6.0,
+"allowed_top": [
+6
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+1
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 3,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 30,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Oak 0",
+"code_hash": 69252293,
+"kind": "tree",
+"noise_seed": 21,
+"noise_freq": 0.009999999776482582,
+"noise_threshold": 0.550000011920929,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.05000000074505806,
+"grid_step": 2.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Oak 1",
+"code_hash": 69252292,
+"kind": "tree",
+"noise_seed": 21,
+"noise_freq": 0.009999999776482582,
+"noise_threshold": 0.6499999761581421,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 3.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 1,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Oak 2",
+"code_hash": 69252295,
+"kind": "tree",
+"noise_seed": 21,
+"noise_freq": 0.009999999776482582,
+"noise_threshold": 0.75,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.30000001192092896,
+"grid_step": 4.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 2,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Oak_WithoutFoliage",
+"code_hash": -2099237827,
+"kind": "tree",
+"noise_seed": 21,
+"noise_freq": 0.009999999776482582,
+"noise_threshold": 0.75,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 5.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 3,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Birch 0",
+"code_hash": -548531848,
+"kind": "tree",
+"noise_seed": 22,
+"noise_freq": 0.019999999552965164,
+"noise_threshold": 0.550000011920929,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.05000000074505806,
+"grid_step": 2.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 1,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Birch 1",
+"code_hash": -548531849,
+"kind": "tree",
+"noise_seed": 22,
+"noise_freq": 0.019999999552965164,
+"noise_threshold": 0.6499999761581421,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 3.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 1,
+"variant_index": 1,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Birch 2",
+"code_hash": -548531846,
+"kind": "tree",
+"noise_seed": 22,
+"noise_freq": 0.019999999552965164,
+"noise_threshold": 0.75,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.20000000298023224,
+"grid_step": 4.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 1,
+"variant_index": 2,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Birch_WithoutFoliage",
+"code_hash": -503119626,
+"kind": "tree",
+"noise_seed": 19,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.75,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 6.0,
+"allowed_top": [
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 1,
+"variant_index": 3,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Plains Grass",
+"code_hash": 320221561,
+"kind": "grass",
+"noise_seed": 19,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.75,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+1
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Plains Grass 1",
+"code_hash": -39045682,
+"kind": "grass",
+"noise_seed": 19,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.25,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+1
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Pine 0",
+"code_hash": 291642168,
+"kind": "tree",
+"noise_seed": 23,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.4000000059604645,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.5,
+"grid_step": 2.0,
+"allowed_top": [
+10,
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 2,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Pine 1",
+"code_hash": -1274441773,
+"kind": "tree",
+"noise_seed": 24,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.4000000059604645,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.5,
+"grid_step": 3.0,
+"allowed_top": [
+10,
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 2,
+"variant_index": 1,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Pine 2",
+"code_hash": -871157246,
+"kind": "tree",
+"noise_seed": 25,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.4000000059604645,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.5,
+"grid_step": 4.0,
+"allowed_top": [
+10,
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 2,
+"variant_index": 2,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Pine_WithoutFoliage",
+"code_hash": 2086666926,
+"kind": "tree",
+"noise_seed": 19,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.75,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 6.0,
+"allowed_top": [
+10,
+1,
+2,
+4
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 2,
+"variant_index": 3,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Taiga Grass",
+"code_hash": -403555722,
+"kind": "grass",
+"noise_seed": 19,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.25,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+10,
+1,
+4
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Taiga Grass 1",
+"code_hash": 992484551,
+"kind": "grass",
+"noise_seed": 19,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.5,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+10,
+1
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "PotatoPlant",
+"code_hash": 1625115758,
+"kind": "potato",
+"noise_seed": 27,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.20000000298023224,
+"grid_step": 4.0,
+"allowed_top": [
+1,
+2
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0,
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "Frozen Grass",
+"code_hash": -1215227338,
+"kind": "grass",
+"noise_seed": 19,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.25,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+15
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Frozen Grass 1",
+"code_hash": -594173237,
+"kind": "grass",
+"noise_seed": 19,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.5,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+15
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Sequoia 0",
+"code_hash": 1141572741,
+"kind": "tree",
+"noise_seed": 21,
+"noise_freq": 0.009999999776482582,
+"noise_threshold": 0.10000000149011612,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.25,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 4,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Sequoia 1",
+"code_hash": 1141572740,
+"kind": "tree",
+"noise_seed": 21,
+"noise_freq": 0.009999999776482582,
+"noise_threshold": 0.25,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.5,
+"grid_step": 5.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 4,
+"variant_index": 1,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Rowan 0",
+"code_hash": -668179339,
+"kind": "tree",
+"noise_seed": 22,
+"noise_freq": 0.009999999776482582,
+"noise_threshold": 0.009999999776482582,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.004999999888241291,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 5,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Rowan 1",
+"code_hash": -668179338,
+"kind": "tree",
+"noise_seed": 22,
+"noise_freq": 0.0010000000474974513,
+"noise_threshold": 0.009999999776482582,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.004999999888241291,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 5,
+"variant_index": 1,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Rowan 2",
+"code_hash": -668179341,
+"kind": "tree",
+"noise_seed": 22,
+"noise_freq": 0.0010000000474974513,
+"noise_threshold": 0.009999999776482582,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.004999999888241291,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 5,
+"variant_index": 2,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "SeaBuchthorn 0",
+"code_hash": 2084437508,
+"kind": "tree",
+"noise_seed": 26,
+"noise_freq": 0.0010000000474974513,
+"noise_threshold": 0.009999999776482582,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.004999999888241291,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 6,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "SeaBuchthorn 1",
+"code_hash": -644445847,
+"kind": "tree",
+"noise_seed": 26,
+"noise_freq": 0.0010000000474974513,
+"noise_threshold": 0.009999999776482582,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.004999999888241291,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 6,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "SeaBuchthorn 2",
+"code_hash": 921638094,
+"kind": "tree",
+"noise_seed": 26,
+"noise_freq": 0.0010000000474974513,
+"noise_threshold": 0.009999999776482582,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.004999999888241291,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 6,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "FrozenDrift",
+"code_hash": 1294444067,
+"kind": "grass",
+"noise_seed": 19,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.5,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+15
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Taiga Bush",
+"code_hash": 1815016126,
+"kind": "grass",
+"noise_seed": 20,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.08500000089406967,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.06499999761581421,
+"grid_step": 1.0,
+"allowed_top": [
+10,
+1,
+4
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Taiga Flower",
+"code_hash": -661367929,
+"kind": "grass",
+"noise_seed": 22,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.014999999664723873,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.0010000000474974513,
+"grid_step": 1.0,
+"allowed_top": [
+10,
+1,
+4
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Resourse_GPU_Stick ",
+"code_hash": 585532236,
+"kind": "grass",
+"noise_seed": 20,
+"noise_freq": 0.25,
+"noise_threshold": 0.949999988079071,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+1,
+10,
+15
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+0,
+2,
+3
+],
+"uniform_scale": [
+0.25,
+0.25
+],
+"y_rot_jitter": [
+-180.0,
+180.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": -0.5,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+90.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Resourse_GPU_Stone ",
+"code_hash": -1908080121,
+"kind": "grass",
+"noise_seed": 21,
+"noise_freq": 0.25,
+"noise_threshold": 0.9649999737739563,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 2.0,
+"allowed_top": [
+1,
+10,
+15
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+0,
+2,
+3
+],
+"uniform_scale": [
+0.25,
+0.25
+],
+"y_rot_jitter": [
+-180.0,
+180.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": -0.5,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+90.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Resourse_GPU_Flint ",
+"code_hash": -440987195,
+"kind": "grass",
+"noise_seed": 22,
+"noise_freq": 0.25,
+"noise_threshold": 0.9800000190734863,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+1,
+10,
+15
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+0,
+2,
+3
+],
+"uniform_scale": [
+0.25,
+0.25
+],
+"y_rot_jitter": [
+-180.0,
+180.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": -0.5,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+90.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Amber_Ore 0",
+"code_hash": -497892786,
+"kind": "ore",
+"noise_seed": 25,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.8500000238418579,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.20000000298023224,
+"grid_step": 4.0,
+"allowed_top": [
+10,
+2,
+3
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Amber_Ore 1",
+"code_hash": -497892785,
+"kind": "ore",
+"noise_seed": 25,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.8500000238418579,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.20000000298023224,
+"grid_step": 4.0,
+"allowed_top": [
+10,
+2,
+3
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 1,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Amber_Ore 2",
+"code_hash": -497892788,
+"kind": "ore",
+"noise_seed": 25,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.8500000238418579,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.20000000298023224,
+"grid_step": 4.0,
+"allowed_top": [
+10,
+2,
+3
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 2,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Iron_Ore 0",
+"code_hash": -1504058339,
+"kind": "ore",
+"noise_seed": 26,
+"noise_freq": 0.03999999910593033,
+"noise_threshold": 0.9399999976158142,
+"noise_octaves": 1,
+"height01": [
+0.25,
+0.800000011920929
+],
+"spawn_chance": 0.4000000059604645,
+"grid_step": 1.0,
+"allowed_top": [
+1,
+10,
+2,
+3
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0,
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 1,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Iron_Ore 1",
+"code_hash": 1224825016,
+"kind": "ore",
+"noise_seed": 26,
+"noise_freq": 0.03999999910593033,
+"noise_threshold": 0.9300000071525574,
+"noise_octaves": 1,
+"height01": [
+0.25,
+0.800000011920929
+],
+"spawn_chance": 0.5,
+"grid_step": 1.0,
+"allowed_top": [
+1,
+10,
+2,
+3
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0,
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 1,
+"ore_variant": 1,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Iron_Ore 2",
+"code_hash": -341258925,
+"kind": "ore",
+"noise_seed": 26,
+"noise_freq": 0.03999999910593033,
+"noise_threshold": 0.9200000166893005,
+"noise_octaves": 1,
+"height01": [
+0.25,
+0.800000011920929
+],
+"spawn_chance": 0.6000000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+1,
+10,
+2,
+3
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0,
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 1,
+"ore_variant": 2,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "MeadowMushroom",
+"code_hash": -266516415,
+"kind": "mushroom",
+"noise_seed": 50,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 4.0,
+"allowed_top": [
+1,
+2
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "ForestCapMushroom",
+"code_hash": 1266227243,
+"kind": "mushroom",
+"noise_seed": 51,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 4.0,
+"allowed_top": [
+1,
+10,
+2
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+0,
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 1,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "BogMushroom",
+"code_hash": -1713014516,
+"kind": "mushroom",
+"noise_seed": 50,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 4.0,
+"allowed_top": [
+10,
+4,
+2
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+2
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 2,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "FrostMushroom",
+"code_hash": -212771382,
+"kind": "mushroom",
+"noise_seed": 50,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.550000011920929,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 4.0,
+"allowed_top": [
+13,
+15
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 3,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "AnimalBones 0",
+"code_hash": -2142306397,
+"kind": "bones",
+"noise_seed": 55,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.30000001192092896,
+1.0
+],
+"spawn_chance": 0.05000000074505806,
+"grid_step": 4.0,
+"allowed_top": [
+15,
+14,
+13,
+6
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+1,
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "AnimalBones 1",
+"code_hash": -2142306398,
+"kind": "bones",
+"noise_seed": 56,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.30000001192092896,
+1.0
+],
+"spawn_chance": 0.06499999761581421,
+"grid_step": 4.0,
+"allowed_top": [
+15,
+14,
+13,
+6
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+1,
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 1,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "AnimalBones 2",
+"code_hash": -2142306399,
+"kind": "bones",
+"noise_seed": 57,
+"noise_freq": 0.10000000149011612,
+"noise_threshold": 0.5,
+"noise_octaves": 3,
+"height01": [
+0.30000001192092896,
+1.0
+],
+"spawn_chance": 0.07999999821186066,
+"grid_step": 4.0,
+"allowed_top": [
+15,
+14,
+13,
+6
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+1,
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 2,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": true,
+"placed_structure_id": ""
+},
+{
+"id": "Sandy Grass",
+"code_hash": 890032281,
+"kind": "grass",
+"noise_seed": 32,
+"noise_freq": 0.15000000596046448,
+"noise_threshold": 0.8500000238418579,
+"noise_octaves": 1,
+"height01": [
+0.0,
+1.0
+],
+"spawn_chance": 0.8500000238418579,
+"grid_step": 1.0,
+"allowed_top": [
+6
+],
+"max_slope": 60.0,
+"allowed_biomes": [
+1
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 0,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 0.25,
+"y_offset": 0.0,
+"random_offset_xz": [
+-0.5,
+0.5
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [
+0.5,
+0.5
+],
+"max_per_chunk": 1000,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Quartz_Ore 0",
+"code_hash": -2129852650,
+"kind": "ore",
+"noise_seed": 26,
+"noise_freq": 0.03999999910593033,
+"noise_threshold": 0.9399999976158142,
+"noise_octaves": 1,
+"height01": [
+0.25,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 1.0,
+"allowed_top": [
+15,
+13,
+14
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 2,
+"ore_variant": 0,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Quartz_Ore 1",
+"code_hash": -563768709,
+"kind": "ore",
+"noise_seed": 26,
+"noise_freq": 0.03999999910593033,
+"noise_threshold": 0.9300000071525574,
+"noise_octaves": 1,
+"height01": [
+0.25,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 1.0,
+"allowed_top": [
+15,
+13,
+14
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 2,
+"ore_variant": 1,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+},
+{
+"id": "Quartz_Ore 2",
+"code_hash": -967053236,
+"kind": "ore",
+"noise_seed": 26,
+"noise_freq": 0.03999999910593033,
+"noise_threshold": 0.9200000166893005,
+"noise_octaves": 1,
+"height01": [
+0.25,
+1.0
+],
+"spawn_chance": 0.10000000149011612,
+"grid_step": 1.0,
+"allowed_top": [
+15,
+13,
+14
+],
+"max_slope": 0.0,
+"allowed_biomes": [
+3
+],
+"uniform_scale": [
+1.0,
+1.0
+],
+"y_rot_jitter": [
+0.0,
+0.0
+],
+"tree_type": 0,
+"variant_index": 0,
+"ore_type": 2,
+"ore_variant": 2,
+"mushroom_type": 0,
+"mushroom_variant": 0,
+"bones_type": 0,
+"bones_variant": 0,
+"cell_size": 1.0,
+"y_offset": 0.0,
+"random_offset_xz": [
+0.0,
+0.0
+],
+"gpu_base_rotation": [
+0.0,
+0.0,
+0.0
+],
+"sprite_weights": [],
+"max_per_chunk": 100,
+"potato_full": false,
+"placed_structure_id": ""
+}
+],
+"tree_variant_counts": [
+4,
+4,
+4,
+1,
+3,
+3,
+3
+],
+"ore_variant_counts": [
+3,
+3,
+3
+],
+"mushroom_variant_counts": [
+1,
+1,
+1,
+1
+],
+"bones_variant_counts": [
+3
+],
+"sprouts": {
+"BirchSprout": 1,
+"OakSprout": 0,
+"PineSprout": 2,
+"RowanSprout": 5,
+"SeaBuchthornSprout": 6,
+"SequoiaSprout": 4
+},
+"placed_structure_ids": [
+"Campfire",
+"PotatoPlant",
+"ClayOven",
+"OakSprout",
+"BirchSprout",
+"PineSprout",
+"SequoiaSprout",
+"RowanSprout",
+"SeaBuchthornSprout",
+"Torch",
+"ArmorTable"
+]
+}

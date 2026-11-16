@@ -25,3 +25,6 @@ pub mod daynight;
 pub mod weather;
 pub mod sky;
 pub mod text;
+pub mod flora;
+pub mod structures;
+pub mod block_structures;

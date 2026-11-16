@@ -44,7 +44,10 @@ impl World {
             let refs: Vec<&Island> = idx.iter().map(|&i| &self.index.islands[i as usize]).collect();
             let mut types = vec![0u8; VOLUME];
             let mut scratch = ChunkScratch::new();
-            let solid = generate_chunk(&refs, cx, cz, self.seed, &mut types, &mut scratch);
+            generate_chunk(&refs, cx, cz, self.seed, &mut types, &mut scratch);
+            // block structures (ruins, bridges ...) are written after the terrain, as in the game
+            crate::block_structures::apply_to_chunk(&mut types, &refs, cx, cz, self.seed);
+            let solid = types.iter().any(|&b| crate::blocks::is_solid(b));
             if solid { Some(Arc::new(ChunkData { types, solid })) } else { None }
         };
         self.cache.lock().unwrap().insert((cx, cz), result.clone());

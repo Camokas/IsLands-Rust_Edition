@@ -3,6 +3,7 @@ use crate::tables::{GRADIENTS_2D, RAND_VECS_2D};
 
 const PRIME_X: i32 = 501125321;
 const PRIME_Y: i32 = 1136930381;
+const PRIME_Z: i32 = 1720413743;
 
 #[inline(always)]
 fn fast_floor(f: f32) -> i32 {
@@ -166,4 +167,149 @@ pub fn cellular_distance_2d(seed: i32, freq: f32, jitter_modifier: f32, dist_fn:
     }
 
     distance0 - 1.0
+}
+
+// ---------------------------------------------------------------------------------------------
+// 3D OpenSimplex2 with default 3D transform and FBm fractal (ports FastNoiseLite.cs as used by
+// ClaudeFlora / EcsTreeWorldBridge: NoiseType.OpenSimplex2, FractalType.FBm, lacunarity 2, gain 0.5).
+// ---------------------------------------------------------------------------------------------
+
+use crate::tables::GRADIENTS_3D;
+
+#[inline(always)]
+fn hash3(seed: i32, x_primed: i32, y_primed: i32, z_primed: i32) -> i32 {
+    (seed ^ x_primed ^ y_primed ^ z_primed).wrapping_mul(0x27d4eb2d)
+}
+
+#[inline(always)]
+fn grad_coord_3d(seed: i32, x_primed: i32, y_primed: i32, z_primed: i32, xd: f32, yd: f32, zd: f32) -> f32 {
+    let mut hash = hash3(seed, x_primed, y_primed, z_primed);
+    hash ^= hash >> 15;
+    hash &= 63 << 2;
+    let xg = GRADIENTS_3D[hash as usize];
+    let yg = GRADIENTS_3D[(hash | 1) as usize];
+    let zg = GRADIENTS_3D[(hash | 2) as usize];
+    xd * xg + yd * yg + zd * zg
+}
+
+/// `SingleOpenSimplex2(seed, x, y, z)` (non-S variant, two offset rotated cube grids).
+fn single_open_simplex2_3d(mut seed: i32, x: f32, y: f32, z: f32) -> f32 {
+    let mut i = fast_round(x);
+    let mut j = fast_round(y);
+    let mut k = fast_round(z);
+    let mut x0 = x - i as f32;
+    let mut y0 = y - j as f32;
+    let mut z0 = z - k as f32;
+    let mut x_n = ((-1.0f32 - x0) as i32) | 1;
+    let mut y_n = ((-1.0f32 - y0) as i32) | 1;
+    let mut z_n = ((-1.0f32 - z0) as i32) | 1;
+    let mut ax0 = x_n as f32 * -x0;
+    let mut ay0 = y_n as f32 * -y0;
+    let mut az0 = z_n as f32 * -z0;
+    i = i.wrapping_mul(PRIME_X);
+    j = j.wrapping_mul(PRIME_Y);
+    k = k.wrapping_mul(PRIME_Z);
+    let mut value = 0f32;
+    let mut a = (0.6f32 - x0 * x0) - (y0 * y0 + z0 * z0);
+    let mut l = 0;
+    loop {
+        if a > 0.0 {
+            value += (a * a) * (a * a) * grad_coord_3d(seed, i, j, k, x0, y0, z0);
+        }
+        if ax0 >= ay0 && ax0 >= az0 {
+            let mut b = a + ax0 + ax0;
+            if b > 1.0 {
+                b -= 1.0;
+                value += (b * b) * (b * b)
+                    * grad_coord_3d(seed, i.wrapping_sub(x_n.wrapping_mul(PRIME_X)), j, k, x0 + x_n as f32, y0, z0);
+            }
+        } else if ay0 > ax0 && ay0 >= az0 {
+            let mut b = a + ay0 + ay0;
+            if b > 1.0 {
+                b -= 1.0;
+                value += (b * b) * (b * b)
+                    * grad_coord_3d(seed, i, j.wrapping_sub(y_n.wrapping_mul(PRIME_Y)), k, x0, y0 + y_n as f32, z0);
+            }
+        } else {
+            let mut b = a + az0 + az0;
+            if b > 1.0 {
+                b -= 1.0;
+                value += (b * b) * (b * b)
+                    * grad_coord_3d(seed, i, j, k.wrapping_sub(z_n.wrapping_mul(PRIME_Z)), x0, y0, z0 + z_n as f32);
+            }
+        }
+        if l == 1 {
+            break;
+        }
+        l += 1;
+        ax0 = 0.5 - ax0;
+        ay0 = 0.5 - ay0;
+        az0 = 0.5 - az0;
+        x0 = x_n as f32 * ax0;
+        y0 = y_n as f32 * ay0;
+        z0 = z_n as f32 * az0;
+        a += (0.75 - ax0) - (ay0 + az0);
+        i = i.wrapping_add((x_n >> 1) & PRIME_X);
+        j = j.wrapping_add((y_n >> 1) & PRIME_Y);
+        k = k.wrapping_add((z_n >> 1) & PRIME_Z);
+        x_n = -x_n;
+        y_n = -y_n;
+        z_n = -z_n;
+        seed = !seed;
+    }
+    value * 32.69428253173828125_f32
+}
+
+/// `FastNoiseLite.CalculateFractalBounding` for gain 0.5 and `octaves`.
+pub fn fbm_bounding(octaves: i32, gain: f32) -> f32 {
+    let g = gain.abs();
+    let mut amp = g;
+    let mut amp_fractal = 1.0f32;
+    for _ in 1..octaves {
+        amp_fractal += amp;
+        amp *= g;
+    }
+    1.0 / amp_fractal
+}
+
+/// `FastNoiseLite.GetNoise(x, y, z)` with NoiseType.OpenSimplex2, FractalType.FBm (lacunarity 2,
+/// gain 0.5, weighted strength 0), default 3D transform, given frequency, octaves and seed.
+pub fn open_simplex2_fbm_3d(seed: i32, freq: f32, octaves: i32, mut x: f32, mut y: f32, mut z: f32) -> f32 {
+    // TransformNoiseCoordinate: frequency, then DefaultOpenSimplex2 rotation
+    x *= freq;
+    y *= freq;
+    z *= freq;
+    const R3: f32 = 2.0 / 3.0;
+    let r = (x + y + z) * R3;
+    x = r - x;
+    y = r - y;
+    z = r - z;
+
+    let mut s = seed;
+    let mut sum = 0f32;
+    let mut amp = fbm_bounding(octaves, 0.5);
+    for _ in 0..octaves {
+        let noise = single_open_simplex2_3d(s, x, y, z);
+        s = s.wrapping_add(1); // seed++ in GenFractalFBm
+        sum += noise * amp;
+        // weighted strength is 0, so the Lerp(1, ., 0) factor is exactly 1
+        x *= 2.0;
+        y *= 2.0;
+        z *= 2.0;
+        amp *= 0.5;
+    }
+    sum
+}
+/// `FastNoiseLite.GetNoise(x, y, z)` with NoiseType.OpenSimplex2 and FractalType.None (the game's
+/// flora noise: `CreateNoiseForProto` never sets a fractal type). Default 3D transform applied.
+pub fn open_simplex2_3d(seed: i32, freq: f32, mut x: f32, mut y: f32, mut z: f32) -> f32 {
+    x *= freq;
+    y *= freq;
+    z *= freq;
+    const R3: f32 = 2.0 / 3.0;
+    let r = (x + y + z) * R3;
+    x = r - x;
+    y = r - y;
+    z = r - z;
+    single_open_simplex2_3d(seed, x, y, z)
 }
