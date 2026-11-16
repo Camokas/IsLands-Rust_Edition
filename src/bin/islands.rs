@@ -11,7 +11,8 @@ use islands::sky::SkyState;
 use islands::text;
 use islands::flora::{load_all_protos, trees_for_chunk, FloraProto};
 use islands::structures::{structures_for_chunk, Occupancy};
-use islands::tree_visual::{instance_batches, load_all_visuals, LocalMesh, TreeBatch};
+use islands::tree_visual::{instance_batches, load_all_visuals, LocalMesh, MatKind, TreeBatch};
+use islands::animator::{quadrant_from_yaw, Animator, Facing};
 use islands::weather::NetRole;
 use islands::world::WorldGenConfig;
 use std::collections::{HashMap, HashSet};
@@ -29,6 +30,8 @@ const BIOMES_JSON: &str = include_str!("../../data/biomes.json");
 const MAPGEN_JSON: &str = include_str!("../../data/mapgen.json");
 const WORLDGEN_JSON: &str = include_str!("../../data/worldgen.json");
 const ATLAS_PNG: &[u8] = include_bytes!("../../data/blocks_atlas.png");
+/// PlayerController.runSpeed of the Unity project (Velocity = speed / RUN_SPEED).
+const RUN_SPEED: f32 = 5.0;
 
 #[repr(C)]
 #[derive(Clone, Copy, bytemuck::Pod, bytemuck::Zeroable)]
@@ -37,6 +40,8 @@ struct Globals {
     cam_pos: [f32; 4],
     fog: [f32; 4],
     sun_dir: [f32; 4],
+    /// x = time (s), yz = viewport size (px), w = dither on
+    misc: [f32; 4],
 }
 
 struct GpuChunk {
@@ -116,14 +121,16 @@ struct Built {
 /// Tree batch uploaded to the GPU for one chunk.
 struct TreeGpuBatch {
     texture: String,
+    kind: MatKind,
     vb: wgpu::Buffer,
     ib: wgpu::Buffer,
     count: u32,
 }
 
-/// Tree render pipeline and one bind group per tree texture.
+/// Billboard pipelines (TreeMat and DefBillboardMat) and one bind group per texture.
 struct TreeGfx {
-    pipeline: wgpu::RenderPipeline,
+    tree_pipe: wgpu::RenderPipeline,
+    struct_pipe: wgpu::RenderPipeline,
     binds: HashMap<String, wgpu::BindGroup>,
 }
 
@@ -154,8 +161,10 @@ struct App {
     player_buf: Option<GpuChunk>,
     assets: Option<Assets>,
     facing: f32,
+    /// Animator of the character (Sprite.controller) and its facing (PlayerSpriteManager).
+    anim: Option<Animator>,
+    face: Facing,
     anim_time: f32,
-    air_time: f32,
     autoquit: Option<f32>,
     total_frames: u64,
     quit: bool,
@@ -250,8 +259,9 @@ impl App {
             player_buf: None,
             assets: Assets::locate().and_then(|d| Assets::load(&d)),
             facing: 0.0,
+            anim: None,
+            face: Facing::new(),
             anim_time: 0.0,
-            air_time: 0.0,
             autoquit: arg_value("--autoquit").and_then(|s| s.parse().ok()),
             total_frames: 0,
             quit: false,
@@ -344,7 +354,7 @@ impl App {
                 }
                 let vb = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&t.verts), usage: wgpu::BufferUsages::VERTEX });
                 let ib = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&t.idx), usage: wgpu::BufferUsages::INDEX });
-                tb.push(TreeGpuBatch { texture: t.texture.clone(), vb, ib, count: t.idx.len() as u32 });
+                tb.push(TreeGpuBatch { texture: t.texture.clone(), kind: t.kind, vb, ib, count: t.idx.len() as u32 });
             }
             self.tree_chunks.insert((b.cx, b.cz), tb);
             if !b.indices.is_empty() {
@@ -378,6 +388,7 @@ impl App {
         if len > 1.0 { wish[0] /= len; wish[1] /= len; }
         wish = [wish[0] * MOVE_SPEED, wish[1] * MOVE_SPEED];
         let jump = self.keys.contains(&KeyCode::Space) || self.jump_pressed;
+        let jumped = jump && self.player.grounded;
         while self.accum >= FIXED_DT {
             self.accum -= FIXED_DT;
             self.player.step(&self.world, wish, jump);
@@ -387,7 +398,22 @@ impl App {
             self.facing = wish[0].atan2(wish[1]);
         }
         self.anim_time += dt;
-        if self.player.grounded { self.air_time = 0.0; } else { self.air_time += dt; }
+        if self.anim.is_none() {
+            self.anim = self.assets.as_ref().map(Animator::new);
+        }
+        if let Some(anim) = self.anim.as_mut() {
+            // PlayerSpriteManager: SetVelocity, SetWorldMoveDir, ForceSetFall and the jump pulse
+            let hv = [self.player.vel[0], self.player.vel[2]];
+            let speed = (hv[0] * hv[0] + hv[1] * hv[1]).sqrt();
+            anim.set("Velocity", (speed / RUN_SPEED).clamp(0.0, 1.0));
+            anim.set("isWalk", if speed > 0.05 { 1.0 } else { 0.0 });
+            self.face.update(hv, quadrant_from_yaw(self.yaw));
+            anim.set("Side", self.face.visual as f32 / 4.0);
+            anim.set("isFall", if self.player.grounded { 0.0 } else { 1.0 });
+            if jumped { anim.set("isJump", 1.0); }
+            anim.update(dt);
+            anim.set("isJump", 0.0);
+        }
         if self.player.pos[1] < -50.0 {
             // fell off the world: back to the spawn island
             let sy = self.world.surface_y(0, 0).unwrap_or(64);
@@ -422,7 +448,6 @@ impl App {
 
         // camera (left-handed like Unity)
         let target = Vec3::new(self.player.pos[0], self.player.pos[1] + 1.0, self.player.pos[2]);
-        let yaw_for_sprite = self.yaw;
         let (sy, cy) = self.yaw.sin_cos();
         let (sp, cp) = self.pitch.sin_cos();
         let fwd = Vec3::new(sy, 0.0, cy);
@@ -433,7 +458,7 @@ impl App {
 
         // player marker
         self.update_player_marker();
-        let sprite_vb = self.build_player_sprite(yaw_for_sprite);
+        let sprite_vb = self.build_player_sprite();
 
         let gfx = self.gfx.as_ref().unwrap();
         let globals = Globals {
@@ -441,6 +466,7 @@ impl App {
             cam_pos: [cam.x, cam.y, cam.z, 1.0],
             fog: [sky.fog_color[0], sky.fog_color[1], sky.fog_color[2], sky.fog_density],
             sun_dir: [sky.sun_dir[0], sky.sun_dir[1], sky.sun_dir[2], ambient],
+            misc: [self.anim_time, w as f32, h as f32, 1.0],
         };
         gfx.queue.write_buffer(&gfx.globals_buf, 0, bytemuck::bytes_of(&globals));
         if let Some(ov) = &gfx.overlay {
@@ -490,10 +516,13 @@ impl App {
                 pass.draw_indexed(0..c.index_count, 0, 0..1);
             }
             if let Some(tg) = &gfx.tree {
-                pass.set_pipeline(&tg.pipeline);
                 for batches in self.tree_chunks.values() {
                     for b in batches {
                         if let Some(bg) = tg.binds.get(&b.texture) {
+                            pass.set_pipeline(match b.kind {
+                                MatKind::Tree => &tg.tree_pipe,
+                                MatKind::Billboard => &tg.struct_pipe,
+                            });
                             pass.set_bind_group(0, bg, &[]);
                             pass.set_vertex_buffer(0, b.vb.slice(..));
                             pass.set_index_buffer(b.ib.slice(..), wgpu::IndexFormat::Uint32);
@@ -547,11 +576,11 @@ impl App {
     }
 
     /// Billboard quad (6 vertices) for the player sprite, or None when assets are missing.
-    fn build_player_sprite(&mut self, cam_yaw: f32) -> Option<wgpu::Buffer> {
+    fn build_player_sprite(&mut self) -> Option<wgpu::Buffer> {
         if has_flag("--box") { return None; }
         let gfx = self.gfx.as_ref()?;
         gfx.char_atlas.as_ref()?;
-        let verts = player_sprite_verts(self.assets.as_ref()?, &self.player, self.facing, cam_yaw, self.anim_time, self.air_time)?;
+        let verts = player_sprite_verts(self.assets.as_ref()?, self.anim.as_ref()?, &self.player, self.face.flip_x)?;
         Some(gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&verts), usage: wgpu::BufferUsages::VERTEX }))
     }
 
@@ -691,21 +720,10 @@ fn create_pipeline_resources(device: &wgpu::Device, queue: &wgpu::Queue, format:
     (pipeline, bind_group, globals_buf)
 }
 
-fn player_sprite_verts(assets: &Assets, player: &Player, facing: f32, cam_yaw: f32, anim_time: f32, air_time: f32) -> Option<[SVert; 6]> {
+fn player_sprite_verts(assets: &Assets, anim: &Animator, player: &Player, flip: bool) -> Option<[SVert; 6]> {
     let tex = assets.texture_by_png("Art_Sprites_Player_CharFullSprite.png")?;
-    // view variant 0..4 (front..back) from facing relative to the camera, mirrored for the other side
-    let mut rel = facing - cam_yaw;
-    while rel > std::f32::consts::PI { rel -= 2.0 * std::f32::consts::PI; }
-    while rel < -std::f32::consts::PI { rel += 2.0 * std::f32::consts::PI; }
-    let idx = (((std::f32::consts::PI - rel.abs()) / (std::f32::consts::PI / 4.0)).round() as i32).clamp(0, 4);
-    let flip = rel < 0.0;
-
-    let speed = (player.vel[0] * player.vel[0] + player.vel[2] * player.vel[2]).sqrt();
-    let state = if !player.grounded && air_time > 0.08 {
-        if player.vel[1] > 0.0 { "StartJump" } else { "Fall" }
-    } else if speed > 0.2 { "Walk" } else { "Idle" };
-    let clip = assets.clips.get(&format!("Char_{}_{}", state, idx)).or_else(|| assets.clips.get(&format!("Char_Idle_{}", idx)))?;
-    let name = clip.sprite_at(anim_time)?;
+    // the Animator picks the clip (state, Side blend) and the frame; flip comes from the facing
+    let name = anim.sprite()?;
     let sp = tex.sprites.iter().find(|s| s.name == name)?;
 
     let (x0, x1) = (-sp.px / sp.ppu, (sp.w - sp.px) / sp.ppu);
@@ -880,7 +898,7 @@ fn tree_batches_for(world: &World, protos: &[FloraProto], visuals: &HashMap<Stri
             None => continue,
         };
         for b in instance_batches(meshes, pos, rot_y, scale) {
-            match out.iter_mut().find(|o| o.texture == b.texture) {
+            match out.iter_mut().find(|o| o.texture == b.texture && o.kind == b.kind) {
                 Some(o) => {
                     let base = o.verts.len() as u32;
                     o.verts.extend(b.verts);
@@ -939,40 +957,46 @@ fn build_tree_gfx(device: &wgpu::Device, queue: &wgpu::Queue, format: wgpu::Text
             binds.insert(p, bg);
         }
     }
-    let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor { label: Some("tree"), source: wgpu::ShaderSource::Wgsl(include_str!("../tree.wgsl").into()) });
+    let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor { label: Some("billboard"), source: wgpu::ShaderSource::Wgsl(include_str!("../tree.wgsl").into()) });
     let layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor { label: None, bind_group_layouts: &[Some(&sprite.bgl)], immediate_size: 0 });
-    let pipeline = device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
-        label: Some("tree pipeline"),
-        layout: Some(&layout),
-        vertex: wgpu::VertexState {
-            module: &shader,
-            entry_point: Some("vs_main"),
-            compilation_options: Default::default(),
-            buffers: &[Some(wgpu::VertexBufferLayout {
-                array_stride: 20,
-                step_mode: wgpu::VertexStepMode::Vertex,
-                attributes: &wgpu::vertex_attr_array![0 => Float32x3, 1 => Float32x2],
-            })],
-        },
-        fragment: Some(wgpu::FragmentState {
-            module: &shader,
-            entry_point: Some("fs_main"),
-            compilation_options: Default::default(),
-            targets: &[Some(wgpu::ColorTargetState { format, blend: None, write_mask: wgpu::ColorWrites::ALL })],
-        }),
-        primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
-        depth_stencil: Some(wgpu::DepthStencilState {
-            format: wgpu::TextureFormat::Depth32Float,
-            depth_write_enabled: Some(true),
-            depth_compare: Some(wgpu::CompareFunction::Less),
-            stencil: Default::default(),
-            bias: wgpu::DepthBiasState { constant: -4, slope_scale: -1.0, clamp: 0.0 },
-        }),
-        multisample: Default::default(),
-        multiview_mask: None,
-        cache: None,
-    });
-    Some(TreeGfx { pipeline, binds })
+    // per vertex: v, origin, c0, c1, c2, uv (see tree_visual::VERT_FLOATS)
+    let attrs = wgpu::vertex_attr_array![0 => Float32x3, 1 => Float32x3, 2 => Float32x3, 3 => Float32x3, 4 => Float32x3, 5 => Float32x2];
+    let make = |label: &str, fs: &str| {
+        device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
+            label: Some(label),
+            layout: Some(&layout),
+            vertex: wgpu::VertexState {
+                module: &shader,
+                entry_point: Some("vs_main"),
+                compilation_options: Default::default(),
+                buffers: &[Some(wgpu::VertexBufferLayout {
+                    array_stride: (islands::tree_visual::VERT_FLOATS * 4) as u64,
+                    step_mode: wgpu::VertexStepMode::Vertex,
+                    attributes: &attrs,
+                })],
+            },
+            fragment: Some(wgpu::FragmentState {
+                module: &shader,
+                entry_point: Some(fs),
+                compilation_options: Default::default(),
+                targets: &[Some(wgpu::ColorTargetState { format, blend: None, write_mask: wgpu::ColorWrites::ALL })],
+            }),
+            primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
+            depth_stencil: Some(wgpu::DepthStencilState {
+                format: wgpu::TextureFormat::Depth32Float,
+                depth_write_enabled: Some(true),
+                depth_compare: Some(wgpu::CompareFunction::Less),
+                stencil: Default::default(),
+                bias: Default::default(),
+            }),
+            multisample: Default::default(),
+            multiview_mask: None,
+            cache: None,
+        })
+    };
+    let tree_pipe = make("tree pipeline", "fs_tree");
+    let struct_pipe = make("structure pipeline", "fs_struct");
+    Some(TreeGfx { tree_pipe, struct_pipe, binds })
 }
 fn create_sprite_pipeline(device: &wgpu::Device, format: wgpu::TextureFormat) -> SpriteGpu {
     let bgl = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
@@ -1157,6 +1181,7 @@ fn compute_globals(player: &Player, yaw: f32, pitch: f32, radius: f32, w: u32, h
             cam_pos: [cam.x, cam.y, cam.z, 1.0],
             fog: [0.62, 0.74, 0.88, 0.0025],
             sun_dir: [0.35, 0.85, 0.40, 0.45],
+            misc: [0.0, w as f32, h as f32, 1.0],
         },
         cam,
     )
@@ -1247,11 +1272,21 @@ fn screenshot(path: &str) {
             pass.draw_indexed(0..c.index_count, 0, 0..1);
         }
         if let (Some(at), Some(assets)) = (&char_atlas, &app.assets) {
-            let facing: f32 = arg_value("--facing").and_then(|s| s.parse().ok()).unwrap_or(0.0);
             let t: f32 = arg_value("--animt").and_then(|s| s.parse().ok()).unwrap_or(0.0);
             let mut pl = Player::new(app.player.pos);
             if has_flag("--walk") { pl.vel = [1.0, 0.0, 1.0]; pl.grounded = true; }
-            let vv = player_sprite_verts(assets, &pl, facing, yaw, t, 0.0);
+            let mut anim = Animator::new(assets);
+            let mut face = Facing::new();
+            let hv = [pl.vel[0], pl.vel[2]];
+            let speed = (hv[0] * hv[0] + hv[1] * hv[1]).sqrt();
+            anim.set("Velocity", (speed / RUN_SPEED).clamp(0.0, 1.0));
+            anim.set("isWalk", if speed > 0.05 { 1.0 } else { 0.0 });
+            anim.set("isFall", if pl.grounded { 0.0 } else { 1.0 });
+            face.update(hv, quadrant_from_yaw(yaw));
+            anim.set("Side", face.visual as f32 / 4.0);
+            anim.update(0.0);
+            anim.update(t);
+            let vv = player_sprite_verts(assets, &anim, &pl, face.flip_x);
             println!("sprite verts: {:?}", vv.as_ref().map(|v| (v[0].pivot, v[0].off, v[0].texel, v[2].off, v[2].texel)));
             if let Some(v) = vv {
                 let svb = device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&v), usage: wgpu::BufferUsages::VERTEX });

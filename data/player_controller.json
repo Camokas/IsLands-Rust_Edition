@@ -1,0 +1,977 @@
+{
+ "source": "Assets/Project/Art/Animations/Player/Character/Sprite.controller",
+ "parameters": [
+  {
+   "name": "Side",
+   "type": "float"
+  },
+  {
+   "name": "isWalk",
+   "type": "bool"
+  },
+  {
+   "name": "Velocity",
+   "type": "float"
+  },
+  {
+   "name": "isJump",
+   "type": "bool"
+  },
+  {
+   "name": "isFall",
+   "type": "bool"
+  },
+  {
+   "name": "isInteraction",
+   "type": "bool"
+  },
+  {
+   "name": "isCrouch",
+   "type": "bool"
+  },
+  {
+   "name": "isBalancing",
+   "type": "bool"
+  }
+ ],
+ "default_state": "Idle",
+ "states": [
+  {
+   "name": "Walk",
+   "speed": 1.0,
+   "speed_param": "Velocity",
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Walk/Char_Walk_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Walk/Char_Walk_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Walk/Char_Walk_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Walk/Char_Walk_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Walk/Char_Walk_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Idle",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isWalk",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 0.5,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.5,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "StartJump",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isJump",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 0.5,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "WalkInteraction",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isInteraction",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Fall",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isFall",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": true,
+     "exit_time": 0.5,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Crouch",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isCrouch",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.5,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "Idle",
+   "speed": 1.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Idle/Char_Idle_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Idle/Char_Idle_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Idle/Char_Idle_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Idle/Char_Idle_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Idle/Char_Idle_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Walk",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isWalk",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 0.5,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.5,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "StartJump",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isJump",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 0.5,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Fall",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isFall",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": true,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Interaction",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isInteraction",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 0.9972744,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Crouch",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isCrouch",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "CrouchIdle",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isCrouch",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Balancing",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isBalancing",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "StartJump",
+   "speed": 1.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Start/Char_StartJump_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Start/Char_StartJump_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Start/Char_StartJump_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Start/Char_StartJump_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Start/Char_StartJump_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Fall",
+     "conditions": [],
+     "has_exit_time": true,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "Fall",
+   "speed": 1.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Fall/Char_Fall_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Fall/Char_Fall_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Fall/Char_Fall_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Fall/Char_Fall_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/Fall/Char_Fall_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "EndJump",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isJump",
+       "threshold": 0
+      },
+      {
+       "mode": 2,
+       "param": "isFall",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 2.8586108e-10,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "EndJump",
+   "speed": 1.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/End/Char_EndJump_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/End/Char_EndJump_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/End/Char_EndJump_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/End/Char_EndJump_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Jump/End/Char_EndJump_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Idle",
+     "conditions": [],
+     "has_exit_time": true,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "StartJump",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isJump",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 0.06250006,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "Interaction",
+   "speed": 2.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/Char_Interaction_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/Char_Interaction_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/Char_Interaction_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/Char_Interaction_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/Char_Interaction_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Idle",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isInteraction",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": true,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "WalkInteraction",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isWalk",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "WalkInteraction",
+   "speed": 2.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/InWalk/Char_WalkInteract_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/InWalk/Char_WalkInteract_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/InWalk/Char_WalkInteract_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/InWalk/Char_WalkInteract_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Interaction/InWalk/Char_WalkInteract_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Walk",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isInteraction",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": true,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Interaction",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isWalk",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "Crouch",
+   "speed": 1.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_Crouch_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_Crouch_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_Crouch_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_Crouch_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_Crouch_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Walk",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isCrouch",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.5,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Idle",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isCrouch",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "CrouchIdle",
+     "conditions": [
+      {
+       "mode": 1,
+       "param": "isWalk",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "CrouchIdle",
+   "speed": 1.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_CrouchWalk_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_CrouchWalk_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_CrouchWalk_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_CrouchWalk_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/CrouchWalk/Char_CrouchWalk_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Crouch",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isWalk",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    },
+    {
+     "dst": "Idle",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isCrouch",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  },
+  {
+   "name": "Balancing",
+   "speed": 1.0,
+   "speed_param": null,
+   "write_defaults": true,
+   "motion": {
+    "kind": "blend",
+    "param": "Side",
+    "blend_type": 0,
+    "children": [
+     {
+      "threshold": 0,
+      "path": "Assets/Project/Art/Animations/Player/Character/Balancing/Char_Balancing_0.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.25,
+      "path": "Assets/Project/Art/Animations/Player/Character/Balancing/Char_Balancing_1.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.5,
+      "path": "Assets/Project/Art/Animations/Player/Character/Balancing/Char_Balancing_2.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 0.75,
+      "path": "Assets/Project/Art/Animations/Player/Character/Balancing/Char_Balancing_3.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     },
+     {
+      "threshold": 1,
+      "path": "Assets/Project/Art/Animations/Player/Character/Balancing/Char_Balancing_4.anim",
+      "time_scale": 1,
+      "cycle_offset": 0
+     }
+    ]
+   },
+   "transitions": [
+    {
+     "dst": "Idle",
+     "conditions": [
+      {
+       "mode": 2,
+       "param": "isBalancing",
+       "threshold": 0
+      }
+     ],
+     "has_exit_time": false,
+     "exit_time": 1.0,
+     "has_fixed_duration": true,
+     "duration": 0.0,
+     "offset": 0.0,
+     "can_transition_to_self": true,
+     "ordered_interruption": true,
+     "interruption_source": 0,
+     "is_exit": false
+    }
+   ]
+  }
+ ]
+}
