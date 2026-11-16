@@ -1,0 +1,16 @@
+{"_type":"UnityEngine.Localization.Locale","_path":"Assets/Project/Localization/English (en).asset","data":{
+    "m_Identifier": {
+        "m_Code": "en"
+    },
+    "m_Metadata": {
+        "m_Items": []
+    },
+    "m_LocaleName": "English (en)",
+    "m_CustomFormatCultureCode": "",
+    "m_UseCustomFormatter": false,
+    "m_SortOrder": 10000,
+    "references": {
+        "version": 2,
+        "RefIds": []
+    }
+}}

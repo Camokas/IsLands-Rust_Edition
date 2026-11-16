@@ -1,0 +1,74 @@
+{"_type":"UnityEngine.Rendering.Universal.UniversalRendererData","_path":"Assets/Project/Settings/URP/Mobile/Mobile_PipelineAsset_ForwardRenderer.asset","data":{
+    "debugShaders": {
+        "debugReplacementPS": {
+            "instanceID": 568105584918790592
+        },
+        "hdrDebugViewPS": {
+            "instanceID": 568105584918790594
+        },
+        "probeVolumeSamplingDebugComputeShader": {
+            "instanceID": 568105584918863900
+        }
+    },
+    "probeVolumeResources": {
+        "probeVolumeDebugShader": {
+            "instanceID": 0
+        },
+        "probeVolumeFragmentationDebugShader": {
+            "instanceID": 0
+        },
+        "probeVolumeOffsetDebugShader": {
+            "instanceID": 0
+        },
+        "probeVolumeSamplingDebugShader": {
+            "instanceID": 0
+        },
+        "probeSamplingDebugMesh": {
+            "instanceID": 0
+        },
+        "probeSamplingDebugTexture": {
+            "instanceID": 0
+        },
+        "probeVolumeBlendStatesCS": {
+            "instanceID": 0
+        }
+    },
+    "m_RendererFeatures": [],
+    "m_RendererFeatureMap": [],
+    "xrSystemData": {
+        "instanceID": 0
+    },
+    "postProcessData": {
+        "instanceID": 568105584918863906
+    },
+    "m_AssetVersion": 3,
+    "m_PrepassLayerMask": {
+        "serializedVersion": "2",
+        "m_Bits": 4294967295
+    },
+    "m_OpaqueLayerMask": {
+        "serializedVersion": "2",
+        "m_Bits": 4294967295
+    },
+    "m_TransparentLayerMask": {
+        "serializedVersion": "2",
+        "m_Bits": 4294967295
+    },
+    "m_DefaultStencilState": {
+        "overrideStencilState": false,
+        "stencilReference": 0,
+        "stencilCompareFunction": 8,
+        "passOperation": 2,
+        "failOperation": 0,
+        "zFailOperation": 0
+    },
+    "m_ShadowTransparentReceive": true,
+    "m_RenderingMode": 2,
+    "m_DepthPrimingMode": 0,
+    "m_CopyDepthMode": 1,
+    "m_DepthAttachmentFormat": 0,
+    "m_DepthTextureFormat": 0,
+    "m_AccurateGbufferNormals": false,
+    "m_IntermediateTextureMode": 1,
+    "m_TileOnlyMode": false
+}}

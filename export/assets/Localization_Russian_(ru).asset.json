@@ -1,0 +1,16 @@
+{"_type":"UnityEngine.Localization.Locale","_path":"Assets/Project/Localization/Russian (ru).asset","data":{
+    "m_Identifier": {
+        "m_Code": "ru"
+    },
+    "m_Metadata": {
+        "m_Items": []
+    },
+    "m_LocaleName": "Russian (ru)",
+    "m_CustomFormatCultureCode": "",
+    "m_UseCustomFormatter": false,
+    "m_SortOrder": 10000,
+    "references": {
+        "version": 2,
+        "RefIds": []
+    }
+}}

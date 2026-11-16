@@ -1,0 +1,7 @@
+{
+  "pixelSpacing": 24,
+  "centerOnOrigin": true,
+  "alphaCutoff": 0.02,
+  "treatBlackAsEmpty": true,
+  "pixelStride": 1
+}

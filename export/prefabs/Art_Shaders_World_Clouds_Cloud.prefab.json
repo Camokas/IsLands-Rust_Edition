@@ -1,0 +1,1 @@
+{"path":"Assets/Project/Art/Shaders/World/Clouds/Cloud.prefab","root":{"name":"Cloud","active":true,"layer":"Default","tag":"Untagged","pos":[0,0,0],"rot":[0,0,0],"scale":[1,1,1],"components":[{"type":"UnityEngine.MeshFilter"},{"type":"UnityEngine.MeshRenderer","material":"CloudsMat"}],"children":[]}}

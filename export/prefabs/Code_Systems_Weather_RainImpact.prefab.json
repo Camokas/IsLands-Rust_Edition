@@ -1,0 +1,1 @@
+{"path":"Assets/Project/Code/Systems/Weather/RainImpact.prefab","root":{"name":"RainImpact","active":true,"layer":"Default","tag":"Untagged","pos":[0,0,0],"rot":[0,0,0],"scale":[1,1,1],"components":[{"type":"UnityEngine.ParticleSystem"},{"type":"UnityEngine.ParticleSystemRenderer"}],"children":[]}}

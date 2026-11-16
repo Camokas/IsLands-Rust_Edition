@@ -1,0 +1,88 @@
+{"_type":"PlayerSfxDatabase","_path":"Assets/Project/Code/Gameplay/Player/PlayerSfxDB.asset","data":{
+    "entries": [
+        {
+            "evt": 0,
+            "isUI": false,
+            "volume": 1.0,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "clips": [
+                {
+                    "instanceID": 568105584918875430
+                }
+            ]
+        },
+        {
+            "evt": 1,
+            "isUI": false,
+            "volume": 1.0,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "clips": [
+                {
+                    "instanceID": 568105584918875432
+                }
+            ]
+        },
+        {
+            "evt": 2,
+            "isUI": false,
+            "volume": 1.0,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "clips": [
+                {
+                    "instanceID": 568105584918875434
+                }
+            ]
+        },
+        {
+            "evt": 3,
+            "isUI": false,
+            "volume": 0.75,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "clips": [
+                {
+                    "instanceID": 568105584918875436
+                },
+                {
+                    "instanceID": 568105584918875438
+                },
+                {
+                    "instanceID": 568105584918875440
+                }
+            ]
+        },
+        {
+            "evt": 4,
+            "isUI": false,
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "clips": [
+                {
+                    "instanceID": 568105584918875442
+                },
+                {
+                    "instanceID": 568105584918875444
+                },
+                {
+                    "instanceID": 568105584918875446
+                }
+            ]
+        },
+        {
+            "evt": 7,
+            "isUI": false,
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "clips": [
+                {
+                    "instanceID": 568105584918875448
+                }
+            ]
+        }
+    ]
+}}

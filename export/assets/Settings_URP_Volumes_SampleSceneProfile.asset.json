@@ -1,0 +1,16 @@
+{"_type":"UnityEngine.Rendering.VolumeProfile","_path":"Assets/Project/Settings/URP/Volumes/SampleSceneProfile.asset","data":{
+    "components": [
+        {
+            "instanceID": 568105584918877838
+        },
+        {
+            "instanceID": 568105584918877840
+        },
+        {
+            "instanceID": 568105584918877842
+        },
+        {
+            "instanceID": 568105584918877844
+        }
+    ]
+}}

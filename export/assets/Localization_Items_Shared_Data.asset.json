@@ -1,0 +1,1155 @@
+{"_type":"UnityEngine.Localization.Tables.SharedTableData","_path":"Assets/Project/Localization/Items Shared Data.asset","data":{
+    "m_TableCollectionName": "Items",
+    "m_TableCollectionNameGuidString": "ac5d8ea8529b84440823e27be1f8bcd3",
+    "m_Entries": [
+        {
+            "m_Id": 18573893632,
+            "m_Key": "BlocksGroup",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419584,
+            "m_Key": "ToolsGroup",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419585,
+            "m_Key": "WorkplacesGroup",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419586,
+            "m_Key": "FoodGroup",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613888,
+            "m_Key": "MaterialsGroup",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613889,
+            "m_Key": "FloraGroup",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613890,
+            "m_Key": "DirtBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613891,
+            "m_Key": "DirtMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613892,
+            "m_Key": "DirtPart",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613893,
+            "m_Key": "DirtMuchParts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613894,
+            "m_Key": "GrassBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613895,
+            "m_Key": "GrassMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613896,
+            "m_Key": "GrassPart",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613897,
+            "m_Key": "GrassMuchParts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613898,
+            "m_Key": "StoneBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613899,
+            "m_Key": "StoneMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613900,
+            "m_Key": "StonePart",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613901,
+            "m_Key": "StoneMuchParts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613902,
+            "m_Key": "SandBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613903,
+            "m_Key": "SandMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613904,
+            "m_Key": "SandPart",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613905,
+            "m_Key": "SandMuchParts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613906,
+            "m_Key": "ForestFloorBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613907,
+            "m_Key": "ForestFloorMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613908,
+            "m_Key": "OakBoardsBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613909,
+            "m_Key": "MuchOakBoardsBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613910,
+            "m_Key": "OakBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613911,
+            "m_Key": "MuchOakBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613912,
+            "m_Key": "Stick",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613913,
+            "m_Key": "MuchSticks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613914,
+            "m_Key": "StoneAxe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613915,
+            "m_Key": "StonePickaxe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613916,
+            "m_Key": "StoneShovel",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613917,
+            "m_Key": "CactusNeedles",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613918,
+            "m_Key": "MuchCactusNeedles",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613919,
+            "m_Key": "CactusPulp",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613920,
+            "m_Key": "MuchCactusPulp",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613921,
+            "m_Key": "Campfire",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613922,
+            "m_Key": "RabbitMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613923,
+            "m_Key": "MuchRabbitMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613924,
+            "m_Key": "RoastRabbitMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613925,
+            "m_Key": "MuchRoastRabbitMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613926,
+            "m_Key": "Coal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613927,
+            "m_Key": "MuchCoal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613928,
+            "m_Key": "ClayBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613929,
+            "m_Key": "ManyClayBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613930,
+            "m_Key": "Clay",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613931,
+            "m_Key": "MuchClay",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613932,
+            "m_Key": "BrickBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613933,
+            "m_Key": "ManyBrickBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613934,
+            "m_Key": "Brick",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613935,
+            "m_Key": "ManyBricks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613936,
+            "m_Key": "BirchBoardsBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613937,
+            "m_Key": "MuchBirchBoardsBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613938,
+            "m_Key": "BirchBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613939,
+            "m_Key": "MuchBirchBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613940,
+            "m_Key": "TaigaGrassBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613941,
+            "m_Key": "MuchTaigaGrassBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613942,
+            "m_Key": "PineBoardsBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613943,
+            "m_Key": "MuchPineBoardsBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613944,
+            "m_Key": "PineBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613945,
+            "m_Key": "MuchPineBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613946,
+            "m_Key": "RawPotato",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613947,
+            "m_Key": "LotRawPotato",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613948,
+            "m_Key": "BonfireFriedPotato",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613949,
+            "m_Key": "LotBonfireFriedPotatos",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613950,
+            "m_Key": "BoarMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613951,
+            "m_Key": "LotBoarMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613952,
+            "m_Key": "RoastedBoarMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613953,
+            "m_Key": "LotRoastedBoarMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613954,
+            "m_Key": "ClayOven",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613955,
+            "m_Key": "FrozenDirtBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613956,
+            "m_Key": "FrozenDirtMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613957,
+            "m_Key": "FrozenStoneBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613958,
+            "m_Key": "FrozenStoneMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613959,
+            "m_Key": "FrozenGrassBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613960,
+            "m_Key": "FrozenGrassMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613961,
+            "m_Key": "BubbleIceBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613962,
+            "m_Key": "BubbleIceMuchBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613963,
+            "m_Key": "SequoiaBoardsBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613964,
+            "m_Key": "MuchSequoiaBoardsBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613965,
+            "m_Key": "SequoiaBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613966,
+            "m_Key": "MuchSequoiaBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613967,
+            "m_Key": "RowanBoardsBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613968,
+            "m_Key": "MuchRowanBoardsBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613969,
+            "m_Key": "RowanBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613970,
+            "m_Key": "MuchRowanBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613971,
+            "m_Key": "RowanBerries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613972,
+            "m_Key": "MuchRowanBerries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613973,
+            "m_Key": "SeaBuchthornBoardsBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613974,
+            "m_Key": "MuchSeaBuchthornBoardsBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613975,
+            "m_Key": "SeaBuchthornBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613976,
+            "m_Key": "MuchSeaBuchthornBoards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613977,
+            "m_Key": "SeaBuchthornBerries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613978,
+            "m_Key": "MuchSeaBuchthornBerries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613979,
+            "m_Key": "OakSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613980,
+            "m_Key": "LotOakSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613981,
+            "m_Key": "BirchSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613982,
+            "m_Key": "LotBirchSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613983,
+            "m_Key": "PineSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613984,
+            "m_Key": "LotPineSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613985,
+            "m_Key": "SequoiaSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613986,
+            "m_Key": "LotSequoiaSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613987,
+            "m_Key": "RowanSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613988,
+            "m_Key": "LotRowanSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613989,
+            "m_Key": "SeaBuchthornSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613990,
+            "m_Key": "LotSeaBuchthornSprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613991,
+            "m_Key": "Flint",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613992,
+            "m_Key": "LotFlint",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613993,
+            "m_Key": "Rope",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613994,
+            "m_Key": "MuchRope",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613995,
+            "m_Key": "AmberOre",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613996,
+            "m_Key": "LotAmberOre",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613997,
+            "m_Key": "Torch",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613998,
+            "m_Key": "IronOre",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613999,
+            "m_Key": "LotIronOres",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614000,
+            "m_Key": "IronIngor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614001,
+            "m_Key": "LotIronIngors",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614002,
+            "m_Key": "IronAxe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614003,
+            "m_Key": "IronPickaxe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614004,
+            "m_Key": "IronShovel",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614005,
+            "m_Key": "MeadowMushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614006,
+            "m_Key": "ForestCapMushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614007,
+            "m_Key": "BogMushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614008,
+            "m_Key": "FrostMushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614009,
+            "m_Key": "LotMeadowMushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614010,
+            "m_Key": "LotForestCapMushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614011,
+            "m_Key": "LotBogMushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614012,
+            "m_Key": "LotFrostMushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614013,
+            "m_Key": "Bone",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614014,
+            "m_Key": "LotBones",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614015,
+            "m_Key": "BoneMeal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614016,
+            "m_Key": "LotBonesMeal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614017,
+            "m_Key": "BoneNeedle",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614018,
+            "m_Key": "LotBoneNeedles",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614019,
+            "m_Key": "Bag",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614020,
+            "m_Key": "LotBags",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614021,
+            "m_Key": "Pelt",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614022,
+            "m_Key": "MuchPelts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614023,
+            "m_Key": "Quartz",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614024,
+            "m_Key": "MuchQuartz",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614029,
+            "m_Key": "WormMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614030,
+            "m_Key": "MuchWormMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614031,
+            "m_Key": "RoastedWormMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614032,
+            "m_Key": "MuchRoastedWormMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614033,
+            "m_Key": "SpiderWeb",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614034,
+            "m_Key": "MuchSpiderWeb",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614025,
+            "m_Key": "QuartzBricksBlock",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614026,
+            "m_Key": "MuchQuartzBricksBlocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614027,
+            "m_Key": "StrawPart",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614028,
+            "m_Key": "StrawMuchParts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614035,
+            "m_Key": "WolfMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614036,
+            "m_Key": "MuchWolfMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614037,
+            "m_Key": "RoastedWolfMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614038,
+            "m_Key": "MuchRoastedWolfMeat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129536,
+            "m_Key": "Tooltip_ItemWithCount",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129537,
+            "m_Key": "Tooltip_ArmorDetails",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129538,
+            "m_Key": "Tooltip_ArmorMaterialsNone",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129539,
+            "m_Key": "AssembledArmor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129540,
+            "m_Key": "Assembled Armor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129541,
+            "m_Key": "ArmorTable",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        }
+    ],
+    "m_Metadata": {
+        "m_Items": []
+    },
+    "m_KeyGenerator": {
+        "rid": 1000
+    },
+    "references": {
+        "version": 2,
+        "RefIds": [
+            {
+                "rid": 1000,
+                "type": {
+                    "class": "DistributedUIDGenerator",
+                    "ns": "UnityEngine.Localization.Tables",
+                    "asm": "Unity.Localization"
+                },
+                "data": {
+                    "m_CustomEpoch": 1769868422690
+                }
+            }
+        ]
+    }
+}}

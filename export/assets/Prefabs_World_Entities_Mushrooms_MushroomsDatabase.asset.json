@@ -1,0 +1,132 @@
+{"_type":"MushroomsDatabase","_path":"Assets/Project/Prefabs/World/Entities/Mushrooms/MushroomsDatabase.asset","data":{
+    "mushrooms": [
+        {
+            "type": 0,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872072
+                    },
+                    "stats": {
+                        "neededTool": 0,
+                        "drop": [
+                            {
+                                "item": 762,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 0,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.15000000596046449,
+                                "z": 0.0
+                            },
+                            "radius": 0.15000000596046449,
+                            "height": 0.0,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 1,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872068
+                    },
+                    "stats": {
+                        "neededTool": 0,
+                        "drop": [
+                            {
+                                "item": 763,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 0,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.15000000596046449,
+                                "z": 0.0
+                            },
+                            "radius": 0.15000000596046449,
+                            "height": 0.0,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 2,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872054
+                    },
+                    "stats": {
+                        "neededTool": 0,
+                        "drop": [
+                            {
+                                "item": 764,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 0,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.15000000596046449,
+                                "z": 0.0
+                            },
+                            "radius": 0.15000000596046449,
+                            "height": 0.0,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 3,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872070
+                    },
+                    "stats": {
+                        "neededTool": 0,
+                        "drop": [
+                            {
+                                "item": 765,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 0,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.15000000596046449,
+                                "z": 0.0
+                            },
+                            "radius": 0.15000000596046449,
+                            "height": 0.0,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}}

@@ -1,0 +1,3630 @@
+{"_type":"StructuresDatabase","_path":"Assets/Project/Code/Gameplay/Entities/Structures/StructuresDatabase.asset","data":{
+    "prototypes": [
+        {
+            "id": "Cactus",
+            "prefab": {
+                "instanceID": 568105584918875138
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.25,
+                "octaves": 2
+            },
+            "height01": {
+                "x": 0.30000001192092898,
+                "y": 1.0
+            },
+            "spawnChance": 0.3499999940395355,
+            "gridStep": 6.0,
+            "allowedTopBlocks": [
+                6
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                1
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 3,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 30
+        },
+        {
+            "id": "Oak 0",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 21,
+                "frequency": 0.009999999776482582,
+                "threshold": 0.550000011920929,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.05000000074505806,
+            "gridStep": 2.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Oak 1",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 21,
+                "frequency": 0.009999999776482582,
+                "threshold": 0.6499999761581421,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 3.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 1,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Oak 2",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 21,
+                "frequency": 0.009999999776482582,
+                "threshold": 0.75,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.30000001192092898,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 2,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Oak_WithoutFoliage",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 21,
+                "frequency": 0.009999999776482582,
+                "threshold": 0.75,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 5.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 3,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Birch 0",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.019999999552965165,
+                "threshold": 0.550000011920929,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.05000000074505806,
+            "gridStep": 2.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 1,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Birch 1",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.019999999552965165,
+                "threshold": 0.6499999761581421,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 3.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 1,
+            "variantIndex": 1,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Birch 2",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.019999999552965165,
+                "threshold": 0.75,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.20000000298023225,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 1,
+            "variantIndex": 2,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Birch_WithoutFoliage",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.75,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 6.0,
+            "allowedTopBlocks": [
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 1,
+            "variantIndex": 3,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Plains Grass",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.75,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                1
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871686
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871688
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871690
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Plains Grass 1",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.25,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                1
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871674
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871676
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871678
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Pine 0",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 23,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.4000000059604645,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.5,
+            "gridStep": 2.0,
+            "allowedTopBlocks": [
+                10,
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 2,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Pine 1",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 24,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.4000000059604645,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.5,
+            "gridStep": 3.0,
+            "allowedTopBlocks": [
+                10,
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 2,
+            "variantIndex": 1,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Pine 2",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 25,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.4000000059604645,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.5,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                10,
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 2,
+            "variantIndex": 2,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Pine_WithoutFoliage",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.75,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 6.0,
+            "allowedTopBlocks": [
+                10,
+                1,
+                2,
+                4
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 2,
+            "variantIndex": 3,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Taiga Grass",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.25,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                10,
+                1,
+                4
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871680
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871682
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871684
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Taiga Grass 1",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.5,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                10,
+                1
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871696
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871698
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871700
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "PotatoPlant",
+            "prefab": {
+                "instanceID": 568105584918874526
+            },
+            "noise": {
+                "seedOffset": 27,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.20000000298023225,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                1,
+                2
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0,
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Frozen Grass",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.25,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                15
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871668
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871670
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871672
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Frozen Grass 1",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.5,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                15
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871644
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871646
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871648
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Sequoia 0",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 21,
+                "frequency": 0.009999999776482582,
+                "threshold": 0.10000000149011612,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.25,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 4,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Sequoia 1",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 21,
+                "frequency": 0.009999999776482582,
+                "threshold": 0.25,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.5,
+            "gridStep": 5.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 4,
+            "variantIndex": 1,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Rowan 0",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.009999999776482582,
+                "threshold": 0.009999999776482582,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 5,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Rowan 1",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.0010000000474974514,
+                "threshold": 0.009999999776482582,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 5,
+            "variantIndex": 1,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Rowan 2",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.0010000000474974514,
+                "threshold": 0.009999999776482582,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 5,
+            "variantIndex": 2,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "SeaBuchthorn 0",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.0010000000474974514,
+                "threshold": 0.009999999776482582,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 6,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "SeaBuchthorn 1",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.0010000000474974514,
+                "threshold": 0.009999999776482582,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 6,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "SeaBuchthorn 2",
+            "prefab": {
+                "instanceID": 568105584918875140
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.0010000000474974514,
+                "threshold": 0.009999999776482582,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 6,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "FrozenDrift",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 19,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.5,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                15
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871638
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871640
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871642
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Taiga Bush",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 20,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.08500000089406967,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.06499999761581421,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                10,
+                1,
+                4
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871702
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871704
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871706
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Taiga Flower",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.014999999664723874,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.0010000000474974514,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                10,
+                1,
+                4
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871708
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871710
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871712
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Resourse_GPU_Stick ",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 20,
+                "frequency": 0.25,
+                "threshold": 0.949999988079071,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                1,
+                10,
+                15
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                0,
+                2,
+                3
+            ],
+            "uniformScale": {
+                "x": 0.25,
+                "y": 0.25
+            },
+            "yRotationJitter": {
+                "x": -180.0,
+                "y": 180.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918866036
+            },
+            "cellSize": 0.25,
+            "yOffset": -0.5,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [
+                {
+                    "item": 82,
+                    "minDrop": 1,
+                    "maxDrop": 1,
+                    "chance": 0.0
+                }
+            ],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871656
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871658
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871660
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Resourse_GPU_Stone ",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 21,
+                "frequency": 0.25,
+                "threshold": 0.9649999737739563,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 2.0,
+            "allowedTopBlocks": [
+                1,
+                10,
+                15
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                0,
+                2,
+                3
+            ],
+            "uniformScale": {
+                "x": 0.25,
+                "y": 0.25
+            },
+            "yRotationJitter": {
+                "x": -180.0,
+                "y": 180.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918866036
+            },
+            "cellSize": 0.25,
+            "yOffset": -0.5,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [
+                {
+                    "item": 22,
+                    "minDrop": 1,
+                    "maxDrop": 1,
+                    "chance": 1.0
+                }
+            ],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871662
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871664
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871666
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Resourse_GPU_Flint ",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 22,
+                "frequency": 0.25,
+                "threshold": 0.9800000190734863,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                1,
+                10,
+                15
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                0,
+                2,
+                3
+            ],
+            "uniformScale": {
+                "x": 0.25,
+                "y": 0.25
+            },
+            "yRotationJitter": {
+                "x": -180.0,
+                "y": 180.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918866036
+            },
+            "cellSize": 0.25,
+            "yOffset": -0.5,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [
+                {
+                    "item": 652,
+                    "minDrop": 1,
+                    "maxDrop": 1,
+                    "chance": 1.0
+                }
+            ],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871650
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871652
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871654
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Amber_Ore 0",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 25,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8500000238418579,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.20000000298023225,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                10,
+                2,
+                3
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Amber_Ore 1",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 25,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8500000238418579,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.20000000298023225,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                10,
+                2,
+                3
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 1,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Amber_Ore 2",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 25,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8500000238418579,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.20000000298023225,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                10,
+                2,
+                3
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 2,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Iron_Ore 0",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.03999999910593033,
+                "threshold": 0.9399999976158142,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.25,
+                "y": 0.800000011920929
+            },
+            "spawnChance": 0.4000000059604645,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                1,
+                10,
+                2,
+                3
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0,
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 1,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Iron_Ore 1",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.03999999910593033,
+                "threshold": 0.9300000071525574,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.25,
+                "y": 0.800000011920929
+            },
+            "spawnChance": 0.5,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                1,
+                10,
+                2,
+                3
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0,
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 1,
+            "oreVariantIndex": 1,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Iron_Ore 2",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.03999999910593033,
+                "threshold": 0.9200000166893005,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.25,
+                "y": 0.800000011920929
+            },
+            "spawnChance": 0.6000000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                1,
+                10,
+                2,
+                3
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0,
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 1,
+            "oreVariantIndex": 2,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "MeadowMushroom",
+            "prefab": {
+                "instanceID": 568105584918875144
+            },
+            "noise": {
+                "seedOffset": 50,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                1,
+                2
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "ForestCapMushroom",
+            "prefab": {
+                "instanceID": 568105584918875144
+            },
+            "noise": {
+                "seedOffset": 51,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                1,
+                10,
+                2
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                0,
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 1,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "BogMushroom",
+            "prefab": {
+                "instanceID": 568105584918875144
+            },
+            "noise": {
+                "seedOffset": 50,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                10,
+                4,
+                2
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                2
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 2,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "FrostMushroom",
+            "prefab": {
+                "instanceID": 568105584918875144
+            },
+            "noise": {
+                "seedOffset": 50,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.550000011920929,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                13,
+                15
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 3,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "AnimalBones 0",
+            "prefab": {
+                "instanceID": 568105584918875146
+            },
+            "noise": {
+                "seedOffset": 55,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.30000001192092898,
+                "y": 1.0
+            },
+            "spawnChance": 0.05000000074505806,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                15,
+                14,
+                13,
+                6
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                1,
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "AnimalBones 1",
+            "prefab": {
+                "instanceID": 568105584918875146
+            },
+            "noise": {
+                "seedOffset": 56,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.30000001192092898,
+                "y": 1.0
+            },
+            "spawnChance": 0.06499999761581421,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                15,
+                14,
+                13,
+                6
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                1,
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 1,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "AnimalBones 2",
+            "prefab": {
+                "instanceID": 568105584918875146
+            },
+            "noise": {
+                "seedOffset": 57,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.5,
+                "octaves": 3
+            },
+            "height01": {
+                "x": 0.30000001192092898,
+                "y": 1.0
+            },
+            "spawnChance": 0.07999999821186066,
+            "gridStep": 4.0,
+            "allowedTopBlocks": [
+                15,
+                14,
+                13,
+                6
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                1,
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 2,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": true,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Sandy Grass",
+            "prefab": {
+                "instanceID": 0
+            },
+            "noise": {
+                "seedOffset": 32,
+                "frequency": 0.15000000596046449,
+                "threshold": 0.8500000238418579,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.0,
+                "y": 1.0
+            },
+            "spawnChance": 0.8500000238418579,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                6
+            ],
+            "maxSlopeDeg": 60.0,
+            "allowedBiomes": [
+                1
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 0,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": true,
+            "grassBillboard": {
+                "instanceID": 568105584918791198
+            },
+            "grassMaterial": {
+                "instanceID": 568105584918868450
+            },
+            "cellSize": 0.25,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": -0.5,
+                "y": 0.5
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871692
+                    },
+                    "weight": 0.5
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871694
+                    },
+                    "weight": 0.5
+                }
+            ],
+            "maxPerChunk": 1000
+        },
+        {
+            "id": "Quartz_Ore 0",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.03999999910593033,
+                "threshold": 0.9399999976158142,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.25,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                15,
+                13,
+                14
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 2,
+            "oreVariantIndex": 0,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Quartz_Ore 1",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.03999999910593033,
+                "threshold": 0.9300000071525574,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.25,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                15,
+                13,
+                14
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 2,
+            "oreVariantIndex": 1,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        },
+        {
+            "id": "Quartz_Ore 2",
+            "prefab": {
+                "instanceID": 568105584918875142
+            },
+            "noise": {
+                "seedOffset": 26,
+                "frequency": 0.03999999910593033,
+                "threshold": 0.9200000166893005,
+                "octaves": 1
+            },
+            "height01": {
+                "x": 0.25,
+                "y": 1.0
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 1.0,
+            "allowedTopBlocks": [
+                15,
+                13,
+                14
+            ],
+            "maxSlopeDeg": 0.0,
+            "allowedBiomes": [
+                3
+            ],
+            "uniformScale": {
+                "x": 1.0,
+                "y": 1.0
+            },
+            "yRotationJitter": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "treeType": 0,
+            "variantIndex": 0,
+            "oreType": 2,
+            "oreVariantIndex": 2,
+            "mushroomType": 0,
+            "mushroomVariantIndex": 0,
+            "animalBonesType": 0,
+            "animalBonesVariantIndex": 0,
+            "placedStructureId": "",
+            "renderViaGPU": false,
+            "grassBillboard": {
+                "instanceID": 0
+            },
+            "grassMaterial": {
+                "instanceID": 0
+            },
+            "cellSize": 1.0,
+            "yOffset": 0.0,
+            "randomOffsetXZ": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "gpuBaseRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gpuDrops": [],
+            "spawnPotatoFullyGrown": false,
+            "sprites": [],
+            "maxPerChunk": 100
+        }
+    ]
+}}

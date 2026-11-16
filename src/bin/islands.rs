@@ -1,0 +1,930 @@
+//! Islands (Rust port) - base game: window, world streaming, third-person player.
+use glam::{Mat4, Vec3};
+use islands::assets::Assets;
+use islands::biomes::BiomeDatabase;
+use islands::mapgen::MapGenConfig;
+use islands::mesher::{mesh_chunk, Vertex};
+use islands::player::{Player, FIXED_DT, MOVE_SPEED};
+use islands::store::World;
+use islands::world::WorldGenConfig;
+use std::collections::{HashMap, HashSet};
+use std::sync::mpsc::{channel, Receiver, Sender};
+use std::sync::{Arc, Mutex};
+use std::time::Instant;
+use wgpu::util::DeviceExt;
+use winit::application::ApplicationHandler;
+use winit::event::{ElementState, MouseButton, MouseScrollDelta, WindowEvent};
+use winit::event_loop::{ActiveEventLoop, ControlFlow, EventLoop};
+use winit::keyboard::{KeyCode, PhysicalKey};
+use winit::window::{Window, WindowId};
+
+const BIOMES_JSON: &str = include_str!("../../data/biomes.json");
+const MAPGEN_JSON: &str = include_str!("../../data/mapgen.json");
+const WORLDGEN_JSON: &str = include_str!("../../data/worldgen.json");
+const ATLAS_PNG: &[u8] = include_bytes!("../../data/blocks_atlas.png");
+
+#[repr(C)]
+#[derive(Clone, Copy, bytemuck::Pod, bytemuck::Zeroable)]
+struct Globals {
+    view_proj: [[f32; 4]; 4],
+    cam_pos: [f32; 4],
+    fog: [f32; 4],
+    sun_dir: [f32; 4],
+}
+
+struct GpuChunk {
+    vb: wgpu::Buffer,
+    ib: wgpu::Buffer,
+    index_count: u32,
+}
+
+struct Gfx {
+    window: Arc<Window>,
+    surface: wgpu::Surface<'static>,
+    device: wgpu::Device,
+    queue: wgpu::Queue,
+    config: wgpu::SurfaceConfiguration,
+    pipeline: wgpu::RenderPipeline,
+    bind_group: wgpu::BindGroup,
+    globals_buf: wgpu::Buffer,
+    depth: wgpu::TextureView,
+    sprite: SpriteGpu,
+    char_atlas: Option<AtlasGpu>,
+}
+
+#[repr(C)]
+#[derive(Clone, Copy, bytemuck::Pod, bytemuck::Zeroable)]
+struct SVert {
+    pivot: [f32; 3],
+    off: [f32; 2],
+    texel: [f32; 2],
+    light: f32,
+}
+
+struct SpriteGpu {
+    pipeline: wgpu::RenderPipeline,
+    bgl: wgpu::BindGroupLayout,
+}
+
+struct AtlasGpu {
+    bind_group: wgpu::BindGroup,
+    png: String,
+}
+
+struct Request {
+    cx: i32,
+    cz: i32,
+}
+
+struct Built {
+    cx: i32,
+    cz: i32,
+    vertices: Vec<Vertex>,
+    indices: Vec<u32>,
+}
+
+struct App {
+    gfx: Option<Gfx>,
+    world: Arc<World>,
+    player: Player,
+    chunks: HashMap<(i32, i32), GpuChunk>,
+    pending: HashSet<(i32, i32)>,
+    req_tx: Sender<Request>,
+    built_rx: Receiver<Built>,
+    keys: HashSet<KeyCode>,
+    yaw: f32,
+    pitch: f32,
+    radius: f32,
+    dragging: bool,
+    last_cursor: Option<(f64, f64)>,
+    accum: f32,
+    last_frame: Instant,
+    fps_timer: Instant,
+    frames: u32,
+    draw_dist: i32,
+    vsync: bool,
+    jump_pressed: bool,
+    last_stream_chunk: (i32, i32),
+    start: Instant,
+    player_buf: Option<GpuChunk>,
+    assets: Option<Assets>,
+    facing: f32,
+    anim_time: f32,
+    air_time: f32,
+    autoquit: Option<f32>,
+    total_frames: u64,
+    quit: bool,
+    min_fps: f32,
+}
+
+fn arg_value(name: &str) -> Option<String> {
+    let a: Vec<String> = std::env::args().collect();
+    a.iter().position(|x| x == name).and_then(|i| a.get(i + 1).cloned())
+}
+
+fn has_flag(name: &str) -> bool {
+    std::env::args().any(|x| x == name)
+}
+
+impl App {
+    fn new() -> Self {
+        let db: BiomeDatabase = serde_json::from_str(BIOMES_JSON).expect("biomes");
+        let mg: MapGenConfig = serde_json::from_str(MAPGEN_JSON).expect("mapgen");
+        let wg: WorldGenConfig = serde_json::from_str(WORLDGEN_JSON).expect("worldgen");
+        let seed: i32 = arg_value("--seed").and_then(|s| s.parse().ok()).unwrap_or_else(|| {
+            let t = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_nanos() as u64;
+            (t as u32 & 0x7FFF_FFFF) as i32
+        });
+        let t = Instant::now();
+        let world = Arc::new(World::new(seed, &db, &mg, &wg));
+        println!("world seed {seed}: {} islands in {:.1} ms", world.island_count(), t.elapsed().as_secs_f64() * 1000.0);
+
+        // spawn on top of the central island
+        let (sx, sz) = (0, 0);
+        let sy = world.surface_y(sx, sz).unwrap_or(64);
+        let player = Player::new([sx as f32 + 0.5, sy as f32 + 1.0, sz as f32 + 0.5]);
+
+        // worker threads
+        let (req_tx, req_rx) = channel::<Request>();
+        let (built_tx, built_rx) = channel::<Built>();
+        let req_rx = Arc::new(Mutex::new(req_rx));
+        let workers = std::thread::available_parallelism().map(|n| n.get().saturating_sub(1).max(1)).unwrap_or(2);
+        for _ in 0..workers {
+            let rx = req_rx.clone();
+            let tx = built_tx.clone();
+            let w = world.clone();
+            std::thread::spawn(move || loop {
+                let r = { rx.lock().unwrap().recv() };
+                let r = match r { Ok(r) => r, Err(_) => break };
+                let (vertices, indices) = match w.chunk(r.cx, r.cz) {
+                    Some(c) => {
+                        let m = mesh_chunk(&c.types, r.cx, r.cz, |x, y, z| w.block(x, y, z));
+                        (m.vertices, m.indices)
+                    }
+                    None => (Vec::new(), Vec::new()),
+                };
+                if tx.send(Built { cx: r.cx, cz: r.cz, vertices, indices }).is_err() {
+                    break;
+                }
+            });
+        }
+
+        App {
+            gfx: None,
+            world,
+            player,
+            chunks: HashMap::new(),
+            pending: HashSet::new(),
+            req_tx,
+            built_rx,
+            keys: HashSet::new(),
+            yaw: 0.0,
+            pitch: 16.7_f32.to_radians(),
+            radius: (10.0f32 * 10.0 + 30.0 * 30.0).sqrt(),
+            dragging: false,
+            last_cursor: None,
+            accum: 0.0,
+            last_frame: Instant::now(),
+            fps_timer: Instant::now(),
+            frames: 0,
+            draw_dist: arg_value("--draw").and_then(|s| s.parse().ok()).unwrap_or(8),
+            vsync: !has_flag("--novsync"),
+            jump_pressed: false,
+            last_stream_chunk: (i32::MIN, i32::MIN),
+            start: Instant::now(),
+            player_buf: None,
+            assets: Assets::locate().and_then(|d| Assets::load(&d)),
+            facing: 0.0,
+            anim_time: 0.0,
+            air_time: 0.0,
+            autoquit: arg_value("--autoquit").and_then(|s| s.parse().ok()),
+            total_frames: 0,
+            quit: false,
+            min_fps: f32::MAX,
+        }
+    }
+
+    fn init_gfx(&mut self, event_loop: &ActiveEventLoop) {
+        let attrs = Window::default_attributes()
+            .with_title("Islands (Rust)")
+            .with_inner_size(winit::dpi::LogicalSize::new(1280.0, 720.0));
+        let window = Arc::new(event_loop.create_window(attrs).expect("window"));
+        let instance = wgpu::Instance::default();
+        let surface = instance.create_surface(window.clone()).expect("surface");
+        let adapter = pollster::block_on(instance.request_adapter(&wgpu::RequestAdapterOptions {
+            power_preference: wgpu::PowerPreference::HighPerformance,
+            compatible_surface: Some(&surface),
+            force_fallback_adapter: false,
+            ..Default::default()
+        }))
+        .expect("adapter");
+        println!("GPU: {:?}", adapter.get_info().name);
+        let (device, queue) = pollster::block_on(adapter.request_device(&wgpu::DeviceDescriptor::default())).expect("device");
+
+        let size = window.inner_size();
+        let caps = surface.get_capabilities(&adapter);
+        let format = caps.formats.iter().copied().find(|f| f.is_srgb()).unwrap_or(caps.formats[0]);
+        let present_mode = if self.vsync { wgpu::PresentMode::Fifo } else if caps.present_modes.contains(&wgpu::PresentMode::Immediate) { wgpu::PresentMode::Immediate } else { wgpu::PresentMode::Mailbox };
+        let mut config = surface.get_default_config(&adapter, size.width.max(1), size.height.max(1)).expect("surface config");
+        config.format = format;
+        config.present_mode = present_mode;
+        config.desired_maximum_frame_latency = 2;
+        surface.configure(&device, &config);
+
+        let (pipeline, bind_group, globals_buf) = create_pipeline_resources(&device, &queue, format);
+        let depth = make_depth(&device, config.width, config.height);
+        let sprite = create_sprite_pipeline(&device, format);
+        let char_atlas = self.assets.as_ref().and_then(|a| load_atlas(&device, &queue, &sprite, &globals_buf, a, "Art_Sprites_Player_CharFullSprite.png"));
+
+        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas });
+    }
+
+    fn stream_chunks(&mut self) {
+        let pcx = (self.player.pos[0].floor() as i32).div_euclid(16);
+        let pcz = (self.player.pos[2].floor() as i32).div_euclid(16);
+        if (pcx, pcz) != self.last_stream_chunk {
+            self.last_stream_chunk = (pcx, pcz);
+            let r = self.draw_dist;
+            // request nearest first
+            let mut wanted: Vec<(i32, i32, i32)> = Vec::new();
+            for dz in -r..=r {
+                for dx in -r..=r {
+                    let d2 = dx * dx + dz * dz;
+                    if d2 > r * r {
+                        continue;
+                    }
+                    let key = (pcx + dx, pcz + dz);
+                    if self.chunks.contains_key(&key) || self.pending.contains(&key) {
+                        continue;
+                    }
+                    wanted.push((d2, key.0, key.1));
+                }
+            }
+            wanted.sort();
+            for (_, cx, cz) in wanted {
+                self.pending.insert((cx, cz));
+                let _ = self.req_tx.send(Request { cx, cz });
+            }
+            // unload far chunks
+            let keep = r + 2;
+            self.chunks.retain(|&(x, z), _| (x - pcx).abs() <= keep && (z - pcz).abs() <= keep);
+            self.world.forget_far(pcx, pcz, keep + 2);
+        }
+    }
+
+    fn upload_built(&mut self) {
+        let gfx = match &self.gfx { Some(g) => g, None => return };
+        let mut n = 0;
+        while let Ok(b) = self.built_rx.try_recv() {
+            self.pending.remove(&(b.cx, b.cz));
+            if !b.indices.is_empty() {
+                let vb = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
+                    label: None,
+                    contents: bytemuck::cast_slice(&b.vertices),
+                    usage: wgpu::BufferUsages::VERTEX,
+                });
+                let ib = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
+                    label: None,
+                    contents: bytemuck::cast_slice(&b.indices),
+                    usage: wgpu::BufferUsages::INDEX,
+                });
+                self.chunks.insert((b.cx, b.cz), GpuChunk { vb, ib, index_count: b.indices.len() as u32 });
+            } else {
+                // empty chunk marker so it is not requested again
+                self.chunks.remove(&(b.cx, b.cz));
+            }
+            n += 1;
+            if n >= 16 { break; }
+        }
+    }
+
+    fn physics(&mut self, dt: f32) {
+        self.accum += dt.min(0.1);
+        let fwd = (self.keys.contains(&KeyCode::KeyW) as i32 - self.keys.contains(&KeyCode::KeyS) as i32) as f32;
+        let right = (self.keys.contains(&KeyCode::KeyD) as i32 - self.keys.contains(&KeyCode::KeyA) as i32) as f32;
+        let (sy, cy) = self.yaw.sin_cos();
+        let mut wish = [fwd * sy + right * cy, fwd * cy - right * sy];
+        let len = (wish[0] * wish[0] + wish[1] * wish[1]).sqrt();
+        if len > 1.0 { wish[0] /= len; wish[1] /= len; }
+        wish = [wish[0] * MOVE_SPEED, wish[1] * MOVE_SPEED];
+        let jump = self.keys.contains(&KeyCode::Space) || self.jump_pressed;
+        while self.accum >= FIXED_DT {
+            self.accum -= FIXED_DT;
+            self.player.step(&self.world, wish, jump);
+        }
+        self.jump_pressed = false;
+        if wish[0] != 0.0 || wish[1] != 0.0 {
+            self.facing = wish[0].atan2(wish[1]);
+        }
+        self.anim_time += dt;
+        if self.player.grounded { self.air_time = 0.0; } else { self.air_time += dt; }
+        if self.player.pos[1] < -50.0 {
+            // fell off the world: back to the spawn island
+            let sy = self.world.surface_y(0, 0).unwrap_or(64);
+            self.player = Player::new([0.5, sy as f32 + 1.0, 0.5]);
+        }
+    }
+
+    fn render(&mut self) {
+        let (w, h) = match &self.gfx { Some(g) => (g.config.width, g.config.height), None => return };
+        if w == 0 || h == 0 { return; }
+
+        let now = Instant::now();
+        let dt = (now - self.last_frame).as_secs_f32();
+        self.last_frame = now;
+        self.physics(dt);
+        self.stream_chunks();
+        self.upload_built();
+
+        // camera (left-handed like Unity)
+        let target = Vec3::new(self.player.pos[0], self.player.pos[1] + 1.0, self.player.pos[2]);
+        let yaw_for_sprite = self.yaw;
+        let (sy, cy) = self.yaw.sin_cos();
+        let (sp, cp) = self.pitch.sin_cos();
+        let fwd = Vec3::new(sy, 0.0, cy);
+        let cam = target - fwd * (cp * self.radius) + Vec3::new(0.0, sp * self.radius, 0.0);
+        let view = glam::camera::lh::view::look_at_mat4(cam, target, Vec3::Y);
+        let proj = glam::camera::lh::proj::directx::perspective(45.0_f32.to_radians(), w as f32 / h as f32, 0.3, 1000.0);
+        let vp = proj * view;
+
+        // player marker
+        self.update_player_marker();
+        let sprite_vb = self.build_player_sprite(yaw_for_sprite);
+
+        let gfx = self.gfx.as_ref().unwrap();
+        let globals = Globals {
+            view_proj: vp.to_cols_array_2d(),
+            cam_pos: [cam.x, cam.y, cam.z, 1.0],
+            fog: [0.62, 0.74, 0.88, 0.0025],
+            sun_dir: [0.35, 0.85, 0.40, 0.45],
+        };
+        gfx.queue.write_buffer(&gfx.globals_buf, 0, bytemuck::bytes_of(&globals));
+
+        let frame = match gfx.surface.get_current_texture() {
+            wgpu::CurrentSurfaceTexture::Success(f) | wgpu::CurrentSurfaceTexture::Suboptimal(f) => f,
+            _ => {
+                gfx.surface.configure(&gfx.device, &gfx.config);
+                return;
+            }
+        };
+        let view_tex = frame.texture.create_view(&wgpu::TextureViewDescriptor::default());
+        let mut enc = gfx.device.create_command_encoder(&wgpu::CommandEncoderDescriptor { label: None });
+        {
+            let mut pass = enc.begin_render_pass(&wgpu::RenderPassDescriptor {
+                label: None,
+                color_attachments: &[Some(wgpu::RenderPassColorAttachment {
+                    view: &view_tex,
+                    depth_slice: None,
+                    resolve_target: None,
+                    ops: wgpu::Operations {
+                        load: wgpu::LoadOp::Clear(wgpu::Color { r: 0.30, g: 0.50, b: 0.80, a: 1.0 }),
+                        store: wgpu::StoreOp::Store,
+                    },
+                })],
+                depth_stencil_attachment: Some(wgpu::RenderPassDepthStencilAttachment {
+                    view: &gfx.depth,
+                    depth_ops: Some(wgpu::Operations { load: wgpu::LoadOp::Clear(1.0), store: wgpu::StoreOp::Store }),
+                    stencil_ops: None,
+                }),
+                timestamp_writes: None,
+                occlusion_query_set: None,
+                multiview_mask: None,
+            });
+            pass.set_pipeline(&gfx.pipeline);
+            pass.set_bind_group(0, &gfx.bind_group, &[]);
+            for c in self.chunks.values() {
+                pass.set_vertex_buffer(0, c.vb.slice(..));
+                pass.set_index_buffer(c.ib.slice(..), wgpu::IndexFormat::Uint32);
+                pass.draw_indexed(0..c.index_count, 0, 0..1);
+            }
+            if let (Some(sv), Some(at)) = (&sprite_vb, &gfx.char_atlas) {
+                pass.set_pipeline(&gfx.sprite.pipeline);
+                pass.set_bind_group(0, &at.bind_group, &[]);
+                pass.set_vertex_buffer(0, sv.slice(..));
+                pass.draw(0..6, 0..1);
+            } else if let Some(p) = &self.player_buf {
+                pass.set_vertex_buffer(0, p.vb.slice(..));
+                pass.set_index_buffer(p.ib.slice(..), wgpu::IndexFormat::Uint32);
+                pass.draw_indexed(0..p.index_count, 0, 0..1);
+            }
+        }
+        gfx.queue.submit(Some(enc.finish()));
+        gfx.window.pre_present_notify();
+        gfx.queue.present(frame);
+
+        self.frames += 1;
+        self.total_frames += 1;
+        if let Some(limit) = self.autoquit {
+            if self.start.elapsed().as_secs_f32() >= limit {
+                let secs = self.start.elapsed().as_secs_f32();
+                println!("autoquit after {:.1}s: {} frames, avg {:.0} FPS, min 0.5s-window {:.0} FPS, chunks {} (+{} pending), player pos {:.1} {:.1} {:.1}, grounded={}",
+                    secs, self.total_frames, self.total_frames as f32 / secs, self.min_fps, self.chunks.len(), self.pending.len(),
+                    self.player.pos[0], self.player.pos[1], self.player.pos[2], self.player.grounded);
+                self.quit = true;
+            }
+        }
+        if self.fps_timer.elapsed().as_secs_f32() >= 0.5 {
+            let fps = self.frames as f32 / self.fps_timer.elapsed().as_secs_f32();
+            if self.start.elapsed().as_secs_f32() > 2.0 && fps < self.min_fps { self.min_fps = fps; }
+            self.frames = 0;
+            self.fps_timer = Instant::now();
+            gfx.window.set_title(&format!(
+                "Islands (Rust) | {:.0} FPS | chunks {} (+{} loading) | pos {:.1} {:.1} {:.1} | seed {}",
+                fps, self.chunks.len(), self.pending.len(), self.player.pos[0], self.player.pos[1], self.player.pos[2], self.world.seed
+            ));
+        }
+    }
+
+    /// Billboard quad (6 vertices) for the player sprite, or None when assets are missing.
+    fn build_player_sprite(&mut self, cam_yaw: f32) -> Option<wgpu::Buffer> {
+        if !has_flag("--sprite") { return None; }
+        let gfx = self.gfx.as_ref()?;
+        gfx.char_atlas.as_ref()?;
+        let verts = player_sprite_verts(self.assets.as_ref()?, &self.player, self.facing, cam_yaw, self.anim_time, self.air_time)?;
+        Some(gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&verts), usage: wgpu::BufferUsages::VERTEX }))
+    }
+
+    fn update_player_marker(&mut self) {
+        // simple wooden box where the player stands (placeholder for the character sprite)
+        let gfx = match &self.gfx { Some(g) => g, None => return };
+        let p = self.player.pos;
+        let (x0, x1) = (p[0] - 0.4, p[0] + 0.4);
+        let (y0, y1) = (p[1], p[1] + 2.0);
+        let (z0, z1) = (p[2] - 0.4, p[2] + 0.4);
+        let tile = [4.0f32, 0.0]; // OakBoards column
+        let mut verts: Vec<Vertex> = Vec::new();
+        let mut idx: Vec<u32> = Vec::new();
+        let faces: [([[f32; 3]; 4], f32); 6] = [
+            ([[x0, y0, z0], [x0, y0, z1], [x0, y1, z1], [x0, y1, z0]], 0.0),
+            ([[x1, y0, z1], [x1, y0, z0], [x1, y1, z0], [x1, y1, z1]], 1.0),
+            ([[x0, y1, z0], [x0, y1, z1], [x1, y1, z1], [x1, y1, z0]], 2.0),
+            ([[x0, y0, z1], [x0, y0, z0], [x1, y0, z0], [x1, y0, z1]], 3.0),
+            ([[x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]], 4.0),
+            ([[x1, y0, z0], [x0, y0, z0], [x0, y1, z0], [x1, y1, z0]], 5.0),
+        ];
+        let uvs = [[0.0, 0.0], [1.0, 0.0], [1.0, 1.0], [0.0, 1.0]];
+        for (quad, face) in faces.iter() {
+            let base = verts.len() as u32;
+            for k in 0..4 {
+                verts.push(Vertex { pos: quad[k], face: *face, uv: uvs[k], tile: [tile[0], tile[1] + 0.0] });
+            }
+            idx.extend_from_slice(&[base, base + 1, base + 2, base, base + 2, base + 3]);
+        }
+        let vb = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&verts), usage: wgpu::BufferUsages::VERTEX });
+        let ib = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&idx), usage: wgpu::BufferUsages::INDEX });
+        self.player_buf = Some(GpuChunk { vb, ib, index_count: idx.len() as u32 });
+    }
+}
+
+fn create_pipeline_resources(device: &wgpu::Device, queue: &wgpu::Queue, format: wgpu::TextureFormat) -> (wgpu::RenderPipeline, wgpu::BindGroup, wgpu::Buffer) {
+        // atlas
+        let decoder = png::Decoder::new(std::io::Cursor::new(ATLAS_PNG));
+        let mut reader = decoder.read_info().expect("png");
+        let mut buf = vec![0u8; reader.output_buffer_size().expect("png size")];
+        let info = reader.next_frame(&mut buf).expect("png frame");
+        let (aw, ah) = (info.width, info.height);
+        let atlas = device.create_texture_with_data(
+            queue,
+            &wgpu::TextureDescriptor {
+                label: Some("atlas"),
+                size: wgpu::Extent3d { width: aw, height: ah, depth_or_array_layers: 1 },
+                mip_level_count: 1,
+                sample_count: 1,
+                dimension: wgpu::TextureDimension::D2,
+                format: wgpu::TextureFormat::Rgba8UnormSrgb,
+                usage: wgpu::TextureUsages::TEXTURE_BINDING,
+                view_formats: &[],
+            },
+            wgpu::util::TextureDataOrder::LayerMajor,
+            &buf[..(aw * ah * 4) as usize],
+        );
+        let atlas_view = atlas.create_view(&wgpu::TextureViewDescriptor::default());
+
+        let globals_buf = device.create_buffer(&wgpu::BufferDescriptor {
+            label: Some("globals"),
+            size: std::mem::size_of::<Globals>() as u64,
+            usage: wgpu::BufferUsages::UNIFORM | wgpu::BufferUsages::COPY_DST,
+            mapped_at_creation: false,
+        });
+
+        let bgl = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
+            label: None,
+            entries: &[
+                wgpu::BindGroupLayoutEntry {
+                    binding: 0,
+                    visibility: wgpu::ShaderStages::VERTEX_FRAGMENT,
+                    ty: wgpu::BindingType::Buffer { ty: wgpu::BufferBindingType::Uniform, has_dynamic_offset: false, min_binding_size: None },
+                    count: None,
+                },
+                wgpu::BindGroupLayoutEntry {
+                    binding: 1,
+                    visibility: wgpu::ShaderStages::FRAGMENT,
+                    ty: wgpu::BindingType::Texture {
+                        sample_type: wgpu::TextureSampleType::Float { filterable: false },
+                        view_dimension: wgpu::TextureViewDimension::D2,
+                        multisampled: false,
+                    },
+                    count: None,
+                },
+            ],
+        });
+        let bind_group = device.create_bind_group(&wgpu::BindGroupDescriptor {
+            label: None,
+            layout: &bgl,
+            entries: &[
+                wgpu::BindGroupEntry { binding: 0, resource: globals_buf.as_entire_binding() },
+                wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::TextureView(&atlas_view) },
+            ],
+        });
+
+        let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor {
+            label: Some("shader"),
+            source: wgpu::ShaderSource::Wgsl(include_str!("../shader.wgsl").into()),
+        });
+        let layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor {
+            label: None,
+            bind_group_layouts: &[Some(&bgl)],
+            immediate_size: 0,
+        });
+        let pipeline = device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
+            label: Some("pipeline"),
+            layout: Some(&layout),
+            vertex: wgpu::VertexState {
+                module: &shader,
+                entry_point: Some("vs_main"),
+                compilation_options: Default::default(),
+                buffers: &[Some(wgpu::VertexBufferLayout {
+                    array_stride: std::mem::size_of::<Vertex>() as u64,
+                    step_mode: wgpu::VertexStepMode::Vertex,
+                    attributes: &wgpu::vertex_attr_array![0 => Float32x3, 1 => Float32, 2 => Float32x2, 3 => Float32x2],
+                })],
+            },
+            fragment: Some(wgpu::FragmentState {
+                module: &shader,
+                entry_point: Some("fs_main"),
+                compilation_options: Default::default(),
+                targets: &[Some(wgpu::ColorTargetState { format, blend: None, write_mask: wgpu::ColorWrites::ALL })],
+            }),
+            primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
+            depth_stencil: Some(wgpu::DepthStencilState {
+                format: wgpu::TextureFormat::Depth32Float,
+                depth_write_enabled: Some(true),
+                depth_compare: Some(wgpu::CompareFunction::Less),
+                stencil: Default::default(),
+                bias: Default::default(),
+            }),
+            multisample: Default::default(),
+            multiview_mask: None,
+            cache: None,
+        });
+    (pipeline, bind_group, globals_buf)
+}
+
+fn player_sprite_verts(assets: &Assets, player: &Player, facing: f32, cam_yaw: f32, anim_time: f32, air_time: f32) -> Option<[SVert; 6]> {
+    let tex = assets.texture_by_png("Art_Sprites_Player_CharFullSprite.png")?;
+    // view variant 0..4 (front..back) from facing relative to the camera, mirrored for the other side
+    let mut rel = facing - cam_yaw;
+    while rel > std::f32::consts::PI { rel -= 2.0 * std::f32::consts::PI; }
+    while rel < -std::f32::consts::PI { rel += 2.0 * std::f32::consts::PI; }
+    let idx = (((std::f32::consts::PI - rel.abs()) / (std::f32::consts::PI / 4.0)).round() as i32).clamp(0, 4);
+    let flip = rel < 0.0;
+
+    let speed = (player.vel[0] * player.vel[0] + player.vel[2] * player.vel[2]).sqrt();
+    let state = if !player.grounded && air_time > 0.08 {
+        if player.vel[1] > 0.0 { "StartJump" } else { "Fall" }
+    } else if speed > 0.2 { "Walk" } else { "Idle" };
+    let clip = assets.clips.get(&format!("Char_{}_{}", state, idx)).or_else(|| assets.clips.get(&format!("Char_Idle_{}", idx)))?;
+    let name = clip.sprite_at(anim_time)?;
+    let sp = tex.sprites.iter().find(|s| s.name == name)?;
+
+    let (x0, x1) = (-sp.px / sp.ppu, (sp.w - sp.px) / sp.ppu);
+    let (y0, y1) = (-sp.py / sp.ppu, (sp.h - sp.py) / sp.ppu);
+    let (u0, u1) = if flip { (sp.x + sp.w, sp.x) } else { (sp.x, sp.x + sp.w) };
+    let (v0, v1) = (sp.y, sp.y + sp.h);
+    let pivot = [player.pos[0], player.pos[1], player.pos[2]];
+    let c = |ox: f32, oy: f32, u: f32, v: f32| SVert { pivot, off: [ox, oy], texel: [u, v], light: 1.0 };
+    Some([
+        c(x0, y0, u0, v0), c(x1, y0, u1, v0), c(x1, y1, u1, v1),
+        c(x0, y0, u0, v0), c(x1, y1, u1, v1), c(x0, y1, u0, v1),
+    ])
+}
+
+fn create_sprite_pipeline(device: &wgpu::Device, format: wgpu::TextureFormat) -> SpriteGpu {
+    let bgl = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
+        label: None,
+        entries: &[
+            wgpu::BindGroupLayoutEntry {
+                binding: 0,
+                visibility: wgpu::ShaderStages::VERTEX_FRAGMENT,
+                ty: wgpu::BindingType::Buffer { ty: wgpu::BufferBindingType::Uniform, has_dynamic_offset: false, min_binding_size: None },
+                count: None,
+            },
+            wgpu::BindGroupLayoutEntry {
+                binding: 1,
+                visibility: wgpu::ShaderStages::FRAGMENT,
+                ty: wgpu::BindingType::Texture { sample_type: wgpu::TextureSampleType::Float { filterable: false }, view_dimension: wgpu::TextureViewDimension::D2, multisampled: false },
+                count: None,
+            },
+        ],
+    });
+    let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor { label: Some("sprite"), source: wgpu::ShaderSource::Wgsl(include_str!("../sprite.wgsl").into()) });
+    let layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor { label: None, bind_group_layouts: &[Some(&bgl)], immediate_size: 0 });
+    let pipeline = device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
+        label: Some("sprite pipeline"),
+        layout: Some(&layout),
+        vertex: wgpu::VertexState {
+            module: &shader,
+            entry_point: Some("vs_main"),
+            compilation_options: Default::default(),
+            buffers: &[Some(wgpu::VertexBufferLayout {
+                array_stride: std::mem::size_of::<SVert>() as u64,
+                step_mode: wgpu::VertexStepMode::Vertex,
+                attributes: &wgpu::vertex_attr_array![0 => Float32x3, 1 => Float32x2, 2 => Float32x2, 3 => Float32],
+            })],
+        },
+        fragment: Some(wgpu::FragmentState {
+            module: &shader,
+            entry_point: Some("fs_main"),
+            compilation_options: Default::default(),
+            targets: &[Some(wgpu::ColorTargetState { format, blend: None, write_mask: wgpu::ColorWrites::ALL })],
+        }),
+        primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
+        depth_stencil: Some(wgpu::DepthStencilState {
+            format: wgpu::TextureFormat::Depth32Float,
+            depth_write_enabled: Some(true),
+            depth_compare: Some(wgpu::CompareFunction::Less),
+            stencil: Default::default(),
+            bias: Default::default(),
+        }),
+        multisample: Default::default(),
+        multiview_mask: None,
+        cache: None,
+    });
+    SpriteGpu { pipeline, bgl }
+}
+
+fn load_atlas(device: &wgpu::Device, queue: &wgpu::Queue, sprite: &SpriteGpu, globals_buf: &wgpu::Buffer, assets: &Assets, png_name: &str) -> Option<AtlasGpu> {
+    let entry = assets.texture_by_png(png_name)?;
+    let file = std::fs::File::open(assets.texture_path(entry)).ok()?;
+    let decoder = png::Decoder::new(std::io::BufReader::new(file));
+    let mut reader = decoder.read_info().ok()?;
+    let mut buf = vec![0u8; reader.output_buffer_size()?];
+    let info = reader.next_frame(&mut buf).ok()?;
+    let (w, h) = (info.width, info.height);
+    let tex = device.create_texture_with_data(
+        queue,
+        &wgpu::TextureDescriptor {
+            label: Some(png_name),
+            size: wgpu::Extent3d { width: w, height: h, depth_or_array_layers: 1 },
+            mip_level_count: 1,
+            sample_count: 1,
+            dimension: wgpu::TextureDimension::D2,
+            format: wgpu::TextureFormat::Rgba8UnormSrgb,
+            usage: wgpu::TextureUsages::TEXTURE_BINDING,
+            view_formats: &[],
+        },
+        wgpu::util::TextureDataOrder::LayerMajor,
+        &buf[..(w * h * 4) as usize],
+    );
+    let view = tex.create_view(&wgpu::TextureViewDescriptor::default());
+    let bind_group = device.create_bind_group(&wgpu::BindGroupDescriptor {
+        label: None,
+        layout: &sprite.bgl,
+        entries: &[
+            wgpu::BindGroupEntry { binding: 0, resource: globals_buf.as_entire_binding() },
+            wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::TextureView(&view) },
+        ],
+    });
+    Some(AtlasGpu { bind_group, png: png_name.to_string() })
+}
+
+fn make_depth(device: &wgpu::Device, w: u32, h: u32) -> wgpu::TextureView {
+    device
+        .create_texture(&wgpu::TextureDescriptor {
+            label: Some("depth"),
+            size: wgpu::Extent3d { width: w.max(1), height: h.max(1), depth_or_array_layers: 1 },
+            mip_level_count: 1,
+            sample_count: 1,
+            dimension: wgpu::TextureDimension::D2,
+            format: wgpu::TextureFormat::Depth32Float,
+            usage: wgpu::TextureUsages::RENDER_ATTACHMENT,
+            view_formats: &[],
+        })
+        .create_view(&wgpu::TextureViewDescriptor::default())
+}
+
+impl ApplicationHandler for App {
+    fn resumed(&mut self, event_loop: &ActiveEventLoop) {
+        if self.gfx.is_none() {
+            self.init_gfx(event_loop);
+            self.last_frame = Instant::now();
+        }
+    }
+
+    fn window_event(&mut self, event_loop: &ActiveEventLoop, _id: WindowId, event: WindowEvent) {
+        match event {
+            WindowEvent::CloseRequested => event_loop.exit(),
+            WindowEvent::Resized(size) => {
+                if let Some(g) = &mut self.gfx {
+                    g.config.width = size.width.max(1);
+                    g.config.height = size.height.max(1);
+                    g.surface.configure(&g.device, &g.config);
+                    g.depth = make_depth(&g.device, g.config.width, g.config.height);
+                }
+            }
+            WindowEvent::KeyboardInput { event, .. } => {
+                if let PhysicalKey::Code(code) = event.physical_key {
+                    match event.state {
+                        ElementState::Pressed => {
+                            if code == KeyCode::Escape { event_loop.exit(); }
+                            if code == KeyCode::Space && !event.repeat { self.jump_pressed = true; }
+                            self.keys.insert(code);
+                        }
+                        ElementState::Released => { self.keys.remove(&code); }
+                    }
+                }
+            }
+            WindowEvent::MouseInput { state, button, .. } => {
+                if button == MouseButton::Right || button == MouseButton::Left {
+                    self.dragging = state == ElementState::Pressed;
+                    if !self.dragging { self.last_cursor = None; }
+                }
+            }
+            WindowEvent::CursorMoved { position, .. } => {
+                if self.dragging {
+                    if let Some((lx, ly)) = self.last_cursor {
+                        self.yaw += ((position.x - lx) as f32) * 0.005;
+                        self.pitch = (self.pitch + ((position.y - ly) as f32) * 0.005).clamp(-0.2, 1.45);
+                    }
+                    self.last_cursor = Some((position.x, position.y));
+                }
+            }
+            WindowEvent::MouseWheel { delta, .. } => {
+                let d = match delta { MouseScrollDelta::LineDelta(_, y) => y, MouseScrollDelta::PixelDelta(p) => p.y as f32 / 40.0 };
+                self.radius = (self.radius - d * 2.0).clamp(4.0, 80.0);
+            }
+            WindowEvent::RedrawRequested => {
+                self.render();
+                if let Some(g) = &self.gfx { g.window.request_redraw(); }
+            }
+            _ => {}
+        }
+    }
+
+    fn about_to_wait(&mut self, event_loop: &ActiveEventLoop) {
+        if self.quit { event_loop.exit(); return; }
+        if let Some(g) = &self.gfx { g.window.request_redraw(); }
+    }
+}
+
+fn compute_globals(player: &Player, yaw: f32, pitch: f32, radius: f32, w: u32, h: u32) -> (Globals, Vec3) {
+    let target = Vec3::new(player.pos[0], player.pos[1] + 1.0, player.pos[2]);
+    let (sy, cy) = yaw.sin_cos();
+    let (sp, cp) = pitch.sin_cos();
+    let fwd = Vec3::new(sy, 0.0, cy);
+    let cam = target - fwd * (cp * radius) + Vec3::new(0.0, sp * radius, 0.0);
+    let view = glam::camera::lh::view::look_at_mat4(cam, target, Vec3::Y);
+    let proj = glam::camera::lh::proj::directx::perspective(45.0_f32.to_radians(), w as f32 / h as f32, 0.3, 1000.0);
+    let vp = proj * view;
+    (
+        Globals {
+            view_proj: vp.to_cols_array_2d(),
+            cam_pos: [cam.x, cam.y, cam.z, 1.0],
+            fog: [0.62, 0.74, 0.88, 0.0025],
+            sun_dir: [0.35, 0.85, 0.40, 0.45],
+        },
+        cam,
+    )
+}
+
+/// Renders one frame without a window and writes it as PNG (used for automated visual checks).
+fn screenshot(path: &str) {
+    let app = App::new();
+    let (w, h) = (1280u32, 720u32);
+    let instance = wgpu::Instance::default();
+    let adapter = pollster::block_on(instance.request_adapter(&wgpu::RequestAdapterOptions {
+        power_preference: wgpu::PowerPreference::HighPerformance,
+        compatible_surface: None,
+        force_fallback_adapter: false,
+        ..Default::default()
+    }))
+    .expect("adapter");
+    println!("GPU: {:?}", adapter.get_info().name);
+    let (device, queue) = pollster::block_on(adapter.request_device(&wgpu::DeviceDescriptor::default())).expect("device");
+    let format = wgpu::TextureFormat::Rgba8UnormSrgb;
+    let (pipeline, bind_group, globals_buf) = create_pipeline_resources(&device, &queue, format);
+    let depth = make_depth(&device, w, h);
+    let sprite_gpu = create_sprite_pipeline(&device, format);
+    let char_atlas = app.assets.as_ref().and_then(|a| load_atlas(&device, &queue, &sprite_gpu, &globals_buf, a, "Art_Sprites_Player_CharFullSprite.png"));
+
+    // build all chunks around the player synchronously
+    let pcx = (app.player.pos[0].floor() as i32).div_euclid(16);
+    let pcz = (app.player.pos[2].floor() as i32).div_euclid(16);
+    let r = app.draw_dist;
+    let t = Instant::now();
+    let mut gpu: Vec<GpuChunk> = Vec::new();
+    for dz in -r..=r {
+        for dx in -r..=r {
+            if dx * dx + dz * dz > r * r { continue; }
+            let (cx, cz) = (pcx + dx, pcz + dz);
+            if let Some(c) = app.world.chunk(cx, cz) {
+                let m = mesh_chunk(&c.types, cx, cz, |x, y, z| app.world.block(x, y, z));
+                if m.indices.is_empty() { continue; }
+                let vb = device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&m.vertices), usage: wgpu::BufferUsages::VERTEX });
+                let ib = device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&m.indices), usage: wgpu::BufferUsages::INDEX });
+                gpu.push(GpuChunk { vb, ib, index_count: m.indices.len() as u32 });
+            }
+        }
+    }
+    println!("meshed {} chunks in {:.1} ms (single thread)", gpu.len(), t.elapsed().as_secs_f64() * 1000.0);
+
+    let yaw: f32 = arg_value("--yaw").and_then(|s| s.parse().ok()).unwrap_or(0.4);
+    let pitch: f32 = arg_value("--pitch").and_then(|s| s.parse().ok()).unwrap_or(16.7_f32.to_radians());
+    let radius: f32 = arg_value("--radius").and_then(|s| s.parse().ok()).unwrap_or((10.0f32 * 10.0 + 30.0 * 30.0).sqrt());
+    let (globals, _cam) = compute_globals(&app.player, yaw, pitch, radius, w, h);
+    queue.write_buffer(&globals_buf, 0, bytemuck::bytes_of(&globals));
+
+    let color = device.create_texture(&wgpu::TextureDescriptor {
+        label: None,
+        size: wgpu::Extent3d { width: w, height: h, depth_or_array_layers: 1 },
+        mip_level_count: 1,
+        sample_count: 1,
+        dimension: wgpu::TextureDimension::D2,
+        format,
+        usage: wgpu::TextureUsages::RENDER_ATTACHMENT | wgpu::TextureUsages::COPY_SRC,
+        view_formats: &[],
+    });
+    let cview = color.create_view(&wgpu::TextureViewDescriptor::default());
+    let mut enc = device.create_command_encoder(&wgpu::CommandEncoderDescriptor { label: None });
+    {
+        let mut pass = enc.begin_render_pass(&wgpu::RenderPassDescriptor {
+            label: None,
+            color_attachments: &[Some(wgpu::RenderPassColorAttachment {
+                view: &cview,
+                depth_slice: None,
+                resolve_target: None,
+                ops: wgpu::Operations { load: wgpu::LoadOp::Clear(wgpu::Color { r: 0.30, g: 0.50, b: 0.80, a: 1.0 }), store: wgpu::StoreOp::Store },
+            })],
+            depth_stencil_attachment: Some(wgpu::RenderPassDepthStencilAttachment {
+                view: &depth,
+                depth_ops: Some(wgpu::Operations { load: wgpu::LoadOp::Clear(1.0), store: wgpu::StoreOp::Store }),
+                stencil_ops: None,
+            }),
+            timestamp_writes: None,
+            occlusion_query_set: None,
+            multiview_mask: None,
+        });
+        pass.set_pipeline(&pipeline);
+        pass.set_bind_group(0, &bind_group, &[]);
+        for c in &gpu {
+            pass.set_vertex_buffer(0, c.vb.slice(..));
+            pass.set_index_buffer(c.ib.slice(..), wgpu::IndexFormat::Uint32);
+            pass.draw_indexed(0..c.index_count, 0, 0..1);
+        }
+        if let (Some(at), Some(assets)) = (&char_atlas, &app.assets) {
+            let facing: f32 = arg_value("--facing").and_then(|s| s.parse().ok()).unwrap_or(0.0);
+            let t: f32 = arg_value("--animt").and_then(|s| s.parse().ok()).unwrap_or(0.0);
+            let mut pl = Player::new(app.player.pos);
+            if has_flag("--walk") { pl.vel = [1.0, 0.0, 1.0]; pl.grounded = true; }
+            let vv = player_sprite_verts(assets, &pl, facing, yaw, t, 0.0);
+            println!("sprite verts: {:?}", vv.as_ref().map(|v| (v[0].pivot, v[0].off, v[0].texel, v[2].off, v[2].texel)));
+            if let Some(v) = vv {
+                let svb = device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&v), usage: wgpu::BufferUsages::VERTEX });
+                pass.set_pipeline(&sprite_gpu.pipeline);
+                pass.set_bind_group(0, &at.bind_group, &[]);
+                pass.set_vertex_buffer(0, svb.slice(..));
+                pass.draw(0..6, 0..1);
+            }
+        }
+    }
+    let bytes_per_row = w * 4;
+    let readback = device.create_buffer(&wgpu::BufferDescriptor { label: None, size: (bytes_per_row * h) as u64, usage: wgpu::BufferUsages::COPY_DST | wgpu::BufferUsages::MAP_READ, mapped_at_creation: false });
+    enc.copy_texture_to_buffer(
+        wgpu::TexelCopyTextureInfo { texture: &color, mip_level: 0, origin: wgpu::Origin3d::ZERO, aspect: wgpu::TextureAspect::All },
+        wgpu::TexelCopyBufferInfo { buffer: &readback, layout: wgpu::TexelCopyBufferLayout { offset: 0, bytes_per_row: Some(bytes_per_row), rows_per_image: Some(h) } },
+        wgpu::Extent3d { width: w, height: h, depth_or_array_layers: 1 },
+    );
+    queue.submit(Some(enc.finish()));
+    let slice = readback.slice(..);
+    slice.map_async(wgpu::MapMode::Read, |r| r.unwrap());
+    let _ = device.poll(wgpu::PollType::wait_indefinitely());
+    let data = slice.get_mapped_range().expect("map").to_vec();
+    let file = std::fs::File::create(path).expect("png file");
+    let mut enc = png::Encoder::new(std::io::BufWriter::new(file), w, h);
+    enc.set_color(png::ColorType::Rgba);
+    enc.set_depth(png::BitDepth::Eight);
+    enc.write_header().unwrap().write_image_data(&data).unwrap();
+    println!("saved {path}");
+}
+
+fn main() {
+    if let Some(path) = arg_value("--screenshot") {
+        screenshot(&path);
+        return;
+    }
+    let event_loop = EventLoop::new().expect("event loop");
+    event_loop.set_control_flow(ControlFlow::Poll);
+    let mut app = App::new();
+    let _ = app.start;
+    event_loop.run_app(&mut app).expect("run");
+}

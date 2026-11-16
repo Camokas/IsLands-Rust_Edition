@@ -1,0 +1,10 @@
+{"_type":"BuildValidationSettings","_path":"Assets/Project/Code/Gameplay/Player/BuildValidationSettings.asset","data":{
+    "penetrationEpsilonMeters": 0.0010000000474974514,
+    "placementCollisionMask": {
+        "serializedVersion": "2",
+        "m_Bits": 4294967295
+    },
+    "includeKinematicRigidbodies": true,
+    "includeSleepingRigidbodies": true,
+    "logRejections": false
+}}

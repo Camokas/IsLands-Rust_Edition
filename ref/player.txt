@@ -1,0 +1,286 @@
+prefab: Assets/Project/Prefabs/Gameplay/Player/PlayerNetworkPrefab.prefab
+{
+    "syncDirection": 0,
+    "syncMode": 0,
+    "syncInterval": 0.0,
+    "playerState": 0,
+    "statsManager": {
+        "instanceID": 0
+    },
+    "creativeItemsPanel": {
+        "instanceID": 0
+    },
+    "cinemachineCam": {
+        "instanceID": 0
+    },
+    "cameraController": {
+        "instanceID": 568105584918882922
+    },
+    "spriteManager": {
+        "instanceID": 568105584918882918
+    },
+    "plMainCollider": {
+        "instanceID": 568105584918882940
+    },
+    "blockInteraction": {
+        "instanceID": 568105584918882926
+    },
+    "cursorSwitcher": {
+        "instanceID": 568105584918882944
+    },
+    "onScreenKeyboard": {
+        "instanceID": 0
+    },
+    "clayOvenUI": {
+        "instanceID": 0
+    },
+    "armorTableUI": {
+        "instanceID": 0
+    },
+    "CurrentNickname": "",
+    "speedDamageInSurvival": 0.5,
+    "speedDamageInCreative": 0.3499999940395355,
+    "npcHitKnockbackMultiplier": 1.0,
+    "doubleJumpWindow": 0.25,
+    "flightVerticalSpeed": 3.0,
+    "flightHorizontalDampen": 3.0,
+    "HP": 25,
+    "maxHP": 25,
+    "regenerateTime": 1.0,
+    "regenerationAttemptRandomMinSeconds": 2.0,
+    "regenerationAttemptRandomMaxSeconds": 6.0,
+    "regenerationSchedulerTickSeconds": 0.10000000149011612,
+    "regenerationDebugLog": false,
+    "spawnPoint": {
+        "x": 0.0,
+        "y": 56.0,
+        "z": 0.0
+    },
+    "hunger": 16,
+    "maxHunger": 16,
+    "hungerSampleIntervalSeconds": 0.25,
+    "hungerIdleDrainPerSecond": 0.008333333767950535,
+    "hungerWalkDrainPerSecond": 0.008333333767950535,
+    "hungerRunDrainMultiplier": 2.0,
+    "hungerJumpDrain": 0.25,
+    "hungerApplyIntervalMinSeconds": 1.0,
+    "hungerApplyIntervalMaxSeconds": 10.0,
+    "hungerMovementMinPlanarSpeed": 0.10000000149011612,
+    "hungerRunThresholdFromWalkSpeed": 1.25,
+    "hungerCandidateQueueCapacity": 128,
+    "hungerDebugLog": false,
+    "starvationDamageSeconds": 3.0,
+    "hungerTickSeconds": 80.0,
+    "hungerPerTick": 1,
+    "freezing": 0,
+    "maxFreezing": 16,
+    "freezingDrainPerSecond": 1.0,
+    "warmingFreezingMultiplier": 0.5,
+    "freezingTickSeconds": 0.10000000149011612,
+    "cameraLookTarget": {
+        "instanceID": 0
+    },
+    "thawPerSecond": 0.5,
+    "gameInfoScript": {
+        "instanceID": 0
+    },
+    "freezingDamageSeconds": 5.0,
+    "freezingDamagePerTick": 2,
+    "lastVerticalVelocity": 0.0,
+    "heightDamageCurve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+            {
+                "serializedVersion": "3",
+                "time": 0.0,
+                "value": 0.0,
+                "inSlope": 0.2800099551677704,
+                "outSlope": 0.0,
+                "tangentMode": 69,
+                "weightedMode": 0,
+                "inWeight": 0.0,
+                "outWeight": 0.3333333432674408
+            },
+            {
+                "serializedVersion": "3",
+                "time": 5.0,
+                "value": 0.0,
+                "inSlope": 0.0,
+                "outSlope": 1.0,
+                "tangentMode": 69,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+            },
+            {
+                "serializedVersion": "3",
+                "time": 6.0,
+                "value": 1.0,
+                "inSlope": 1.0,
+                "outSlope": 1.0,
+                "tangentMode": 69,
+                "weightedMode": 0,
+                "inWeight": 0.3333333432674408,
+                "outWeight": 0.3333333432674408
+            },
+            {
+                "serializedVersion": "3",
+                "time": 10.0,
+                "value": 5.0,
+                "inSlope": 1.0,
+                "outSlope": 0.5,
+                "tangentMode": 69,
+                "weightedMode": 0,
+                "inWeight": 0.0,
+                "outWeight": 0.0
+            },
+            {
+                "serializedVersion": "3",
+                "time": 100.0,
+                "value": 50.0,
+                "inSlope": 0.5,
+                "outSlope": 0.0,
+                "tangentMode": 69,
+                "weightedMode": 0,
+                "inWeight": 0.0,
+                "outWeight": 0.0
+            }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+    },
+    "blockPosition": {
+        "x": 2,
+        "y": 49,
+        "z": -40
+    },
+    "autoJumpEnabled": false,
+    "autoJumpMaxHeight": 1.0499999523162842,
+    "autoJumpClearance": 0.10000000149011612,
+    "autoJumpForwardDistance": 0.6000000238418579,
+    "autoJumpMinForward": 0.20000000298023225,
+    "autoJumpLayer": {
+        "serializedVersion": "2",
+        "m_Bits": 576
+    },
+    "autoJumpDebugDraw": false,
+    "moveSpeed": 3.5,
+    "armorWeightSpeedPenaltyPercentPerWeight": 0.10000000149011612,
+    "acceleration": 100.0,
+    "deceleration": 100.0,
+    "crouchSpeed": 1.25,
+    "crouchEdgeProtectionEnabled": true,
+    "crouchRequiredSupportRays": 3,
+    "crouchSupportProbeRadiusScale": 0.6499999761581421,
+    "crouchSupportRayStartHeight": 0.20000000298023225,
+    "crouchSupportRayLength": 0.44999998807907107,
+    "updateCrouchLimitShaderGlobals": true,
+    "crouchLimitBlendSpeed": 7.0,
+    "crouchLimitPlayerPosYOffset": 0.019999999552965165,
+    "edgeBalanceMaxVerticalSpeed": 0.3499999940395355,
+    "edgeBalanceMaxPlanarSpeed": 0.20000000298023225,
+    "groundContactMinNormalY": 0.6499999761581421,
+    "groundContactGraceSeconds": 0.07999999821186066,
+    "iceSurfacePhysicMaterial": {
+        "instanceID": 568105584918868294
+    },
+    "runtimeIceStaticFriction": 0.0,
+    "runtimeIceDynamicFriction": 0.0,
+    "treatFrozenBlocksAsSlippery": false,
+    "slipperyGroundDecelerationMultiplier": 0.10000000149011612,
+    "namedUiPanels": [
+        {
+            "name": "ClayOvenCookingUI",
+            "root": {
+                "instanceID": 0
+            }
+        }
+    ],
+    "structureUiAutoCloseDistance": 6.5,
+    "closeStructureUiIfOvenMissing": true,
+    "fxNet": {
+        "instanceID": 568105584918882932
+    },
+    "stepIntervalWalk": 0.4000000059604645,
+    "stepIntervalRun": 0.3499999940395355,
+    "minSpeedForStep": 0.20000000298023225,
+    "footRayLen": 0.800000011920929,
+    "sampleInset": 0.019999999552965165,
+    "footstepParticlesEnabled": true,
+    "footstepFxPrefab": {
+        "instanceID": 568105584918882834
+    },
+    "footstepFxSurfaceOffset": 0.019999999552965165,
+    "footstepFxChance": 1.0,
+    "landingParticlesEnabled": true,
+    "landingFxPrefab": {
+        "instanceID": 568105584918882850
+    },
+    "landingFxSurfaceOffset": 0.029999999329447748,
+    "landingMinVerticalSpeed": 3.5,
+    "landingFxChance": 1.0,
+    "touchingWall": false,
+    "jumpForce": 5.0,
+    "groundLayer": {
+        "serializedVersion": "2",
+        "m_Bits": 576
+    },
+    "groundCheckDistance": 0.10000000149011612,
+    "jumpTimer": 0.20000000298023225,
+    "inventorySystem": {
+        "instanceID": 568105584918882934
+    },
+    "inventoryUISystem": {
+        "instanceID": 0
+    },
+    "craftSystem": {
+        "instanceID": 0
+    },
+    "craftPanel": {
+        "instanceID": 0
+    },
+    "fullInventory": {
+        "instanceID": 0
+    },
+    "pauseScreen": {
+        "instanceID": 0
+    },
+    "settingsScreen": {
+        "instanceID": 0
+    },
+    "guideScreen": {
+        "instanceID": 0
+    },
+    "infoScreen": {
+        "instanceID": 0
+    },
+    "chatScreen": {
+        "instanceID": 0
+    },
+    "chatFeedPanel": {
+        "instanceID": 0
+    },
+    "deadScreen": {
+        "instanceID": 0
+    },
+    "pauseMusicPanelPos": {
+        "instanceID": 0
+    },
+    "IsGround": {
+        "m_PersistentCalls": {
+            "m_Calls": []
+        }
+    },
+    "OnJump": {
+        "m_PersistentCalls": {
+            "m_Calls": []
+        }
+    },
+    "playerHealthShaderSmoothTime": 0.20000000298023225,
+    "playerHungerShaderSmoothTime": 0.20000000298023225,
+    "playerFreezeShaderSmoothTime": 0.20000000298023225
+}
+rigidbody mass=1 drag=0 angDrag=0.05 useGravity=True constraints=FreezeRotation interp=None
+collider CapsuleCollider on PlayerNetworkPrefab center=(0.00, 1.00, 0.00) size/radius/height=0.4/2 trigger=False layer=Player
+physics gravity=(0.00, -9.81, 0.00) fixedDt=0.01999999

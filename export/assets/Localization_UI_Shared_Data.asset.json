@@ -1,0 +1,2149 @@
+{"_type":"UnityEngine.Localization.Tables.SharedTableData","_path":"Assets/Project/Localization/UI Shared Data.asset","data":{
+    "m_TableCollectionName": "UI",
+    "m_TableCollectionNameGuidString": "a8584134d65eb3348b8f430dfb480abe",
+    "m_Entries": [
+        {
+            "m_Id": 6676758863876,
+            "m_Key": "Main_Camera_AstraScreen_CharactersChapter_Settings_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863874,
+            "m_Key": "Main_Camera_AstraScreen_CharactersChapter_Title_CharsTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863875,
+            "m_Key": "Main_Camera_AstraScreen_CharactersChapter_Title_HintTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863872,
+            "m_Key": "AETP_NewPackBTn",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863873,
+            "m_Key": "Main_Camera_AstraScreen_MainPanel_Chapters_SoundsBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676754669570,
+            "m_Key": "Main_Camera_AstraScreen_MainPanel_Title_AstraTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863879,
+            "m_Key": "Main_Camera_AstraScreen_SoundsChapter_Title_HintTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863878,
+            "m_Key": "Main_Camera_AstraScreen_SoundsChapter_Title_SoundsTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676976967681,
+            "m_Key": "Main_Camera_GuideScreen_Commands_Scroll_View_Viewport_Content_CommandsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676976967680,
+            "m_Key": "Main_Camera_GuideScreen_Commands_Scroll_View_Viewport_Content_CommandsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676972773378,
+            "m_Key": "Main_Camera_GuideScreen_Commands_Scroll_View_Viewport_Content_RulesTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676972773377,
+            "m_Key": "Main_Camera_GuideScreen_Commands_Scroll_View_Viewport_Content_RulesTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498691,
+            "m_Key": "Main_Camera_GuideScreen_Content_ChatCommandsTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498690,
+            "m_Key": "Main_Camera_GuideScreen_Content_ControlsTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498692,
+            "m_Key": "Main_Camera_GuideScreen_Content_MultiplayerTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498689,
+            "m_Key": "Main_Camera_GuideScreen_Content_ProgressionTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676960190465,
+            "m_Key": "Main_Camera_GuideScreen_Controls_Scroll_View_Viewport_Content_CameraTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676960190464,
+            "m_Key": "Main_Camera_GuideScreen_Controls_Scroll_View_Viewport_Content_CameraTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676964384769,
+            "m_Key": "Main_Camera_GuideScreen_Controls_Scroll_View_Viewport_Content_InterfaceTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676964384768,
+            "m_Key": "Main_Camera_GuideScreen_Controls_Scroll_View_Viewport_Content_InterfaceTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676972773376,
+            "m_Key": "Main_Camera_GuideScreen_Controls_Scroll_View_Viewport_Content_Part_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607557,
+            "m_Key": "Main_Camera_GuideScreen_Controls_Scroll_View_Viewport_Content_ToolsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607556,
+            "m_Key": "Main_Camera_GuideScreen_Controls_Scroll_View_Viewport_Content_ToolsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498688,
+            "m_Key": "Main_Camera_GuideScreen_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676985356288,
+            "m_Key": "Main_Camera_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_Notice_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676976967682,
+            "m_Key": "Main_Camera_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_Notice_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550593,
+            "m_Key": "Main_Camera_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_ToolsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550592,
+            "m_Key": "Main_Camera_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_ToolsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676939218944,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676939218945,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676939218946,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607552,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_4_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441735,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664516,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CraftTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664517,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CraftTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664515,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_CraftTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664512,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664513,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664514,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676897275905,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607554,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_FreezingTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607555,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_FreezingTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607553,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_FreezingTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441730,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441731,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441732,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441733,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_4_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441734,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_5_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441729,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676918247424,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676918247425,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441728,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664518,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498694,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498695,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676897275904,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498693,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550594,
+            "m_Key": "Main_Camera_InfoScreen_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550596,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_AboutGame_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939203,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_Camoka_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939202,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_CreditsGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939205,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_Font_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939204,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_INNA1_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6677006327808,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_Links_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939206,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_LinksGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939201,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_Platform_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939200,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_PlatformGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550595,
+            "m_Key": "Main_Camera_InfoScreen_Scroll_View_Viewport_Content_ProjectGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086661,
+            "m_Key": "Main_Camera_MainScreen_LicenseTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086657,
+            "m_Key": "Main_Camera_MainScreen_MainPanel_Astra_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086660,
+            "m_Key": "Main_Camera_MainScreen_MainPanel_ExitBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086659,
+            "m_Key": "Main_Camera_MainScreen_MainPanel_InfosGroup_InfoBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086656,
+            "m_Key": "Main_Camera_MainScreen_MainPanel_MultiBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086658,
+            "m_Key": "Main_Camera_MainScreen_MainPanel_SettingsBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676716920832,
+            "m_Key": "Main_Camera_MainScreen_MainPanel_SingleBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 10356409180160,
+            "m_Key": "Main_Camera_MainScreen_MainPanel_Singleplayer",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029698,
+            "m_Key": "Main_Camera_MultiplayerScreen_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612608,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_Address_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612609,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_Address_InputField_TMP_Text_Area_Text",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029705,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_Address_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612613,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_JoinBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612611,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_Port_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612612,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_Port_InputField_TMP_Text_Area_Text",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612610,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_Port_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029704,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_JoinGame_Status_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029702,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_MainPanel_CreateBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029703,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_MainPanel_JoinBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029700,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_MainPanel_Nick_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029701,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_MainPanel_Nick_InputField_TMP_Text_Area_Text",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029699,
+            "m_Key": "Main_Camera_MultiplayerScreen_MainMenu_MainPanel_Nick_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863880,
+            "m_Key": "Main_Camera_NewGameScreen_CreateNewGame_CreateGameTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029697,
+            "m_Key": "Main_Camera_NewGameScreen_Panel_CreateBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676779835394,
+            "m_Key": "Main_Camera_NewGameScreen_WorldSettings_Viewport_Content_MapSize_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676779835393,
+            "m_Key": "Main_Camera_NewGameScreen_WorldSettings_Viewport_Content_MapSize_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863882,
+            "m_Key": "Main_Camera_NewGameScreen_WorldSettings_Viewport_Content_Name_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863883,
+            "m_Key": "Main_Camera_NewGameScreen_WorldSettings_Viewport_Content_Name_InputField_TMP_Text_Area_Text",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863881,
+            "m_Key": "Main_Camera_NewGameScreen_WorldSettings_Viewport_Content_Name_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863885,
+            "m_Key": "Main_Camera_NewGameScreen_WorldSettings_Viewport_Content_Seed_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863884,
+            "m_Key": "Main_Camera_NewGameScreen_WorldSettings_Viewport_Content_Seed_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086662,
+            "m_Key": "Main_Camera_SavesScreen_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676754669568,
+            "m_Key": "Main_Camera_SavesScreen_Panel_CreateNewBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676754669569,
+            "m_Key": "Main_Camera_SavesScreen_Panel_OpenFolderBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915779,
+            "m_Key": "Main_Camera_SettingsScreen_Categories_Game_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915780,
+            "m_Key": "Main_Camera_SettingsScreen_Categories_Sound_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915777,
+            "m_Key": "Main_Camera_SettingsScreen_ControlsSettings_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915778,
+            "m_Key": "Main_Camera_SettingsScreen_ControlsSettings_ResetBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915776,
+            "m_Key": "Main_Camera_SettingsScreen_ControlsSettings_Scroll_View_Viewport_Content_BindingsGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555650,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676817584128,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_DrawDistance_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676825972739,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Fog_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612619,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_FPSLimit_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612615,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_WaitAllChunks_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612614,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_GraphicsGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676821778432,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_GrassDistance_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555648,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_ShowMusicPanel_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676825972737,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_StructuresDistance_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676825972741,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_UIGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612617,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Vertical_Sync_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676863721472,
+            "m_Key": "Main_Camera_SettingsScreen_SoundSettings_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555656,
+            "m_Key": "Main_Camera_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_GameVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676859527169,
+            "m_Key": "Main_Camera_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_MusicVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555652,
+            "m_Key": "Main_Camera_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_TotalVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555654,
+            "m_Key": "Main_Camera_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_UIVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555651,
+            "m_Key": "Main_Camera_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_VolumesGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6677006327809,
+            "m_Key": "SoundsController_MusicUIPanel_Panel_CoverPanel_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676695949312,
+            "m_Key": "Technical_Controller_GamepadCanvas_VirtualKeyboard_KeyPrefab_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587214008320,
+            "m_Key": "UI_Loading_BG_Panel_LoadingTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448832,
+            "m_Key": "UI_Pause_BG_Buttons_Resume_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448833,
+            "m_Key": "UI_Pause_BG_Buttons_Settings_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448834,
+            "m_Key": "UI_Pause_BG_Buttons_Guide_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448835,
+            "m_Key": "UI_Pause_BG_Buttons_Exit_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448836,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_GraphicsGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448837,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_FullScreen_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448838,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_FullScreen_Toggle_Background_Checkmark",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587356614656,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Vertical_Sync_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587356614657,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Vertical_Sync_Toggle_Background_Checkmark",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587360808960,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_FPSLimit_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003264,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_FPSLimit_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003265,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_DrawDistance_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003266,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_DrawDistance_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003267,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_GrassDistance_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003268,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_GrassDistance_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391872,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_StructuresDistance_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391873,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_StructuresDistance_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391874,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Fog_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391875,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Fog_Toggle_Background_Checkmark",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391876,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_UIGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391877,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_ShowMusicPanel_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391878,
+            "m_Key": "UI_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_ShowMusicPanel_Toggle_Background_Checkmark",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391879,
+            "m_Key": "UI_SettingsScreen_GameSettings_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391880,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_VolumesGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391881,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_TotalVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391882,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_TotalVolume_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169088,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_UIVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169089,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_UIVolume_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169090,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_GameVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169091,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_GameVolume_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169092,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_MusicVolume_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169093,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Scroll_View_Viewport_Content_MusicVolume_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752000,
+            "m_Key": "UI_SettingsScreen_SoundSettings_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752001,
+            "m_Key": "UI_SettingsScreen_ControlsSettings_Scroll_View_Viewport_Content_BindingsGroup_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752002,
+            "m_Key": "UI_SettingsScreen_ControlsSettings_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752003,
+            "m_Key": "UI_SettingsScreen_ControlsSettings_ResetBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752004,
+            "m_Key": "UI_SettingsScreen_Categories_Game_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752005,
+            "m_Key": "UI_SettingsScreen_Categories_Sound_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752006,
+            "m_Key": "UI_SettingsScreen_Categories_Controls_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752007,
+            "m_Key": "UI_GuideScreen_Cover_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752008,
+            "m_Key": "UI_GuideScreen_Content_ProgressionTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140608,
+            "m_Key": "UI_GuideScreen_Content_ControlsTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140609,
+            "m_Key": "UI_GuideScreen_Content_ChatCommandsTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140610,
+            "m_Key": "UI_GuideScreen_Content_MultiplayerTab_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140611,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140612,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140613,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140614,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ToolsTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140615,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140616,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140617,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140618,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_ForestFloorTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140619,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CraftTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140620,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CraftTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140621,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CraftTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140622,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140623,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140624,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140625,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_NPCTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140626,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140627,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140628,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140629,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140630,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_4_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140631,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_HungerFoodTab_Content_Part_5_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140632,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140633,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723520,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723521,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_3_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723522,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_CookingSmeltingTab_Content_Part_4_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723523,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_FreezingTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723524,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_FreezingTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723525,
+            "m_Key": "UI_GuideScreen_Progression_Scroll_View_Viewport_Content_FreezingTab_Content_Part_2_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723526,
+            "m_Key": "UI_GuideScreen_Controls_Scroll_View_Viewport_Content_ToolsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723527,
+            "m_Key": "UI_GuideScreen_Controls_Scroll_View_Viewport_Content_ToolsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723528,
+            "m_Key": "UI_GuideScreen_Controls_Scroll_View_Viewport_Content_CameraTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723529,
+            "m_Key": "UI_GuideScreen_Controls_Scroll_View_Viewport_Content_CameraTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723530,
+            "m_Key": "UI_GuideScreen_Controls_Scroll_View_Viewport_Content_InterfaceTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723531,
+            "m_Key": "UI_GuideScreen_Controls_Scroll_View_Viewport_Content_InterfaceTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112128,
+            "m_Key": "UI_GuideScreen_Controls_Scroll_View_Viewport_Content_Part_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112129,
+            "m_Key": "UI_GuideScreen_Commands_Scroll_View_Viewport_Content_RulesTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112130,
+            "m_Key": "UI_GuideScreen_Commands_Scroll_View_Viewport_Content_RulesTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112131,
+            "m_Key": "UI_GuideScreen_Commands_Scroll_View_Viewport_Content_CommandsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112132,
+            "m_Key": "UI_GuideScreen_Commands_Scroll_View_Viewport_Content_CommandsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112133,
+            "m_Key": "UI_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_Notice_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112134,
+            "m_Key": "UI_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_Notice_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112135,
+            "m_Key": "UI_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_ToolsTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112136,
+            "m_Key": "UI_GuideScreen_Multiplayer_Scroll_View_Viewport_Content_ToolsTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112137,
+            "m_Key": "UI_Dead_BG_DeadText",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889344,
+            "m_Key": "UI_Dead_BG_Exit_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889345,
+            "m_Key": "UI_Dead_BG_Respawn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889346,
+            "m_Key": "UI_GameCanvas_ClayOvenCookingUI_Cover_Cover",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889347,
+            "m_Key": "UI_GameCanvas_ClayOvenCookingUI_MainPanel_CookInterface_Slot_Fuel_BG_CountTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889348,
+            "m_Key": "UI_GameCanvas_ClayOvenCookingUI_MainPanel_CookInterface_Slot_Food_BG_CountTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889349,
+            "m_Key": "UI_GameCanvas_ClayOvenCookingUI_MainPanel_CookInterface_Slot_Result_BG_CountTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889350,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_VariantsPanel_Recipes_Recipe_DirtBlock_Preview_Item_FG_Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860864,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_VariantsPanel_Recipes_VariantsGroup_BackBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860865,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_VariantsPanel_Recipes_VariantsGroup_CraftIndexTXT_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860866,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_VariantsPanel_Recipes_VariantsGroup_NextBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860867,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_CreatePanel_CreateBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860868,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_CreatePanel_CountPanel_Subtr_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860869,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_CreatePanel_CountPanel_CountTXT_CountInput_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860870,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_CreatePanel_CountPanel_CountTXT_CountInput_Text_Area_Text",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860871,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_Craft_CraftPanel_CreatePanel_CountPanel_Add_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587486638080,
+            "m_Key": "UI_GameCanvas_Craft_Inventory_DragCell_BG_CountTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587486638081,
+            "m_Key": "UI_GameCanvas_Chat_FullChat_Panel_InputField_TMP_Text_Area_Placeholder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587486638082,
+            "m_Key": "UI_GameCanvas_Chat_FullChat_Panel_InputField_TMP_Text_Area_Text",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587490832384,
+            "m_Key": "UI_GameCanvas_Chat_FullChat_Hint_Panel_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587490832385,
+            "m_Key": "UI_GameCanvas_Info_Group_ItemName",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587490832386,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_FPS_fpsTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026688,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_FPS_Group_Current",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026689,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_FPS_Group_Average",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026690,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_Seed_SeedTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026691,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_Seed_Seed",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026692,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_Coord_CoordTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026693,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_Coord_Coords_Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026694,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_Coord_Coords_Real",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026695,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_ChunkCoord_ChunkTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026696,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_ChunkCoord_Info_Coord",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026697,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_ChunkBiomes_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587507609600,
+            "m_Key": "UI_GameCanvas_Info_Group_InfoGroup_ChunkBiomes_Info_Biomes",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587507609601,
+            "m_Key": "UI_GameCanvas_Notification_Title_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587511803904,
+            "m_Key": "UI_GameCanvas_Notification_Message_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 376354010243072,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Language_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 653124550729728,
+            "m_Key": "Main_Camera_AstraScreen_MainPanel_Chapters_TexturePacksBTn_Text_TMP",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 653729419698176,
+            "m_Key": "Main_Camera_AstraScreen_TexturePacks_Chapter_Title_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673005090316288,
+            "m_Key": "AETP_NewPackBTN",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673388168683520,
+            "m_Key": "AETP_SavePackBTN",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673515256094720,
+            "m_Key": "AETP_OpenFolderBTN",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673670214656000,
+            "m_Key": "AETP_ResetSpriteBTN",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674022607495168,
+            "m_Key": "AETP_Pack",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674173321420800,
+            "m_Key": "AETP_Atlas",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674277365325824,
+            "m_Key": "AETP_Sprite",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674384529793024,
+            "m_Key": "AETP_Tool",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674480147341312,
+            "m_Key": "AETP_Color",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674585743138816,
+            "m_Key": "AETP_Painting",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 675099130142720,
+            "m_Key": "AETP_CharactersBTn",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 675618993152000,
+            "m_Key": "AETP_AtlasTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 1394625912184832,
+            "m_Key": "AETP_ExportZipBTn",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 1395816020779008,
+            "m_Key": "AETP_ImportZipBTn",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 7634108038979584,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_Pre-generatred Area_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 7972061235847168,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_NPCDrawDistance_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 7977008283197440,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_WaitAllChunk_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 7985219342114816,
+            "m_Key": "New Entry 1",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8689149684424704,
+            "m_Key": "Hint_Settings_Fullscreen",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8695160403075072,
+            "m_Key": "Hint_Settings_VSync",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8695711534620672,
+            "m_Key": "Hint_Settings_FPSLimit",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8696298326138880,
+            "m_Key": "Hint_Settings_drawDistance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8697314639552512,
+            "m_Key": "Hint_Setting_pregeneratedArea",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8749771704967168,
+            "m_Key": "Hint_Settings_WaitAllChunks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8752583335682048,
+            "m_Key": "Hint_Settings_grassDrawDistance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8753224149835776,
+            "m_Key": "Hint_Settings_StructureDrawDistance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8753681706459136,
+            "m_Key": "Hint_Settings_NPCDrawDistance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8754015111684096,
+            "m_Key": "Hint_Settings_Fog",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8754330858889216,
+            "m_Key": "Hint_Settings_MusicPanel",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8754544344768512,
+            "m_Key": "Hint_Settings_Language",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8758088569397248,
+            "m_Key": "Hint_Setting_TotalVolume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8761088172040192,
+            "m_Key": "Hint_Setting_UIVolume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8761431391936512,
+            "m_Key": "Hint_Setting_GameVolume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8761885538590720,
+            "m_Key": "Hint_Setting_MusicVolume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 11472518327508992,
+            "m_Key": "Main_Camera_SettingsScreen_GameSettings_Scroll_View_Viewport_Content_UIScale_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 11472957970259968,
+            "m_Key": "Hint_Settings_UIScale",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 13323286487703552,
+            "m_Key": "UI_GameCanvas_Notification_Message_CraftUnlocked",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 20613000429248512,
+            "m_Key": "UI_GameCanvas_ArmorTableCookingUI_Cover_Cover",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 20613000429248513,
+            "m_Key": "Menu_WorldCell_Message_WorldOlderVersion",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 20613000429248514,
+            "m_Key": "Menu_WorldCell_Message_WorldNewerVersion",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21662152336547840,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_IronTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21662399104229376,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_IronTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669437611909120,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ArmorTableTab_Cover_CoverTXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394944,
+            "m_Key": "Main_Camera_GuideScreen_Progression_Scroll_View_Viewport_Content_ArmorTab_Content_Part_1_Text_TXT",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394945,
+            "m_Key": "UI_GameCanvas_ArmorTableCookingUI_Preview_NoData",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394946,
+            "m_Key": "UI_GameCanvas_ArmorTableCookingUI_Preview_WithHeating",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394947,
+            "m_Key": "UI_GameCanvas_ArmorTableCookingUI_Preview_WithoutHeating",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394948,
+            "m_Key": "UI_GameCanvas_ArmorTableCookingUI_Progress_Idle",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394949,
+            "m_Key": "UI_GameCanvas_ArmorTableCookingUI_Progress_Crafting",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 22207632208502784,
+            "m_Key": "UI_GameCanvas_ArmorTableCookingUI_StartButton",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        }
+    ],
+    "m_Metadata": {
+        "m_Items": []
+    },
+    "m_KeyGenerator": {
+        "rid": 1000
+    },
+    "references": {
+        "version": 2,
+        "RefIds": [
+            {
+                "rid": 1000,
+                "type": {
+                    "class": "DistributedUIDGenerator",
+                    "ns": "UnityEngine.Localization.Tables",
+                    "asm": "Unity.Localization"
+                },
+                "data": {
+                    "m_CustomEpoch": 1769780498390
+                }
+            }
+        ]
+    }
+}}

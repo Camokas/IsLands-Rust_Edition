@@ -1,0 +1,828 @@
+{"_type":"NpcSfxDatabase","_path":"Assets/Project/Code/Gameplay/Entities/NPC/NpcSfxDB.asset","data":{
+    "entries": [
+        {
+            "npcId": "Default_Boar",
+            "idle": [
+                {
+                    "instanceID": 568105584918874332
+                },
+                {
+                    "instanceID": 568105584918874334
+                },
+                {
+                    "instanceID": 568105584918874336
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874338
+                },
+                {
+                    "instanceID": 568105584918874340
+                },
+                {
+                    "instanceID": 568105584918874342
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918874344
+                },
+                {
+                    "instanceID": 568105584918874346
+                },
+                {
+                    "instanceID": 568105584918874348
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874350
+                },
+                {
+                    "instanceID": 568105584918874352
+                },
+                {
+                    "instanceID": 568105584918874354
+                }
+            ],
+            "eating": [],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 1.5,
+            "idleCooldownMax": 15.0
+        },
+        {
+            "npcId": "Black_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Cactus_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Golden_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Gray_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Mint_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Sandy_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "WhiteSpotted_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Field_Rabbit",
+            "idle": [
+                {
+                    "instanceID": 568105584918874356
+                },
+                {
+                    "instanceID": 568105584918874358
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874360
+                },
+                {
+                    "instanceID": 568105584918874362
+                },
+                {
+                    "instanceID": 568105584918874364
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874366
+                },
+                {
+                    "instanceID": 568105584918874368
+                },
+                {
+                    "instanceID": 568105584918874370
+                }
+            ],
+            "eating": [
+                {
+                    "instanceID": 568105584918874372
+                }
+            ],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Default_Crow",
+            "idle": [
+                {
+                    "instanceID": 568105584918874374
+                },
+                {
+                    "instanceID": 568105584918874376
+                },
+                {
+                    "instanceID": 568105584918874378
+                }
+            ],
+            "attack": [],
+            "damage": [
+                {
+                    "instanceID": 568105584918874380
+                },
+                {
+                    "instanceID": 568105584918874382
+                },
+                {
+                    "instanceID": 568105584918874384
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874386
+                },
+                {
+                    "instanceID": 568105584918874388
+                },
+                {
+                    "instanceID": 568105584918874390
+                }
+            ],
+            "eating": [],
+            "volume": 0.5,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 1.0,
+            "idleCooldownMax": 15.0
+        },
+        {
+            "npcId": "ScareCrow",
+            "idle": [
+                {
+                    "instanceID": 568105584918872932
+                },
+                {
+                    "instanceID": 568105584918872934
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918872936
+                },
+                {
+                    "instanceID": 568105584918872938
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918872940
+                },
+                {
+                    "instanceID": 568105584918872942
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918873078
+                },
+                {
+                    "instanceID": 568105584918873080
+                }
+            ],
+            "eating": [],
+            "volume": 0.5,
+            "pitchMin": 1.2000000476837159,
+            "pitchMax": 1.5,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Field_Slug",
+            "idle": [
+                {
+                    "instanceID": 568105584918874392
+                },
+                {
+                    "instanceID": 568105584918874394
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874396
+                },
+                {
+                    "instanceID": 568105584918874398
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918874400
+                },
+                {
+                    "instanceID": 568105584918874402
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874404
+                },
+                {
+                    "instanceID": 568105584918874406
+                }
+            ],
+            "eating": [],
+            "volume": 0.8999999761581421,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 30.0
+        },
+        {
+            "npcId": "Desert_Worm",
+            "idle": [
+                {
+                    "instanceID": 568105584918874408
+                },
+                {
+                    "instanceID": 568105584918874410
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874412
+                },
+                {
+                    "instanceID": 568105584918874414
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918874416
+                },
+                {
+                    "instanceID": 568105584918874418
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874420
+                },
+                {
+                    "instanceID": 568105584918874422
+                }
+            ],
+            "eating": [],
+            "volume": 1.0,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 5.0,
+            "idleCooldownMax": 15.0
+        },
+        {
+            "npcId": "Brick_Golem",
+            "idle": [
+                {
+                    "instanceID": 568105584918874424
+                },
+                {
+                    "instanceID": 568105584918874426
+                },
+                {
+                    "instanceID": 568105584918874428
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874430
+                },
+                {
+                    "instanceID": 568105584918874432
+                },
+                {
+                    "instanceID": 568105584918874434
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918874436
+                },
+                {
+                    "instanceID": 568105584918874438
+                },
+                {
+                    "instanceID": 568105584918874440
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874442
+                },
+                {
+                    "instanceID": 568105584918874444
+                },
+                {
+                    "instanceID": 568105584918874446
+                }
+            ],
+            "eating": [],
+            "volume": 1.0,
+            "pitchMin": 0.5,
+            "pitchMax": 0.800000011920929,
+            "idleCooldownMin": 10.0,
+            "idleCooldownMax": 25.0
+        },
+        {
+            "npcId": "Cedar",
+            "idle": [
+                {
+                    "instanceID": 568105584918873078
+                },
+                {
+                    "instanceID": 568105584918873080
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874448
+                },
+                {
+                    "instanceID": 568105584918874450
+                },
+                {
+                    "instanceID": 568105584918874452
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918873078
+                },
+                {
+                    "instanceID": 568105584918873080
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918873078
+                },
+                {
+                    "instanceID": 568105584918873080
+                }
+            ],
+            "eating": [],
+            "volume": 0.5,
+            "pitchMin": 0.5,
+            "pitchMax": 0.5,
+            "idleCooldownMin": 50.0,
+            "idleCooldownMax": 80.0
+        },
+        {
+            "npcId": "Tar_Spider",
+            "idle": [
+                {
+                    "instanceID": 568105584918874454
+                },
+                {
+                    "instanceID": 568105584918874456
+                },
+                {
+                    "instanceID": 568105584918874458
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874460
+                },
+                {
+                    "instanceID": 568105584918874462
+                },
+                {
+                    "instanceID": 568105584918874464
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918874466
+                },
+                {
+                    "instanceID": 568105584918874468
+                },
+                {
+                    "instanceID": 568105584918874470
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874472
+                },
+                {
+                    "instanceID": 568105584918874474
+                },
+                {
+                    "instanceID": 568105584918874476
+                }
+            ],
+            "eating": [],
+            "volume": 0.10000000149011612,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 2.0,
+            "idleCooldownMax": 15.0
+        },
+        {
+            "npcId": "Northern_Wolf",
+            "idle": [
+                {
+                    "instanceID": 568105584918874478
+                },
+                {
+                    "instanceID": 568105584918874480
+                },
+                {
+                    "instanceID": 568105584918874482
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874484
+                },
+                {
+                    "instanceID": 568105584918874486
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918874488
+                },
+                {
+                    "instanceID": 568105584918874490
+                },
+                {
+                    "instanceID": 568105584918874492
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874494
+                },
+                {
+                    "instanceID": 568105584918874496
+                },
+                {
+                    "instanceID": 568105584918874498
+                }
+            ],
+            "eating": [],
+            "volume": 0.5,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 2.0,
+            "idleCooldownMax": 15.0
+        },
+        {
+            "npcId": "Ice_Fractal",
+            "idle": [
+                {
+                    "instanceID": 568105584918874500
+                },
+                {
+                    "instanceID": 568105584918874502
+                },
+                {
+                    "instanceID": 568105584918874504
+                }
+            ],
+            "attack": [
+                {
+                    "instanceID": 568105584918874506
+                },
+                {
+                    "instanceID": 568105584918874508
+                },
+                {
+                    "instanceID": 568105584918874510
+                }
+            ],
+            "damage": [
+                {
+                    "instanceID": 568105584918874512
+                },
+                {
+                    "instanceID": 568105584918874514
+                },
+                {
+                    "instanceID": 568105584918874516
+                }
+            ],
+            "dead": [
+                {
+                    "instanceID": 568105584918874518
+                },
+                {
+                    "instanceID": 568105584918874520
+                },
+                {
+                    "instanceID": 568105584918874522
+                }
+            ],
+            "eating": [],
+            "volume": 1.0,
+            "pitchMin": 0.800000011920929,
+            "pitchMax": 1.2000000476837159,
+            "idleCooldownMin": 1.0,
+            "idleCooldownMax": 10.0
+        }
+    ]
+}}

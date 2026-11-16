@@ -1,0 +1,664 @@
+{"_type":"NpcDB","_path":"Assets/Project/Code/Gameplay/Entities/NPC/NPCDB.asset","data":{
+    "entries": [
+        {
+            "id": "Field_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873090
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.20000000298023225
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.10000000149011612
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Gray_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873092
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.10000000149011612
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.05000000074505806
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.5
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "WhiteSpotted_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873094
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.05999999865889549
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.11999999731779099
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.20000000298023225
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Black_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873096
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.03999999910593033
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.019999999552965165
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Golden_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873098
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.019999999552965165
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.03999999910593033
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.0
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Mint_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873100
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.009999999776482582
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.019999999552965165
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Sandy_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873102
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.019999999552965165
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.0
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Cactus_Rabbit",
+            "prefab": {
+                "instanceID": 568105584918873104
+            },
+            "biomeChances": [
+                {
+                    "biome": 1,
+                    "chance": 0.4000000059604645
+                },
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.0
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Field_Butterfly",
+            "prefab": {
+                "instanceID": 568105584918873106
+            },
+            "biomeChances": [
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 0,
+                    "chance": 0.30000001192092898
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.15000000596046449
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.5
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Clover_Butterfly",
+            "prefab": {
+                "instanceID": 568105584918873108
+            },
+            "biomeChances": [
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 0,
+                    "chance": 0.05000000074505806
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.02500000037252903
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Default_Crow",
+            "prefab": {
+                "instanceID": 568105584918873110
+            },
+            "biomeChances": [
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 0,
+                    "chance": 0.20000000298023225
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.05000000074505806
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.10000000149011612
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 10.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "Default_Boar",
+            "prefab": {
+                "instanceID": 568105584918873112
+            },
+            "biomeChances": [
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 0,
+                    "chance": 0.07999999821186066
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.05000000074505806
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.05000000074505806
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 15.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 1
+        },
+        {
+            "id": "ScareCrow",
+            "prefab": {
+                "instanceID": 568105584918873114
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.05000000074505806
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.009999999776482582
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 14.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 0
+        },
+        {
+            "id": "Field_Slug",
+            "prefab": {
+                "instanceID": 568105584918873116
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.07999999821186066
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.009999999776482582
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 12.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 2
+        },
+        {
+            "id": "Desert_Worm",
+            "prefab": {
+                "instanceID": 568105584918873118
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.11999999731779099
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 12.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 2
+        },
+        {
+            "id": "Brick_Golem",
+            "prefab": {
+                "instanceID": 568105584918873120
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.10000000149011612
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 14.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 0
+        },
+        {
+            "id": "Cedar",
+            "prefab": {
+                "instanceID": 568105584918873122
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.10000000149011612
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 1,
+            "gridStep": 12.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 2
+        },
+        {
+            "id": "Tar_Spider",
+            "prefab": {
+                "instanceID": 568105584918873124
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.25
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 2,
+            "gridStep": 6.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 0
+        },
+        {
+            "id": "Northern_Wolf",
+            "prefab": {
+                "instanceID": 568105584918873126
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.20000000298023225
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 2,
+            "gridStep": 6.0,
+            "spawnCountMin": 2,
+            "spawnCountMax": 4,
+            "spawnTime": 0
+        },
+        {
+            "id": "Ice_Fractal",
+            "prefab": {
+                "instanceID": 568105584918873128
+            },
+            "biomeChances": [
+                {
+                    "biome": 0,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 1,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 2,
+                    "chance": 0.0
+                },
+                {
+                    "biome": 3,
+                    "chance": 0.07999999821186066
+                },
+                {
+                    "biome": -1,
+                    "chance": 0.0
+                }
+            ],
+            "maxPerChunk": 2,
+            "gridStep": 6.0,
+            "spawnCountMin": 1,
+            "spawnCountMax": 1,
+            "spawnTime": 2
+        }
+    ]
+}}

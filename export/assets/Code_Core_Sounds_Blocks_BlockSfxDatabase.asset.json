@@ -1,0 +1,823 @@
+{"_type":"BlockSfxDatabase","_path":"Assets/Project/Code/Core/Sounds/Blocks/BlockSfxDatabase.asset","data":{
+    "entries": [
+        {
+            "blockType": 6,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872920
+                    },
+                    {
+                        "instanceID": 568105584918872922
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872924
+                    },
+                    {
+                        "instanceID": 568105584918872926
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872928
+                    },
+                    {
+                        "instanceID": 568105584918872930
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.800000011920929,
+                "pitchMax": 1.2000000476837159
+            }
+        },
+        {
+            "blockType": 1,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872932
+                    },
+                    {
+                        "instanceID": 568105584918872934
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872936
+                    },
+                    {
+                        "instanceID": 568105584918872938
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 568105584918872932
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872940
+                    },
+                    {
+                        "instanceID": 568105584918872942
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 2,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872944
+                    },
+                    {
+                        "instanceID": 568105584918872946
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872948
+                    },
+                    {
+                        "instanceID": 568105584918872950
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872952
+                    },
+                    {
+                        "instanceID": 568105584918872954
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 3,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872956
+                    },
+                    {
+                        "instanceID": 568105584918872958
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872960
+                    },
+                    {
+                        "instanceID": 568105584918872962
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872964
+                    },
+                    {
+                        "instanceID": 568105584918872966
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.800000011920929,
+                "pitchMax": 1.0
+            }
+        },
+        {
+            "blockType": 4,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872968
+                    },
+                    {
+                        "instanceID": 568105584918872970
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872972
+                    },
+                    {
+                        "instanceID": 568105584918872974
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872976
+                    },
+                    {
+                        "instanceID": 568105584918872978
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 5,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872980
+                    },
+                    {
+                        "instanceID": 568105584918872982
+                    },
+                    {
+                        "instanceID": 568105584918872984
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872986
+                    },
+                    {
+                        "instanceID": 568105584918872988
+                    },
+                    {
+                        "instanceID": 568105584918872990
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872992
+                    },
+                    {
+                        "instanceID": 568105584918872994
+                    },
+                    {
+                        "instanceID": 568105584918872996
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 1.0,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 7,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872998
+                    },
+                    {
+                        "instanceID": 568105584918873000
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918873002
+                    },
+                    {
+                        "instanceID": 568105584918873004
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918873006
+                    },
+                    {
+                        "instanceID": 568105584918873008
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 8,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918873010
+                    },
+                    {
+                        "instanceID": 568105584918873012
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918873014
+                    },
+                    {
+                        "instanceID": 568105584918873016
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918873018
+                    },
+                    {
+                        "instanceID": 568105584918873020
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 9,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872980
+                    },
+                    {
+                        "instanceID": 568105584918872982
+                    },
+                    {
+                        "instanceID": 568105584918872984
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872986
+                    },
+                    {
+                        "instanceID": 568105584918872988
+                    },
+                    {
+                        "instanceID": 568105584918872990
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872992
+                    },
+                    {
+                        "instanceID": 568105584918872994
+                    },
+                    {
+                        "instanceID": 568105584918872996
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.7999999523162842
+            }
+        },
+        {
+            "blockType": 10,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872932
+                    },
+                    {
+                        "instanceID": 568105584918872934
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872936
+                    },
+                    {
+                        "instanceID": 568105584918872938
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 568105584918872932
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872940
+                    },
+                    {
+                        "instanceID": 568105584918872942
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 11,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872980
+                    },
+                    {
+                        "instanceID": 568105584918872982
+                    },
+                    {
+                        "instanceID": 568105584918872984
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872986
+                    },
+                    {
+                        "instanceID": 568105584918872988
+                    },
+                    {
+                        "instanceID": 568105584918872990
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872992
+                    },
+                    {
+                        "instanceID": 568105584918872994
+                    },
+                    {
+                        "instanceID": 568105584918872996
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 12,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872944
+                    },
+                    {
+                        "instanceID": 568105584918872946
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872948
+                    },
+                    {
+                        "instanceID": 568105584918872950
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872952
+                    },
+                    {
+                        "instanceID": 568105584918872954
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 13,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918873022
+                    },
+                    {
+                        "instanceID": 568105584918873024
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918873026
+                    },
+                    {
+                        "instanceID": 568105584918873028
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918873030
+                    },
+                    {
+                        "instanceID": 568105584918873032
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 14,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918873034
+                    },
+                    {
+                        "instanceID": 568105584918873036
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918873038
+                    },
+                    {
+                        "instanceID": 568105584918873040
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918873042
+                    },
+                    {
+                        "instanceID": 568105584918873044
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 15,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918873046
+                    },
+                    {
+                        "instanceID": 568105584918873048
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918873050
+                    },
+                    {
+                        "instanceID": 568105584918873052
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 568105584918873046
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918873054
+                    },
+                    {
+                        "instanceID": 568105584918873056
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 16,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918873058
+                    },
+                    {
+                        "instanceID": 568105584918873060
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918873062
+                    },
+                    {
+                        "instanceID": 568105584918873064
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918873066
+                    },
+                    {
+                        "instanceID": 568105584918873068
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 5,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872980
+                    },
+                    {
+                        "instanceID": 568105584918872982
+                    },
+                    {
+                        "instanceID": 568105584918872984
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872986
+                    },
+                    {
+                        "instanceID": 568105584918872988
+                    },
+                    {
+                        "instanceID": 568105584918872990
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872992
+                    },
+                    {
+                        "instanceID": 568105584918872994
+                    },
+                    {
+                        "instanceID": 568105584918872996
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "blockType": 17,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872980
+                    },
+                    {
+                        "instanceID": 568105584918872982
+                    },
+                    {
+                        "instanceID": 568105584918872984
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872986
+                    },
+                    {
+                        "instanceID": 568105584918872988
+                    },
+                    {
+                        "instanceID": 568105584918872990
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872992
+                    },
+                    {
+                        "instanceID": 568105584918872994
+                    },
+                    {
+                        "instanceID": 568105584918872996
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 0.5,
+                "pitchMax": 0.75
+            }
+        },
+        {
+            "blockType": 18,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872980
+                    },
+                    {
+                        "instanceID": 568105584918872982
+                    },
+                    {
+                        "instanceID": 568105584918872984
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872986
+                    },
+                    {
+                        "instanceID": 568105584918872988
+                    },
+                    {
+                        "instanceID": 568105584918872990
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872992
+                    },
+                    {
+                        "instanceID": 568105584918872994
+                    },
+                    {
+                        "instanceID": 568105584918872996
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.7999999523162842
+            }
+        },
+        {
+            "blockType": 19,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918872980
+                    },
+                    {
+                        "instanceID": 568105584918872982
+                    },
+                    {
+                        "instanceID": 568105584918872984
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918872986
+                    },
+                    {
+                        "instanceID": 568105584918872988
+                    },
+                    {
+                        "instanceID": 568105584918872990
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918872992
+                    },
+                    {
+                        "instanceID": 568105584918872994
+                    },
+                    {
+                        "instanceID": 568105584918872996
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.7999999523162842
+            }
+        },
+        {
+            "blockType": 20,
+            "sfx": {
+                "collision": [
+                    {
+                        "instanceID": 568105584918873034
+                    },
+                    {
+                        "instanceID": 568105584918873036
+                    }
+                ],
+                "damageTick": [
+                    {
+                        "instanceID": 568105584918873038
+                    },
+                    {
+                        "instanceID": 568105584918873040
+                    }
+                ],
+                "breakLoop": {
+                    "instanceID": 0
+                },
+                "breakEnd": [
+                    {
+                        "instanceID": 568105584918873042
+                    },
+                    {
+                        "instanceID": 568105584918873044
+                    }
+                ],
+                "volumeMin": 0.10000000149011612,
+                "volumeMax": 0.20000000298023225,
+                "pitchMin": 1.25,
+                "pitchMax": 1.600000023841858
+            }
+        }
+    ]
+}}

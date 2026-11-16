@@ -1,0 +1,352 @@
+{"_type":"OresDatabase","_path":"Assets/Project/Code/Gameplay/Entities/Ores/DataBase/OresDatabase.asset","data":{
+    "ores": [
+        {
+            "type": 0,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872080
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 2,
+                                "maxDrop": 4,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 692,
+                                "minDrop": 2,
+                                "maxDrop": 4,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872082
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 2,
+                                "maxDrop": 4,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 692,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872084
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 2,
+                                "maxDrop": 4,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 692,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.800000011920929
+                            }
+                        ],
+                        "durability": 25,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 1,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872086
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 6,
+                                "maxDrop": 10,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 722,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 30,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872088
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 6,
+                                "maxDrop": 10,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 722,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 25,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872090
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 6,
+                                "maxDrop": 10,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 722,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 0.5
+                            }
+                        ],
+                        "durability": 20,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 2,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872092
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 8,
+                                "maxDrop": 16,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 882,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 80,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872094
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 6,
+                                "maxDrop": 10,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 882,
+                                "minDrop": 3,
+                                "maxDrop": 6,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 60,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872096
+                    },
+                    "debrisSprites": [],
+                    "shardSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 1,
+                        "drop": [
+                            {
+                                "item": 22,
+                                "minDrop": 8,
+                                "maxDrop": 16,
+                                "chance": 1.0
+                            },
+                            {
+                                "item": 882,
+                                "minDrop": 2,
+                                "maxDrop": 4,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.4000000059604645,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 0.6000000238418579,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}}

@@ -1,0 +1,112 @@
+{"_type":"UnityEditor.ShaderGraph.SubGraphAsset","_path":"Assets/Project/Art/Shaders/UI/Stats/SineUV.shadersubgraph","data":{
+    "isValid": true,
+    "processedAt": 0,
+    "functionName": "SG_SineUV_1e897ad1e976591439b263b124862947_$precision",
+    "inputStructName": "Bindings_SineUV_1e897ad1e976591439b263b124862947_$precision",
+    "hlslName": "SineUV",
+    "assetGuid": "1e897ad1e976591439b263b124862947",
+    "requirements": {
+        "m_RequiresNormal": 0,
+        "m_RequiresBitangent": 0,
+        "m_RequiresTangent": 0,
+        "m_RequiresViewDir": 0,
+        "m_RequiresPosition": 0,
+        "m_RequiresPositionPredisplacement": 0,
+        "m_RequiresScreenPosition": false,
+        "m_RequiresNDCPosition": false,
+        "m_RequiresPixelPosition": false,
+        "m_RequiresVertexColor": false,
+        "m_RequiresFaceSign": false,
+        "m_RequiresMeshUVs": [],
+        "m_RequiresDepthTexture": false,
+        "m_RequiresCameraOpaqueTexture": false,
+        "m_RequiresTime": true,
+        "m_RequiresVertexSkinning": false,
+        "m_RequiresVertexID": false,
+        "m_RequiresInstanceID": false,
+        "m_RequiresUITK": false,
+        "m_RequiresMeshUVDerivatives": []
+    },
+    "path": "Sub Graphs",
+    "documentationPath": "",
+    "functions": [
+        {
+            "key": "Unity_Multiply_$precision_$precision",
+            "value": "void Unity_Multiply_$precision_$precision($precision A, $precision B, out $precision Out)\n{\nOut = A * B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Add_$precision",
+            "value": "void Unity_Add_$precision($precision A, $precision B, out $precision Out)\n{\n    Out = A + B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Sine_$precision",
+            "value": "void Unity_Sine_$precision($precision In, out $precision Out)\n{\n    Out = sin(In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Combine_$precision",
+            "value": "void Unity_Combine_$precision($precision R, $precision G, $precision B, $precision A, out $precision4 RGBA, out $precision3 RGB, out $precision2 RG)\n{\n    RGBA = $precision4(R, G, B, A);\n    RGB = $precision3(R, G, B);\n    RG = $precision2(R, G);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "SG_SineUV_1e897ad1e976591439b263b124862947_$precision",
+            "value": "struct Bindings_SineUV_1e897ad1e976591439b263b124862947_$precision\n{\nfloat3 TimeParameters;\n};\n\nvoid SG_SineUV_1e897ad1e976591439b263b124862947_$precision($precision _Vector1, $precision4 _Vector4, $precision _Vector1_1, Bindings_SineUV_1e897ad1e976591439b263b124862947_$precision IN, out $precision4 OutVector4_1, out $precision3 OutVector3_2)\n{\n$precision4 _Property_6de510b6d92a42809be18ed3271730b2_Out_0_Vector4 = _Vector4;\n$precision _Split_6ddfa0bf4089403ea5486787bba547fe_R_1_Float = _Property_6de510b6d92a42809be18ed3271730b2_Out_0_Vector4[0];\n$precision _Split_6ddfa0bf4089403ea5486787bba547fe_G_2_Float = _Property_6de510b6d92a42809be18ed3271730b2_Out_0_Vector4[1];\n$precision _Split_6ddfa0bf4089403ea5486787bba547fe_B_3_Float = _Property_6de510b6d92a42809be18ed3271730b2_Out_0_Vector4[2];\n$precision _Split_6ddfa0bf4089403ea5486787bba547fe_A_4_Float = _Property_6de510b6d92a42809be18ed3271730b2_Out_0_Vector4[3];\n$precision _Float_aaf279ee8aba43639fec6456f3ad59b9_Out_0_Float = $precision(32);\n$precision _Multiply_e6158b51e3494b02841f9295f8d298ee_Out_2_Float;\nUnity_Multiply_$precision_$precision(_Float_aaf279ee8aba43639fec6456f3ad59b9_Out_0_Float, _Split_6ddfa0bf4089403ea5486787bba547fe_R_1_Float, _Multiply_e6158b51e3494b02841f9295f8d298ee_Out_2_Float);\n$precision _Property_f793a6bdaab84d43aa43c3b1354c5f2a_Out_0_Float = _Vector1;\n$precision _Multiply_89292e147c9340539095a6cc9222427c_Out_2_Float;\nUnity_Multiply_$precision_$precision(_Property_f793a6bdaab84d43aa43c3b1354c5f2a_Out_0_Float, 5, _Multiply_89292e147c9340539095a6cc9222427c_Out_2_Float);\n$precision _Float_6ab2c0a7d9f64a06bd04212858734ea5_Out_0_Float = _Multiply_89292e147c9340539095a6cc9222427c_Out_2_Float;\n$precision _Multiply_4f0175237e3e48b19dc730df3f63d538_Out_2_Float;\nUnity_Multiply_$precision_$precision(IN.TimeParameters.x, _Float_6ab2c0a7d9f64a06bd04212858734ea5_Out_0_Float, _Multiply_4f0175237e3e48b19dc730df3f63d538_Out_2_Float);\n$precision _Add_7412f2f906384b34a86df10771de5919_Out_2_Float;\nUnity_Add_$precision(_Multiply_e6158b51e3494b02841f9295f8d298ee_Out_2_Float, _Multiply_4f0175237e3e48b19dc730df3f63d538_Out_2_Float, _Add_7412f2f906384b34a86df10771de5919_Out_2_Float);\n$precision _Sine_0f8a8fa40e644c9daad58e45ffff092f_Out_1_Float;\nUnity_Sine_$precision(_Add_7412f2f906384b34a86df10771de5919_Out_2_Float, _Sine_0f8a8fa40e644c9daad58e45ffff092f_Out_1_Float);\n$precision _Property_0f591f2102ac48178892f537ac573497_Out_0_Float = _Vector1_1;\n$precision _Multiply_831d8304dbb748c1aca51b043548c97f_Out_2_Float;\nUnity_Multiply_$precision_$precision(_Property_0f591f2102ac48178892f537ac573497_Out_0_Float, 0.5, _Multiply_831d8304dbb748c1aca51b043548c97f_Out_2_Float);\n$precision _Float_cc176c19d9c044cc810a2b5abc155ff4_Out_0_Float = _Multiply_831d8304dbb748c1aca51b043548c97f_Out_2_Float;\n$precision _Multiply_23a3a195c11b41a0baf3e77d174c0311_Out_2_Float;\nUnity_Multiply_$precision_$precision(_Sine_0f8a8fa40e644c9daad58e45ffff092f_Out_1_Float, _Float_cc176c19d9c044cc810a2b5abc155ff4_Out_0_Float, _Multiply_23a3a195c11b41a0baf3e77d174c0311_Out_2_Float);\n$precision _Add_43c39a416f9d4dc086f7f4d425d53ae2_Out_2_Float;\nUnity_Add_$precision(_Split_6ddfa0bf4089403ea5486787bba547fe_G_2_Float, _Multiply_23a3a195c11b41a0baf3e77d174c0311_Out_2_Float, _Add_43c39a416f9d4dc086f7f4d425d53ae2_Out_2_Float);\n$precision4 _Combine_85447e941a74418bac4bdb0ef0c0f810_RGBA_4_Vector4;\n$precision3 _Combine_85447e941a74418bac4bdb0ef0c0f810_RGB_5_Vector3;\n$precision2 _Combine_85447e941a74418bac4bdb0ef0c0f810_RG_6_Vector2;\nUnity_Combine_$precision(_Split_6ddfa0bf4089403ea5486787bba547fe_R_1_Float, _Add_43c39a416f9d4dc086f7f4d425d53ae2_Out_2_Float, $precision(0), $precision(0), _Combine_85447e941a74418bac4bdb0ef0c0f810_RGBA_4_Vector4, _Combine_85447e941a74418bac4bdb0ef0c0f810_RGB_5_Vector3, _Combine_85447e941a74418bac4bdb0ef0c0f810_RG_6_Vector2);\nOutVector4_1 = $precision4 (0, 0, 0, 0);\nOutVector3_2 = _Combine_85447e941a74418bac4bdb0ef0c0f810_RGB_5_Vector3;\n}\n",
+            "graphPrecisionFlags": 2
+        }
+    ],
+    "includes": {
+        "includes": []
+    },
+    "vtFeedbackVariables": [],
+    "m_SerializedSubGraphData": {
+        "typeInfo": {
+            "fullName": ""
+        },
+        "JSONnodeData": "{\n    \"m_SGVersion\": 0,\n    \"m_Type\": \"UnityEditor.ShaderGraph.SubGraphData\",\n    \"m_ObjectId\": \"73f1f3c5414a4d8794709c1a66242d65\",\n    \"inputs\": [\n        {\n            \"m_Id\": \"61b7519ebf7c43b69f6d513a05e65100\"\n        },\n        {\n            \"m_Id\": \"9e9ff2a234eb4ed6ba417dced0e6f8da\"\n        },\n        {\n            \"m_Id\": \"7005f9e8daaf44908f25007f2ed5fbad\"\n        }\n    ],\n    \"keywords\": [],\n    \"dropdowns\": [],\n    \"nodeProperties\": [],\n    \"outputs\": [\n        {\n            \"m_Id\": \"eb842fb8f6aa4ed9a102baa6f8974bee\"\n        },\n        {\n            \"m_Id\": \"41ed0c589ef9484480c79f4a6a5061da\"\n        }\n    ],\n    \"unsupportedTargets\": []\n}\n\n{\n    \"m_SGVersion\": 0,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Vector3MaterialSlot\",\n    \"m_ObjectId\": \"41ed0c589ef9484480c79f4a6a5061da\",\n    \"m_Id\": 2,\n    \"m_DisplayName\": \"Out_Vector3\",\n    \"m_SlotType\": 0,\n    \"m_Hidden\": false,\n    \"m_HideConnector\": false,\n    \"m_ShaderOutputName\": \"OutVector3\",\n    \"m_StageCapability\": 3,\n    \"m_CustomBinding\": \"\",\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0\n    },\n    \"m_DefaultValue\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0\n    },\n    \"m_Labels\": []\n}\n\n{\n    \"m_SGVersion\": 1,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty\",\n    \"m_ObjectId\": \"61b7519ebf7c43b69f6d513a05e65100\",\n    \"m_Guid\": {\n        \"m_GuidSerialized\": \"23aa7ccb-4076-4b41-90b0-f0e8abe260f6\"\n    },\n    \"promotedFromAssetID\": \"\",\n    \"promotedFromCategoryName\": \"\",\n    \"promotedOrdering\": -1,\n    \"m_Name\": \"Vector1\",\n    \"m_DefaultRefNameVersion\": 1,\n    \"m_RefNameGeneratedByDisplayName\": \"Vector1\",\n    \"m_DefaultReferenceName\": \"_Vector1\",\n    \"m_OverrideReferenceName\": \"\",\n    \"m_GeneratePropertyBlock\": true,\n    \"m_UseCustomSlotLabel\": false,\n    \"m_CustomSlotLabel\": \"\",\n    \"m_DismissedVersion\": 0,\n    \"m_Precision\": 0,\n    \"overrideHLSLDeclaration\": false,\n    \"hlslDeclarationOverride\": 0,\n    \"hideConnector\": false,\n    \"m_Hidden\": false,\n    \"m_PerRendererData\": false,\n    \"m_customAttributes\": [],\n    \"m_Value\": 0.0,\n    \"m_FloatType\": 0,\n    \"m_LiteralFloatMode\": false,\n    \"m_RangeValues\": {\n        \"x\": 0.0,\n        \"y\": 1.0\n    },\n    \"m_SliderType\": 0,\n    \"m_SliderPower\": 3.0,\n    \"m_EnumType\": 0,\n    \"m_CSharpEnumString\": \"\",\n    \"m_EnumNames\": [\n        \"Default\"\n    ],\n    \"m_EnumValues\": [\n        0\n    ]\n}\n\n{\n    \"m_SGVersion\": 1,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty\",\n    \"m_ObjectId\": \"7005f9e8daaf44908f25007f2ed5fbad\",\n    \"m_Guid\": {\n        \"m_GuidSerialized\": \"63dd665c-f1e2-4e87-aa54-64ad997254e7\"\n    },\n    \"promotedFromAssetID\": \"\",\n    \"promotedFromCategoryName\": \"\",\n    \"promotedOrdering\": -1,\n    \"m_Name\": \"Vector1 (1)\",\n    \"m_DefaultRefNameVersion\": 1,\n    \"m_RefNameGeneratedByDisplayName\": \"Vector1 (1)\",\n    \"m_DefaultReferenceName\": \"_Vector1_1\",\n    \"m_OverrideReferenceName\": \"\",\n    \"m_GeneratePropertyBlock\": true,\n    \"m_UseCustomSlotLabel\": false,\n    \"m_CustomSlotLabel\": \"\",\n    \"m_DismissedVersion\": 0,\n    \"m_Precision\": 0,\n    \"overrideHLSLDeclaration\": false,\n    \"hlslDeclarationOverride\": 0,\n    \"hideConnector\": false,\n    \"m_Hidden\": false,\n    \"m_PerRendererData\": false,\n    \"m_customAttributes\": [],\n    \"m_Value\": 0.0,\n    \"m_FloatType\": 0,\n    \"m_LiteralFloatMode\": false,\n    \"m_RangeValues\": {\n        \"x\": 0.0,\n        \"y\": 1.0\n    },\n    \"m_SliderType\": 0,\n    \"m_SliderPower\": 3.0,\n    \"m_EnumType\": 0,\n    \"m_CSharpEnumString\": \"\",\n    \"m_EnumNames\": [\n        \"Default\"\n    ],\n    \"m_EnumValues\": [\n        0\n    ]\n}\n\n{\n    \"m_SGVersion\": 1,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Internal.Vector4ShaderProperty\",\n    \"m_ObjectId\": \"9e9ff2a234eb4ed6ba417dced0e6f8da\",\n    \"m_Guid\": {\n        \"m_GuidSerialized\": \"bc4f0cf5-6cd7-4537-9033-56f0cc6e9868\"\n    },\n    \"promotedFromAssetID\": \"\",\n    \"promotedFromCategoryName\": \"\",\n    \"promotedOrdering\": -1,\n    \"m_Name\": \"Vector4\",\n    \"m_DefaultRefNameVersion\": 1,\n    \"m_RefNameGeneratedByDisplayName\": \"Vector4\",\n    \"m_DefaultReferenceName\": \"_Vector4\",\n    \"m_OverrideReferenceName\": \"\",\n    \"m_GeneratePropertyBlock\": true,\n    \"m_UseCustomSlotLabel\": false,\n    \"m_CustomSlotLabel\": \"\",\n    \"m_DismissedVersion\": 0,\n    \"m_Precision\": 0,\n    \"overrideHLSLDeclaration\": false,\n    \"hlslDeclarationOverride\": 0,\n    \"hideConnector\": false,\n    \"m_Hidden\": false,\n    \"m_PerRendererData\": false,\n    \"m_customAttributes\": [],\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    }\n}\n\n{\n    \"m_SGVersion\": 0,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Vector4MaterialSlot\",\n    \"m_ObjectId\": \"eb842fb8f6aa4ed9a102baa6f8974bee\",\n    \"m_Id\": 1,\n    \"m_DisplayName\": \"Out_Vector4\",\n    \"m_SlotType\": 0,\n    \"m_Hidden\": false,\n    \"m_HideConnector\": false,\n    \"m_ShaderOutputName\": \"OutVector4\",\n    \"m_StageCapability\": 3,\n    \"m_CustomBinding\": \"\",\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    },\n    \"m_DefaultValue\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    },\n    \"m_Labels\": []\n}\n\n"
+    },
+    "children": [],
+    "descendents": [],
+    "inputCapabilities": [
+        {
+            "slotName": "Vector1",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Vector4",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Vector1 (1)",
+            "capabilities": 3
+        }
+    ],
+    "outputCapabilities": [
+        {
+            "slotName": "Out_Vector4",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Out_Vector3",
+            "capabilities": 3
+        }
+    ],
+    "slotDependencies": [
+        {
+            "inputSlotName": "Vector4",
+            "outputSlotName": "Out_Vector3"
+        },
+        {
+            "inputSlotName": "Vector1",
+            "outputSlotName": "Out_Vector3"
+        },
+        {
+            "inputSlotName": "Vector1 (1)",
+            "outputSlotName": "Out_Vector3"
+        }
+    ],
+    "subGraphGraphPrecision": 1,
+    "outputGraphPrecision": 1,
+    "previewMode": 2
+}}

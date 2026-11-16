@@ -1,0 +1,70 @@
+{"_type":"PlacedStructureDB","_path":"Assets/Project/Code/Gameplay/Entities/Structures/PlacedStructureDB.asset","data":{
+    "entries": [
+        {
+            "id": "Campfire",
+            "prefab": {
+                "instanceID": 568105584918874524
+            }
+        },
+        {
+            "id": "PotatoPlant",
+            "prefab": {
+                "instanceID": 568105584918874526
+            }
+        },
+        {
+            "id": "ClayOven",
+            "prefab": {
+                "instanceID": 568105584918874528
+            }
+        },
+        {
+            "id": "OakSprout",
+            "prefab": {
+                "instanceID": 568105584918874530
+            }
+        },
+        {
+            "id": "BirchSprout",
+            "prefab": {
+                "instanceID": 568105584918874532
+            }
+        },
+        {
+            "id": "PineSprout",
+            "prefab": {
+                "instanceID": 568105584918874534
+            }
+        },
+        {
+            "id": "SequoiaSprout",
+            "prefab": {
+                "instanceID": 568105584918874536
+            }
+        },
+        {
+            "id": "RowanSprout",
+            "prefab": {
+                "instanceID": 568105584918874538
+            }
+        },
+        {
+            "id": "SeaBuchthornSprout",
+            "prefab": {
+                "instanceID": 568105584918874540
+            }
+        },
+        {
+            "id": "Torch",
+            "prefab": {
+                "instanceID": 568105584918874542
+            }
+        },
+        {
+            "id": "ArmorTable",
+            "prefab": {
+                "instanceID": 568105584918874544
+            }
+        }
+    ]
+}}

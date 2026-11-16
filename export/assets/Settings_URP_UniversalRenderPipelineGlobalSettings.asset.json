@@ -1,0 +1,1205 @@
+{"_type":"UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings","_path":"Assets/Project/Settings/URP/UniversalRenderPipelineGlobalSettings.asset","data":{
+    "m_ShaderStrippingSetting": {
+        "m_Version": 0,
+        "m_ExportShaderVariants": true,
+        "m_ShaderVariantLogLevel": 0,
+        "m_StripRuntimeDebugShaders": true
+    },
+    "m_URPShaderStrippingSetting": {
+        "m_Version": 0,
+        "m_StripUnusedPostProcessingVariants": false,
+        "m_StripUnusedVariants": true,
+        "m_StripScreenCoordOverrideVariants": true
+    },
+    "m_ShaderVariantLogLevel": 0,
+    "m_ExportShaderVariants": true,
+    "m_StripDebugVariants": true,
+    "m_StripUnusedPostProcessingVariants": false,
+    "m_StripUnusedVariants": true,
+    "m_StripScreenCoordOverrideVariants": true,
+    "supportRuntimeDebugDisplay": false,
+    "m_Settings": {
+        "m_SettingsList": {
+            "m_List": [
+                {
+                    "rid": 1000
+                },
+                {
+                    "rid": 1001
+                },
+                {
+                    "rid": 1002
+                },
+                {
+                    "rid": 1003
+                },
+                {
+                    "rid": 1004
+                },
+                {
+                    "rid": 1005
+                },
+                {
+                    "rid": 1006
+                },
+                {
+                    "rid": 1007
+                },
+                {
+                    "rid": 1008
+                },
+                {
+                    "rid": 1009
+                },
+                {
+                    "rid": 1010
+                },
+                {
+                    "rid": 1011
+                },
+                {
+                    "rid": 1012
+                },
+                {
+                    "rid": 1013
+                },
+                {
+                    "rid": 1014
+                },
+                {
+                    "rid": 1015
+                },
+                {
+                    "rid": 1016
+                },
+                {
+                    "rid": 1017
+                },
+                {
+                    "rid": 1018
+                },
+                {
+                    "rid": 1019
+                },
+                {
+                    "rid": 1020
+                },
+                {
+                    "rid": 1021
+                },
+                {
+                    "rid": 1022
+                },
+                {
+                    "rid": 1023
+                },
+                {
+                    "rid": 1024
+                },
+                {
+                    "rid": 1025
+                },
+                {
+                    "rid": 1026
+                },
+                {
+                    "rid": 1027
+                },
+                {
+                    "rid": 1028
+                },
+                {
+                    "rid": 1029
+                },
+                {
+                    "rid": 1030
+                },
+                {
+                    "rid": 1031
+                },
+                {
+                    "rid": 1032
+                },
+                {
+                    "rid": 1033
+                },
+                {
+                    "rid": 1034
+                }
+            ]
+        },
+        "m_RuntimeSettings": {
+            "m_List": []
+        }
+    },
+    "m_AssetVersion": 10,
+    "m_ObsoleteDefaultVolumeProfile": {
+        "instanceID": 0
+    },
+    "m_RenderingLayerNames": [
+        "Default"
+    ],
+    "m_ValidRenderingLayers": 0,
+    "lightLayerName0": "",
+    "lightLayerName1": "",
+    "lightLayerName2": "",
+    "lightLayerName3": "",
+    "lightLayerName4": "",
+    "lightLayerName5": "",
+    "lightLayerName6": "",
+    "lightLayerName7": "",
+    "apvScenesData": {
+        "obsoleteSceneBounds": {
+            "m_Keys": [],
+            "m_Values": []
+        },
+        "obsoleteHasProbeVolumes": {
+            "m_Keys": [],
+            "m_Values": []
+        }
+    },
+    "references": {
+        "version": 2,
+        "RefIds": [
+            {
+                "rid": 1000,
+                "type": {
+                    "class": "Renderer2DResources",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_LightShader": {
+                        "instanceID": 568105584918790624
+                    },
+                    "m_ProjectedShadowShader": {
+                        "instanceID": 568105584918790626
+                    },
+                    "m_SpriteShadowShader": {
+                        "instanceID": 568105584918790628
+                    },
+                    "m_SpriteUnshadowShader": {
+                        "instanceID": 568105584918790630
+                    },
+                    "m_GeometryShadowShader": {
+                        "instanceID": 568105584918790632
+                    },
+                    "m_GeometryUnshadowShader": {
+                        "instanceID": 568105584918790634
+                    },
+                    "m_CopyDepthPS": {
+                        "instanceID": 568105584918790580
+                    },
+                    "m_DefaultLitMaterial": {
+                        "instanceID": 568105584918864028
+                    },
+                    "m_DefaultUnlitMaterial": {
+                        "instanceID": 568105584918864030
+                    },
+                    "m_DefaultMaskMaterial": {
+                        "instanceID": 568105584918864032
+                    },
+                    "m_DefaultMesh2DLitMaterial": {
+                        "instanceID": 568105584918864034
+                    }
+                }
+            },
+            {
+                "rid": 1001,
+                "type": {
+                    "class": "PostProcessData/ShaderResources",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "stopNanPS": {
+                        "instanceID": 568105584918790596
+                    },
+                    "subpixelMorphologicalAntialiasingPS": {
+                        "instanceID": 568105584918790598
+                    },
+                    "gaussianDepthOfFieldPS": {
+                        "instanceID": 568105584918790600
+                    },
+                    "bokehDepthOfFieldPS": {
+                        "instanceID": 568105584918790602
+                    },
+                    "cameraMotionBlurPS": {
+                        "instanceID": 568105584918790604
+                    },
+                    "paniniProjectionPS": {
+                        "instanceID": 568105584918790606
+                    },
+                    "lutBuilderLdrPS": {
+                        "instanceID": 568105584918790586
+                    },
+                    "lutBuilderHdrPS": {
+                        "instanceID": 568105584918790588
+                    },
+                    "bloomPS": {
+                        "instanceID": 568105584918790608
+                    },
+                    "temporalAntialiasingPS": {
+                        "instanceID": 568105584918790610
+                    },
+                    "LensFlareDataDrivenPS": {
+                        "instanceID": 568105584918790612
+                    },
+                    "LensFlareScreenSpacePS": {
+                        "instanceID": 568105584918790614
+                    },
+                    "scalingSetupPS": {
+                        "instanceID": 568105584918790616
+                    },
+                    "easuPS": {
+                        "instanceID": 568105584918790618
+                    },
+                    "uberPostPS": {
+                        "instanceID": 568105584918790590
+                    },
+                    "finalPostPassPS": {
+                        "instanceID": 568105584918790620
+                    },
+                    "m_ShaderResourcesVersion": 0
+                }
+            },
+            {
+                "rid": 1002,
+                "type": {
+                    "class": "UniversalRendererResources",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_CopyDepthPS": {
+                        "instanceID": 568105584918790580
+                    },
+                    "m_CameraMotionVector": {
+                        "instanceID": 568105584918790636
+                    },
+                    "m_StencilDeferredPS": {
+                        "instanceID": 568105584918790638
+                    },
+                    "m_ClusterDeferred": {
+                        "instanceID": 568105584918790640
+                    },
+                    "m_StencilDitherMaskSeedPS": {
+                        "instanceID": 568105584918790642
+                    },
+                    "m_DBufferClear": {
+                        "instanceID": 568105584918790644
+                    }
+                }
+            },
+            {
+                "rid": 1003,
+                "type": {
+                    "class": "UniversalRenderPipelineEditorMaterials",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_DefaultMaterial": {
+                        "instanceID": 568105584918864036
+                    },
+                    "m_SimpleLitMaterial": {
+                        "instanceID": 568105584918864038
+                    },
+                    "m_DefaultParticleMaterial": {
+                        "instanceID": 568105584918864040
+                    },
+                    "m_DefaultLineMaterial": {
+                        "instanceID": 568105584918864040
+                    },
+                    "m_DefaultTerrainMaterial": {
+                        "instanceID": 568105584918864042
+                    },
+                    "m_DefaultDecalMaterial": {
+                        "instanceID": 568105584918864044
+                    },
+                    "m_DefaultSpriteMaterial": {
+                        "instanceID": 568105584918864030
+                    }
+                }
+            },
+            {
+                "rid": 1004,
+                "type": {
+                    "class": "ScreenSpaceAmbientOcclusionPersistentResources",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Shader": {
+                        "instanceID": 568105584918790646
+                    },
+                    "m_Version": 0
+                }
+            },
+            {
+                "rid": 1005,
+                "type": {
+                    "class": "UniversalRenderPipelineEditorAssets",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_DefaultSettingsVolumeProfile": {
+                        "instanceID": 568105584918864046
+                    }
+                }
+            },
+            {
+                "rid": 1006,
+                "type": {
+                    "class": "UniversalRenderPipelineEditorShaders",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_AutodeskInteractive": {
+                        "instanceID": 568105584918790648
+                    },
+                    "m_AutodeskInteractiveTransparent": {
+                        "instanceID": 568105584918790650
+                    },
+                    "m_AutodeskInteractiveMasked": {
+                        "instanceID": 568105584918790652
+                    },
+                    "m_DefaultSpeedTree7Shader": {
+                        "instanceID": 568105584918790654
+                    },
+                    "m_DefaultSpeedTree8Shader": {
+                        "instanceID": 568105584918790656
+                    },
+                    "m_DefaultSpeedTree9Shader": {
+                        "instanceID": 568105584918790658
+                    }
+                }
+            },
+            {
+                "rid": 1007,
+                "type": {
+                    "class": "URPShaderStrippingSetting",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_StripUnusedPostProcessingVariants": false,
+                    "m_StripUnusedVariants": true,
+                    "m_StripScreenCoordOverrideVariants": true
+                }
+            },
+            {
+                "rid": 1008,
+                "type": {
+                    "class": "URPDefaultVolumeProfileSettings",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_VolumeProfile": {
+                        "instanceID": 568105584918864048
+                    }
+                }
+            },
+            {
+                "rid": 1009,
+                "type": {
+                    "class": "UniversalRenderPipelineRuntimeShaders",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_FallbackErrorShader": {
+                        "instanceID": 568105584918790660
+                    },
+                    "m_BlitHDROverlay": {
+                        "instanceID": 568105584918790662
+                    },
+                    "m_CoreBlitPS": {
+                        "instanceID": 568105584918790664
+                    },
+                    "m_CoreBlitColorAndDepthPS": {
+                        "instanceID": 568105584918790666
+                    },
+                    "m_SamplingPS": {
+                        "instanceID": 568105584918790584
+                    },
+                    "m_TerrainDetailLit": {
+                        "instanceID": 0
+                    },
+                    "m_TerrainDetailGrassBillboard": {
+                        "instanceID": 0
+                    },
+                    "m_TerrainDetailGrass": {
+                        "instanceID": 0
+                    }
+                }
+            },
+            {
+                "rid": 1010,
+                "type": {
+                    "class": "ScreenSpaceAmbientOcclusionDynamicResources",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_BlueNoise256Textures": [
+                        {
+                            "instanceID": 568105584918864050
+                        },
+                        {
+                            "instanceID": 568105584918864052
+                        },
+                        {
+                            "instanceID": 568105584918864054
+                        },
+                        {
+                            "instanceID": 568105584918864056
+                        },
+                        {
+                            "instanceID": 568105584918864058
+                        },
+                        {
+                            "instanceID": 568105584918864060
+                        },
+                        {
+                            "instanceID": 568105584918864062
+                        }
+                    ],
+                    "m_Version": 0
+                }
+            },
+            {
+                "rid": 1011,
+                "type": {
+                    "class": "UniversalRenderPipelineDebugShaders",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_DebugReplacementPS": {
+                        "instanceID": 568105584918790592
+                    },
+                    "m_HdrDebugViewPS": {
+                        "instanceID": 568105584918790594
+                    },
+                    "m_ProbeVolumeSamplingDebugComputeShader": {
+                        "instanceID": 568105584918863900
+                    }
+                }
+            },
+            {
+                "rid": 1012,
+                "type": {
+                    "class": "UniversalRenderPipelineRuntimeTextures",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 1,
+                    "m_BlueNoise64LTex": {
+                        "instanceID": 568105584918812154
+                    },
+                    "m_BayerMatrixTex": {
+                        "instanceID": 568105584918812156
+                    },
+                    "m_DebugFontTex": {
+                        "instanceID": 568105584918864064
+                    }
+                }
+            },
+            {
+                "rid": 1013,
+                "type": {
+                    "class": "RenderGraphSettings",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0
+                }
+            },
+            {
+                "rid": 1014,
+                "type": {
+                    "class": "UniversalRenderPipelineRuntimeXRResources",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_xrOcclusionMeshPS": {
+                        "instanceID": 568105584918790674
+                    },
+                    "m_xrMirrorViewPS": {
+                        "instanceID": 568105584918790676
+                    },
+                    "m_xrMotionVector": {
+                        "instanceID": 568105584918790678
+                    }
+                }
+            },
+            {
+                "rid": 1015,
+                "type": {
+                    "class": "PostProcessData/TextureResources",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "blueNoise16LTex": [
+                        {
+                            "instanceID": 568105584918863908
+                        },
+                        {
+                            "instanceID": 568105584918863910
+                        },
+                        {
+                            "instanceID": 568105584918863912
+                        },
+                        {
+                            "instanceID": 568105584918863914
+                        },
+                        {
+                            "instanceID": 568105584918863916
+                        },
+                        {
+                            "instanceID": 568105584918863918
+                        },
+                        {
+                            "instanceID": 568105584918863920
+                        },
+                        {
+                            "instanceID": 568105584918863922
+                        },
+                        {
+                            "instanceID": 568105584918863924
+                        },
+                        {
+                            "instanceID": 568105584918863926
+                        },
+                        {
+                            "instanceID": 568105584918863928
+                        },
+                        {
+                            "instanceID": 568105584918863930
+                        },
+                        {
+                            "instanceID": 568105584918863932
+                        },
+                        {
+                            "instanceID": 568105584918863934
+                        },
+                        {
+                            "instanceID": 568105584918863936
+                        },
+                        {
+                            "instanceID": 568105584918863938
+                        },
+                        {
+                            "instanceID": 568105584918863940
+                        },
+                        {
+                            "instanceID": 568105584918863942
+                        },
+                        {
+                            "instanceID": 568105584918863944
+                        },
+                        {
+                            "instanceID": 568105584918863946
+                        },
+                        {
+                            "instanceID": 568105584918863948
+                        },
+                        {
+                            "instanceID": 568105584918863950
+                        },
+                        {
+                            "instanceID": 568105584918863952
+                        },
+                        {
+                            "instanceID": 568105584918863954
+                        },
+                        {
+                            "instanceID": 568105584918863956
+                        },
+                        {
+                            "instanceID": 568105584918863958
+                        },
+                        {
+                            "instanceID": 568105584918863960
+                        },
+                        {
+                            "instanceID": 568105584918863962
+                        },
+                        {
+                            "instanceID": 568105584918863964
+                        },
+                        {
+                            "instanceID": 568105584918863966
+                        },
+                        {
+                            "instanceID": 568105584918863968
+                        },
+                        {
+                            "instanceID": 568105584918863970
+                        }
+                    ],
+                    "filmGrainTex": [
+                        {
+                            "instanceID": 568105584918863972
+                        },
+                        {
+                            "instanceID": 568105584918863974
+                        },
+                        {
+                            "instanceID": 568105584918863976
+                        },
+                        {
+                            "instanceID": 568105584918863978
+                        },
+                        {
+                            "instanceID": 568105584918863980
+                        },
+                        {
+                            "instanceID": 568105584918863982
+                        },
+                        {
+                            "instanceID": 568105584918863984
+                        },
+                        {
+                            "instanceID": 568105584918863986
+                        },
+                        {
+                            "instanceID": 568105584918863988
+                        },
+                        {
+                            "instanceID": 568105584918863990
+                        }
+                    ],
+                    "smaaAreaTex": {
+                        "instanceID": 568105584918863992
+                    },
+                    "smaaSearchTex": {
+                        "instanceID": 568105584918863994
+                    },
+                    "m_TexturesResourcesVersion": 0
+                }
+            },
+            {
+                "rid": 1016,
+                "type": {
+                    "class": "GPUResidentDrawerResources",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.GPUDriven.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_InstanceDataBufferCopyKernels": {
+                        "instanceID": 568105584918864066
+                    },
+                    "m_InstanceDataBufferUploadKernels": {
+                        "instanceID": 568105584918864068
+                    },
+                    "m_TransformUpdaterKernels": {
+                        "instanceID": 568105584918864070
+                    },
+                    "m_WindDataUpdaterKernels": {
+                        "instanceID": 568105584918864072
+                    },
+                    "m_OccluderDepthPyramidKernels": {
+                        "instanceID": 568105584918864074
+                    },
+                    "m_InstanceOcclusionCullingKernels": {
+                        "instanceID": 568105584918864076
+                    },
+                    "m_OcclusionCullingDebugKernels": {
+                        "instanceID": 568105584918864078
+                    },
+                    "m_DebugOcclusionTestPS": {
+                        "instanceID": 568105584918790680
+                    },
+                    "m_DebugOccluderPS": {
+                        "instanceID": 568105584918790682
+                    }
+                }
+            },
+            {
+                "rid": 1017,
+                "type": {
+                    "class": "RenderGraphGlobalSettings",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_version": 0,
+                    "m_EnableCompilationCaching": true,
+                    "m_EnableValidityChecks": true
+                }
+            },
+            {
+                "rid": 1018,
+                "type": {
+                    "class": "ProbeVolumeRuntimeResources",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_Version": 1,
+                    "probeVolumeBlendStatesCS": {
+                        "instanceID": 568105584918864080
+                    },
+                    "probeVolumeUploadDataCS": {
+                        "instanceID": 568105584918864082
+                    },
+                    "probeVolumeUploadDataL2CS": {
+                        "instanceID": 568105584918864084
+                    }
+                }
+            },
+            {
+                "rid": 1019,
+                "type": {
+                    "class": "IncludeAdditionalRPAssets",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_version": 0,
+                    "m_IncludeReferencedInScenes": false,
+                    "m_IncludeAssetsByLabel": false,
+                    "m_LabelToInclude": ""
+                }
+            },
+            {
+                "rid": 1020,
+                "type": {
+                    "class": "ProbeVolumeBakingResources",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_Version": 1,
+                    "dilationShader": {
+                        "instanceID": 568105584918864086
+                    },
+                    "subdivideSceneCS": {
+                        "instanceID": 568105584918864088
+                    },
+                    "voxelizeSceneShader": {
+                        "instanceID": 568105584918790684
+                    },
+                    "traceVirtualOffsetCS": {
+                        "instanceID": 568105584918864090
+                    },
+                    "traceVirtualOffsetRT": {
+                        "instanceID": 568105584918864092
+                    },
+                    "skyOcclusionCS": {
+                        "instanceID": 568105584918864094
+                    },
+                    "skyOcclusionRT": {
+                        "instanceID": 568105584918864096
+                    },
+                    "renderingLayerCS": {
+                        "instanceID": 568105584918864098
+                    },
+                    "renderingLayerRT": {
+                        "instanceID": 568105584918864100
+                    }
+                }
+            },
+            {
+                "rid": 1021,
+                "type": {
+                    "class": "ProbeVolumeDebugResources",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_Version": 1,
+                    "probeVolumeDebugShader": {
+                        "instanceID": 568105584918790686
+                    },
+                    "probeVolumeFragmentationDebugShader": {
+                        "instanceID": 568105584918790688
+                    },
+                    "probeVolumeSamplingDebugShader": {
+                        "instanceID": 568105584918790690
+                    },
+                    "probeVolumeOffsetDebugShader": {
+                        "instanceID": 568105584918790692
+                    },
+                    "probeSamplingDebugMesh": {
+                        "instanceID": 568105584918864102
+                    },
+                    "numbersDisplayTex": {
+                        "instanceID": 568105584918864104
+                    }
+                }
+            },
+            {
+                "rid": 1022,
+                "type": {
+                    "class": "STP/RuntimeResources",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_setupCS": {
+                        "instanceID": 568105584918864106
+                    },
+                    "m_preTaaCS": {
+                        "instanceID": 568105584918864108
+                    },
+                    "m_taaCS": {
+                        "instanceID": 568105584918864110
+                    }
+                }
+            },
+            {
+                "rid": 1023,
+                "type": {
+                    "class": "RenderGraphUtilsResources",
+                    "ns": "UnityEngine.Rendering.RenderGraphModule.Util",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_CoreCopyPS": {
+                        "instanceID": 568105584918790694
+                    }
+                }
+            },
+            {
+                "rid": 1024,
+                "type": {
+                    "class": "VrsRenderPipelineRuntimeResources",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_TextureComputeShader": {
+                        "instanceID": 568105584918864112
+                    },
+                    "m_VisualizationShader": {
+                        "instanceID": 568105584918790696
+                    },
+                    "m_VisualizationLookupTable": {
+                        "m_Data": [
+                            {
+                                "r": 1.0,
+                                "g": 0.0,
+                                "b": 0.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 1.0,
+                                "g": 0.9215686321258545,
+                                "b": 0.01568627543747425,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.0,
+                                "g": 1.0,
+                                "b": 0.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.75,
+                                "g": 0.75,
+                                "b": 0.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.0,
+                                "g": 0.75,
+                                "b": 0.550000011920929,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.5,
+                                "g": 0.0,
+                                "b": 0.5,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.5,
+                                "g": 0.5,
+                                "b": 0.5,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.0,
+                                "g": 0.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            }
+                        ]
+                    },
+                    "m_ConversionLookupTable": {
+                        "m_Data": [
+                            {
+                                "r": 1.0,
+                                "g": 0.0,
+                                "b": 0.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 1.0,
+                                "g": 0.9215686321258545,
+                                "b": 0.01568627543747425,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.0,
+                                "g": 1.0,
+                                "b": 0.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.75,
+                                "g": 0.75,
+                                "b": 0.0,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.0,
+                                "g": 0.75,
+                                "b": 0.550000011920929,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.5,
+                                "g": 0.0,
+                                "b": 0.5,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.5,
+                                "g": 0.5,
+                                "b": 0.5,
+                                "a": 1.0
+                            },
+                            {
+                                "r": 0.0,
+                                "g": 0.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "rid": 1025,
+                "type": {
+                    "class": "ProbeVolumeGlobalSettings",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_Version": 1,
+                    "m_ProbeVolumeDisableStreamingAssets": false
+                }
+            },
+            {
+                "rid": 1026,
+                "type": {
+                    "class": "LightmapSamplingSettings",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_Version": 1,
+                    "m_UseBicubicLightmapSampling": false
+                }
+            },
+            {
+                "rid": 1027,
+                "type": {
+                    "class": "ShaderStrippingSetting",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_ExportShaderVariants": true,
+                    "m_ShaderVariantLogLevel": 0,
+                    "m_StripRuntimeDebugShaders": true
+                }
+            },
+            {
+                "rid": 1028,
+                "type": {
+                    "class": "RenderingDebuggerRuntimeResources",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Core.Runtime"
+                },
+                "data": {
+                    "m_version": 0,
+                    "m_PanelSettings": {
+                        "instanceID": 568105584918864114
+                    },
+                    "m_StyleSheets": [
+                        {
+                            "instanceID": 568105584918864116
+                        },
+                        {
+                            "instanceID": 568105584918864118
+                        }
+                    ],
+                    "m_VisualTreeAsset": {
+                        "instanceID": 568105584918864120
+                    }
+                }
+            },
+            {
+                "rid": 1029,
+                "type": {
+                    "class": "RayTracingRenderPipelineResources",
+                    "ns": "UnityEngine.Rendering.UnifiedRayTracing",
+                    "asm": "Unity.UnifiedRayTracing.Runtime"
+                },
+                "data": {
+                    "m_Version": 1,
+                    "m_GeometryPoolKernels": {
+                        "instanceID": 568105584918864010
+                    },
+                    "m_CopyBuffer": {
+                        "instanceID": 568105584918864012
+                    },
+                    "m_CopyPositions": {
+                        "instanceID": 568105584918864014
+                    },
+                    "m_BitHistogram": {
+                        "instanceID": 568105584918864016
+                    },
+                    "m_BlockReducePart": {
+                        "instanceID": 568105584918864018
+                    },
+                    "m_BlockScan": {
+                        "instanceID": 568105584918864020
+                    },
+                    "m_BuildHlbvh": {
+                        "instanceID": 568105584918864022
+                    },
+                    "m_RestructureBvh": {
+                        "instanceID": 568105584918864024
+                    },
+                    "m_Scatter": {
+                        "instanceID": 568105584918864026
+                    }
+                }
+            },
+            {
+                "rid": 1030,
+                "type": {
+                    "class": "OnTilePostProcessResource",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_UberPostShader": {
+                        "instanceID": 568105584918790622
+                    }
+                }
+            },
+            {
+                "rid": 1031,
+                "type": {
+                    "class": "URPReflectionProbeSettings",
+                    "ns": "UnityEngine.Rendering",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "version": 1,
+                    "useReflectionProbeRotation": false
+                }
+            },
+            {
+                "rid": 1032,
+                "type": {
+                    "class": "URPTerrainShaderSetting",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_IncludeTerrainShaders": true
+                }
+            },
+            {
+                "rid": 1033,
+                "type": {
+                    "class": "UniversalRenderPipelineRuntimeTerrainShaders",
+                    "ns": "UnityEngine.Rendering.Universal",
+                    "asm": "Unity.RenderPipelines.Universal.Runtime"
+                },
+                "data": {
+                    "m_Version": 0,
+                    "m_TerrainDetailLit": {
+                        "instanceID": 568105584918790668
+                    },
+                    "m_TerrainDetailGrassBillboard": {
+                        "instanceID": 568105584918790670
+                    },
+                    "m_TerrainDetailGrass": {
+                        "instanceID": 568105584918790672
+                    }
+                }
+            },
+            {
+                "rid": 1034,
+                "type": {
+                    "class": "WorldRenderPipelineResources",
+                    "ns": "UnityEngine.PathTracing.Core",
+                    "asm": "Unity.PathTracing.Runtime"
+                },
+                "data": {
+                    "_version": 3,
+                    "_blitCubemap": {
+                        "instanceID": 568105584918863996
+                    },
+                    "_blitGrayScaleCookie": {
+                        "instanceID": 568105584918863998
+                    },
+                    "_setAlphaChannelShader": {
+                        "instanceID": 568105584918864000
+                    },
+                    "_environmentImportanceSamplingBuild": {
+                        "instanceID": 568105584918864002
+                    },
+                    "_skyBoxMesh": {
+                        "instanceID": 568105584918864004
+                    },
+                    "_sixFaceSkyBoxMesh": {
+                        "instanceID": 568105584918864006
+                    },
+                    "_buildLightGridShader": {
+                        "instanceID": 568105584918864008
+                    }
+                }
+            }
+        ]
+    }
+}}

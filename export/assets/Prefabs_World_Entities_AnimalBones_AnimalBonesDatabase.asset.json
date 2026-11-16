@@ -1,0 +1,90 @@
+{"_type":"AnimalBonesDatabase","_path":"Assets/Project/Prefabs/World/Entities/AnimalBones/AnimalBonesDatabase.asset","data":{
+    "bones": [
+        {
+            "type": 0,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872038
+                    },
+                    "stats": {
+                        "neededTool": 0,
+                        "drop": [
+                            {
+                                "item": 782,
+                                "minDrop": 1,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 8,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.15000000596046449,
+                                "z": 0.0
+                            },
+                            "radius": 0.15000000596046449,
+                            "height": 0.0,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872040
+                    },
+                    "stats": {
+                        "neededTool": 0,
+                        "drop": [
+                            {
+                                "item": 782,
+                                "minDrop": 1,
+                                "maxDrop": 4,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 5,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.15000000596046449,
+                                "z": 0.0
+                            },
+                            "radius": 0.15000000596046449,
+                            "height": 0.0,
+                            "direction": 0
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918872042
+                    },
+                    "stats": {
+                        "neededTool": 0,
+                        "drop": [
+                            {
+                                "item": 782,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 3,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.15000000596046449,
+                                "z": 0.0
+                            },
+                            "radius": 0.15000000596046449,
+                            "height": 0.0,
+                            "direction": 0
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}}

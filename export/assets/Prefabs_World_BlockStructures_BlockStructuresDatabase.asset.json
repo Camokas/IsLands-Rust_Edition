@@ -1,0 +1,188 @@
+{"_type":"BlockStructuresDatabase","_path":"Assets/Project/Prefabs/World/BlockStructures/BlockStructuresDatabase.asset","data":{
+    "prototypes": [
+        {
+            "id": "BrokenBridge_Oak",
+            "prefab": {
+                "instanceID": 568105584918875450
+            },
+            "allowedBiomes": [
+                -1
+            ],
+            "noise": {
+                "seedOffset": 1,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 1
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 2,
+            "maxPerChunk": 5,
+            "yOffsetMin": 0,
+            "yOffsetMax": 10,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        },
+        {
+            "id": "BrokenBridge_Birch",
+            "prefab": {
+                "instanceID": 568105584918875452
+            },
+            "allowedBiomes": [
+                -1
+            ],
+            "noise": {
+                "seedOffset": 2,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 0
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 2,
+            "maxPerChunk": 5,
+            "yOffsetMin": 0,
+            "yOffsetMax": 10,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        },
+        {
+            "id": "BrokenHouse",
+            "prefab": {
+                "instanceID": 568105584918875454
+            },
+            "allowedBiomes": [
+                0
+            ],
+            "noise": {
+                "seedOffset": 2,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 1
+            },
+            "spawnChance": 0.02500000037252903,
+            "gridStep": 1,
+            "maxPerChunk": 5,
+            "yOffsetMin": -5,
+            "yOffsetMax": 0,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        },
+        {
+            "id": "BrokenTorch",
+            "prefab": {
+                "instanceID": 568105584918875456
+            },
+            "allowedBiomes": [
+                0
+            ],
+            "noise": {
+                "seedOffset": 3,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 1
+            },
+            "spawnChance": 0.004999999888241291,
+            "gridStep": 1,
+            "maxPerChunk": 5,
+            "yOffsetMin": 0,
+            "yOffsetMax": 5,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        },
+        {
+            "id": "BrokenHut",
+            "prefab": {
+                "instanceID": 568105584918875458
+            },
+            "allowedBiomes": [
+                2
+            ],
+            "noise": {
+                "seedOffset": 4,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 1
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 1,
+            "maxPerChunk": 5,
+            "yOffsetMin": -5,
+            "yOffsetMax": 0,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        },
+        {
+            "id": "BrokenGarden",
+            "prefab": {
+                "instanceID": 568105584918875460
+            },
+            "allowedBiomes": [
+                2
+            ],
+            "noise": {
+                "seedOffset": 4,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 1
+            },
+            "spawnChance": 0.10000000149011612,
+            "gridStep": 1,
+            "maxPerChunk": 5,
+            "yOffsetMin": -5,
+            "yOffsetMax": -1,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        },
+        {
+            "id": "IcePeak",
+            "prefab": {
+                "instanceID": 568105584918875462
+            },
+            "allowedBiomes": [
+                3
+            ],
+            "noise": {
+                "seedOffset": 3,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 1
+            },
+            "spawnChance": 0.02500000037252903,
+            "gridStep": 1,
+            "maxPerChunk": 5,
+            "yOffsetMin": 0,
+            "yOffsetMax": 5,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        },
+        {
+            "id": "BrokenQuartzIgloo",
+            "prefab": {
+                "instanceID": 568105584918875464
+            },
+            "allowedBiomes": [
+                3
+            ],
+            "noise": {
+                "seedOffset": 8,
+                "frequency": 0.10000000149011612,
+                "threshold": 0.8999999761581421,
+                "octaves": 0
+            },
+            "spawnChance": 0.014999999664723874,
+            "gridStep": 2,
+            "maxPerChunk": 5,
+            "yOffsetMin": 0,
+            "yOffsetMax": 10,
+            "allowedRotations": -1,
+            "requireInsideChunk": false,
+            "replaceOnlyAir": false
+        }
+    ]
+}}

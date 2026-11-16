@@ -1,0 +1,281 @@
+{"_type":"UnityEditor.ShaderGraph.SubGraphAsset","_path":"Assets/Project/Art/Shaders/UI/Stats/StatsBar.shadersubgraph","data":{
+    "isValid": true,
+    "processedAt": 0,
+    "functionName": "SG_StatsBar_7bb1644c006455c4988350a52fafd14c_$precision",
+    "inputStructName": "Bindings_StatsBar_7bb1644c006455c4988350a52fafd14c_$precision",
+    "hlslName": "StatsBar",
+    "assetGuid": "7bb1644c006455c4988350a52fafd14c",
+    "requirements": {
+        "m_RequiresNormal": 0,
+        "m_RequiresBitangent": 0,
+        "m_RequiresTangent": 0,
+        "m_RequiresViewDir": 0,
+        "m_RequiresPosition": 0,
+        "m_RequiresPositionPredisplacement": 0,
+        "m_RequiresScreenPosition": false,
+        "m_RequiresNDCPosition": false,
+        "m_RequiresPixelPosition": false,
+        "m_RequiresVertexColor": false,
+        "m_RequiresFaceSign": false,
+        "m_RequiresMeshUVs": [
+            0
+        ],
+        "m_RequiresDepthTexture": false,
+        "m_RequiresCameraOpaqueTexture": false,
+        "m_RequiresTime": false,
+        "m_RequiresVertexSkinning": false,
+        "m_RequiresVertexID": false,
+        "m_RequiresInstanceID": false,
+        "m_RequiresUITK": false,
+        "m_RequiresMeshUVDerivatives": []
+    },
+    "path": "Sub Graphs",
+    "documentationPath": "",
+    "functions": [
+        {
+            "key": "Unity_Divide_$precision3",
+            "value": "void Unity_Divide_$precision3($precision3 A, $precision3 B, out $precision3 Out)\n{\n    Out = A / B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Multiply_$precision2_$precision2",
+            "value": "void Unity_Multiply_$precision2_$precision2($precision2 A, $precision2 B, out $precision2 Out)\n{\nOut = A * B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Add_$precision2",
+            "value": "void Unity_Add_$precision2($precision2 A, $precision2 B, out $precision2 Out)\n{\n    Out = A + B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Absolute_$precision2",
+            "value": "void Unity_Absolute_$precision2($precision2 In, out $precision2 Out)\n{\n    Out = abs(In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Comparison_Greater_$precision",
+            "value": "void Unity_Comparison_Greater_$precision($precision A, $precision B, out $precision Out)\n{\n    Out = A > B ? 1 : 0;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Branch_$precision",
+            "value": "void Unity_Branch_$precision($precision Predicate, $precision True, $precision False, out $precision Out)\n{\n    Out = Predicate ? True : False;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Multiply_$precision_$precision",
+            "value": "void Unity_Multiply_$precision_$precision($precision A, $precision B, out $precision Out)\n{\nOut = A * B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Subtract_$precision2",
+            "value": "void Unity_Subtract_$precision2($precision2 A, $precision2 B, out $precision2 Out)\n{\n    Out = A - B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Lerp_$precision2",
+            "value": "void Unity_Lerp_$precision2($precision2 A, $precision2 B, $precision2 T, out $precision2 Out)\n{\n    Out = lerp(A, B, T);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Divide_$precision",
+            "value": "void Unity_Divide_$precision($precision A, $precision B, out $precision Out)\n{\n    Out = A / B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Maximum_$precision2",
+            "value": "void Unity_Maximum_$precision2($precision2 A, $precision2 B, out $precision2 Out)\n{\n    Out = max(A, B);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "SG_AspectRatio_5b6a653b2a925194e99cb0717d2ca593_$precision",
+            "value": "struct Bindings_AspectRatio_5b6a653b2a925194e99cb0717d2ca593_$precision\n{\n};\n\nvoid SG_AspectRatio_5b6a653b2a925194e99cb0717d2ca593_$precision($precision2 _Width_Height, Bindings_AspectRatio_5b6a653b2a925194e99cb0717d2ca593_$precision IN, out $precision2 Ratio_1, out $precision2 Horizontal_2, out $precision2 Vertical_3)\n{\n$precision2 _Property_99bba2fcf8ee4ac79448b5a68cffe33c_Out_0_Vector2 = _Width_Height;\n$precision _Split_2c103276922c413695b823025a03bfaf_R_1_Float = _Property_99bba2fcf8ee4ac79448b5a68cffe33c_Out_0_Vector2[0];\n$precision _Split_2c103276922c413695b823025a03bfaf_G_2_Float = _Property_99bba2fcf8ee4ac79448b5a68cffe33c_Out_0_Vector2[1];\n$precision _Split_2c103276922c413695b823025a03bfaf_B_3_Float = 0;\n$precision _Split_2c103276922c413695b823025a03bfaf_A_4_Float = 0;\n$precision _Divide_dfe1683af6894b5a8316956e5b1c7857_Out_2_Float;\nUnity_Divide_$precision(_Split_2c103276922c413695b823025a03bfaf_R_1_Float, _Split_2c103276922c413695b823025a03bfaf_G_2_Float, _Divide_dfe1683af6894b5a8316956e5b1c7857_Out_2_Float);\n$precision2 _Vector2_ce3b94aa1d734f85add74b62ec88948b_Out_0_Vector2 = $precision2(_Divide_dfe1683af6894b5a8316956e5b1c7857_Out_2_Float, $precision(1));\n$precision _Divide_1ce93e098bda4b90b008895de4e1c26e_Out_2_Float;\nUnity_Divide_$precision(_Split_2c103276922c413695b823025a03bfaf_G_2_Float, _Split_2c103276922c413695b823025a03bfaf_R_1_Float, _Divide_1ce93e098bda4b90b008895de4e1c26e_Out_2_Float);\n$precision2 _Vector2_e94237cf4c664c5b8c19482c815b2907_Out_0_Vector2 = $precision2($precision(1), _Divide_1ce93e098bda4b90b008895de4e1c26e_Out_2_Float);\n$precision2 _Maximum_39aea3ac807e4fd38d7c0ce65b561b0a_Out_2_Vector2;\nUnity_Maximum_$precision2(_Vector2_ce3b94aa1d734f85add74b62ec88948b_Out_0_Vector2, _Vector2_e94237cf4c664c5b8c19482c815b2907_Out_0_Vector2, _Maximum_39aea3ac807e4fd38d7c0ce65b561b0a_Out_2_Vector2);\nRatio_1 = _Maximum_39aea3ac807e4fd38d7c0ce65b561b0a_Out_2_Vector2;\nHorizontal_2 = _Vector2_ce3b94aa1d734f85add74b62ec88948b_Out_0_Vector2;\nVertical_3 = _Vector2_e94237cf4c664c5b8c19482c815b2907_Out_0_Vector2;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Branch_$precision2",
+            "value": "void Unity_Branch_$precision2($precision Predicate, $precision2 True, $precision2 False, out $precision2 Out)\n{\n    Out = Predicate ? True : False;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Ceiling_$precision2",
+            "value": "void Unity_Ceiling_$precision2($precision2 In, out $precision2 Out)\n{\n    Out = ceil(In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Saturate_$precision2",
+            "value": "void Unity_Saturate_$precision2($precision2 In, out $precision2 Out)\n{\n    Out = saturate(In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Lerp_$precision",
+            "value": "void Unity_Lerp_$precision($precision A, $precision B, $precision T, out $precision Out)\n{\n    Out = lerp(A, B, T);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "SG_RoundedCorners_3072da88864d5ec479f76bfbd7b1e440_$precision",
+            "value": "struct Bindings_RoundedCorners_3072da88864d5ec479f76bfbd7b1e440_$precision\n{\nhalf4 uv0;\n};\n\nvoid SG_RoundedCorners_3072da88864d5ec479f76bfbd7b1e440_$precision($precision2 _UV, bool _UV_a8c11942eb46471e9c82056d36a7c110_IsConnected, $precision4 _Corner_Values, Bindings_RoundedCorners_3072da88864d5ec479f76bfbd7b1e440_$precision IN, out $precision Corners_1)\n{\n$precision4 _Property_656ccaee96e34633b90387d61e74633c_Out_0_Vector4 = _Corner_Values;\n$precision _Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_R_1_Float = _Property_656ccaee96e34633b90387d61e74633c_Out_0_Vector4[0];\n$precision _Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_G_2_Float = _Property_656ccaee96e34633b90387d61e74633c_Out_0_Vector4[1];\n$precision _Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_B_3_Float = _Property_656ccaee96e34633b90387d61e74633c_Out_0_Vector4[2];\n$precision _Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_A_4_Float = _Property_656ccaee96e34633b90387d61e74633c_Out_0_Vector4[3];\n$precision2 _Vector2_5c46a9ea6fdb4b7c9e8438ee1f79afe6_Out_0_Vector2 = $precision2(_Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_R_1_Float, _Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_G_2_Float);\n$precision2 _Vector2_4642c4b892bd4f62a63e5ff514c852f5_Out_0_Vector2 = $precision2(_Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_B_3_Float, _Split_9b42ecf6c4f842ed91ee6b4f4048f7e7_A_4_Float);\n$precision2 _Property_0bbc301bcefe4d0eb27e75244e2e7b79_Out_0_Vector2 = _UV;\nbool _Property_0bbc301bcefe4d0eb27e75244e2e7b79_Out_0_Vector2_IsConnected = _UV_a8c11942eb46471e9c82056d36a7c110_IsConnected;\n$precision4 _UV_70c4309ceced4798ac01a75ca19282b0_Out_0_Vector4 = IN.uv0;\n$precision2 _BranchOnInputConnection_92418057af634ae593603374db929b34_Out_3_Vector2 = _Property_0bbc301bcefe4d0eb27e75244e2e7b79_Out_0_Vector2_IsConnected ? _Property_0bbc301bcefe4d0eb27e75244e2e7b79_Out_0_Vector2 : (_UV_70c4309ceced4798ac01a75ca19282b0_Out_0_Vector4.xy);\n$precision2 _Multiply_5e49f9bf9b7948749da687c24a0e2afb_Out_2_Vector2;\nUnity_Multiply_$precision2_$precision2(_BranchOnInputConnection_92418057af634ae593603374db929b34_Out_3_Vector2, $precision2(2, 2), _Multiply_5e49f9bf9b7948749da687c24a0e2afb_Out_2_Vector2);\n$precision2 _Subtract_99da7f5151ab48da8b6a8fc9b93c1f30_Out_2_Vector2;\nUnity_Subtract_$precision2(_Multiply_5e49f9bf9b7948749da687c24a0e2afb_Out_2_Vector2, $precision2(1, 1), _Subtract_99da7f5151ab48da8b6a8fc9b93c1f30_Out_2_Vector2);\n$precision2 _Ceiling_ec9bc575def048d5a9297cac8d5763fd_Out_1_Vector2;\nUnity_Ceiling_$precision2(_Subtract_99da7f5151ab48da8b6a8fc9b93c1f30_Out_2_Vector2, _Ceiling_ec9bc575def048d5a9297cac8d5763fd_Out_1_Vector2);\n$precision2 _Saturate_05624d125a83474db2c9846b5548b9b2_Out_1_Vector2;\nUnity_Saturate_$precision2(_Ceiling_ec9bc575def048d5a9297cac8d5763fd_Out_1_Vector2, _Saturate_05624d125a83474db2c9846b5548b9b2_Out_1_Vector2);\n$precision _Split_32241eeb1b7e4b81b5c0f55f5f390485_R_1_Float = _Saturate_05624d125a83474db2c9846b5548b9b2_Out_1_Vector2[0];\n$precision _Split_32241eeb1b7e4b81b5c0f55f5f390485_G_2_Float = _Saturate_05624d125a83474db2c9846b5548b9b2_Out_1_Vector2[1];\n$precision _Split_32241eeb1b7e4b81b5c0f55f5f390485_B_3_Float = 0;\n$precision _Split_32241eeb1b7e4b81b5c0f55f5f390485_A_4_Float = 0;\n$precision2 _Lerp_30f1d6e82922451d85fe33da2914a777_Out_3_Vector2;\nUnity_Lerp_$precision2(_Vector2_5c46a9ea6fdb4b7c9e8438ee1f79afe6_Out_0_Vector2, _Vector2_4642c4b892bd4f62a63e5ff514c852f5_Out_0_Vector2, (_Split_32241eeb1b7e4b81b5c0f55f5f390485_R_1_Float.xx), _Lerp_30f1d6e82922451d85fe33da2914a777_Out_3_Vector2);\n$precision _Split_fd148ea49a644e67ab00660372568fe6_R_1_Float = _Lerp_30f1d6e82922451d85fe33da2914a777_Out_3_Vector2[0];\n$precision _Split_fd148ea49a644e67ab00660372568fe6_G_2_Float = _Lerp_30f1d6e82922451d85fe33da2914a777_Out_3_Vector2[1];\n$precision _Split_fd148ea49a644e67ab00660372568fe6_B_3_Float = 0;\n$precision _Split_fd148ea49a644e67ab00660372568fe6_A_4_Float = 0;\n$precision _Lerp_83100c67a1f2402585dfa8e06c8c43f5_Out_3_Float;\nUnity_Lerp_$precision(_Split_fd148ea49a644e67ab00660372568fe6_R_1_Float, _Split_fd148ea49a644e67ab00660372568fe6_G_2_Float, _Split_32241eeb1b7e4b81b5c0f55f5f390485_G_2_Float, _Lerp_83100c67a1f2402585dfa8e06c8c43f5_Out_3_Float);\nCorners_1 = _Lerp_83100c67a1f2402585dfa8e06c8c43f5_Out_3_Float;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Length_$precision2",
+            "value": "void Unity_Length_$precision2($precision2 In, out $precision Out)\n{\n    Out = length(In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Maximum_$precision",
+            "value": "void Unity_Maximum_$precision($precision A, $precision B, out $precision Out)\n{\n    Out = max(A, B);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Minimum_$precision",
+            "value": "void Unity_Minimum_$precision($precision A, $precision B, out $precision Out)\n{\n    Out = min(A, B);\n};\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Add_$precision",
+            "value": "void Unity_Add_$precision($precision A, $precision B, out $precision Out)\n{\n    Out = A + B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Subtract_$precision",
+            "value": "void Unity_Subtract_$precision($precision A, $precision B, out $precision Out)\n{\n    Out = A - B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_InverseLerp_$precision",
+            "value": "void Unity_InverseLerp_$precision($precision A, $precision B, $precision T, out $precision Out)\n{\n    Out = (T - A)/(B - A);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_OneMinus_$precision",
+            "value": "void Unity_OneMinus_$precision($precision In, out $precision Out)\n{\n    Out = 1 - In;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Saturate_$precision",
+            "value": "void Unity_Saturate_$precision($precision In, out $precision Out)\n{\n    Out = saturate(In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Absolute_$precision",
+            "value": "void Unity_Absolute_$precision($precision In, out $precision Out)\n{\n    Out = abs(In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "SG_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision",
+            "value": "struct Bindings_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision\n{\nhalf4 uv0;\n};\n\nvoid SG_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision($precision2 _UV, bool _UV_0c9bf151c67a41e18e2dda46f94d167f_IsConnected, $precision2 _Size, $precision _Edge_Min, $precision _Edge_Max, $precision4 _Corner_Radii, $precision _Stroke_Thickness, $precision _Stroke_Thickness_Relative, $precision _Keep_Aspect_Ratio, $precision2 _Width_Height, int _Stroke_Dimension, Bindings_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision IN, out $precision Fill_2, out $precision Stroke_3, out $precision SDF_1, out $precision SDFStroke_4)\n{\n$precision _Property_0023cb48f19f42dd8cad2727970a36f9_Out_0_Float = _Edge_Min;\n$precision _Property_3deb98bac4b44610ae297497ce3f9ddb_Out_0_Float = _Edge_Max;\n$precision2 _Property_20aa6c83697f4a068d5138f77d5ac543_Out_0_Vector2 = _UV;\nbool _Property_20aa6c83697f4a068d5138f77d5ac543_Out_0_Vector2_IsConnected = _UV_0c9bf151c67a41e18e2dda46f94d167f_IsConnected;\n$precision4 _UV_6342af0098a94482a73652416a8b27c3_Out_0_Vector4 = IN.uv0;\n$precision2 _BranchOnInputConnection_c1208dbf92854ac1a265159df139d91f_Out_3_Vector2 = _Property_20aa6c83697f4a068d5138f77d5ac543_Out_0_Vector2_IsConnected ? _Property_20aa6c83697f4a068d5138f77d5ac543_Out_0_Vector2 : (_UV_6342af0098a94482a73652416a8b27c3_Out_0_Vector4.xy);\n$precision2 _Multiply_53adcf18854e4ff58d0ea7482790aca1_Out_2_Vector2;\nUnity_Multiply_$precision2_$precision2(_BranchOnInputConnection_c1208dbf92854ac1a265159df139d91f_Out_3_Vector2, $precision2(2, 2), _Multiply_53adcf18854e4ff58d0ea7482790aca1_Out_2_Vector2);\n$precision2 _Add_f8e3dc67020d4c9e80338ed44c43991a_Out_2_Vector2;\nUnity_Add_$precision2(_Multiply_53adcf18854e4ff58d0ea7482790aca1_Out_2_Vector2, $precision2(-1, -1), _Add_f8e3dc67020d4c9e80338ed44c43991a_Out_2_Vector2);\n$precision2 _Absolute_b5a20a5d19d54aebba7738b5b704f87a_Out_1_Vector2;\nUnity_Absolute_$precision2(_Add_f8e3dc67020d4c9e80338ed44c43991a_Out_2_Vector2, _Absolute_b5a20a5d19d54aebba7738b5b704f87a_Out_1_Vector2);\n$precision2 _Property_3c82de6aefe24a44aa94b9002fbb7387_Out_0_Vector2 = _Size;\n$precision _Property_a4aaac0ec16f4af79973fbc85baf5cfb_Out_0_Boolean = _Stroke_Thickness_Relative;\n$precision _Split_247687a757c14c4abfb11a70cc701e6f_R_1_Float = _Property_3c82de6aefe24a44aa94b9002fbb7387_Out_0_Vector2[0];\n$precision _Split_247687a757c14c4abfb11a70cc701e6f_G_2_Float = _Property_3c82de6aefe24a44aa94b9002fbb7387_Out_0_Vector2[1];\n$precision _Split_247687a757c14c4abfb11a70cc701e6f_B_3_Float = 0;\n$precision _Split_247687a757c14c4abfb11a70cc701e6f_A_4_Float = 0;\n$precision _Comparison_9c45526976e84a81bc4b4571f0213d16_Out_2_Boolean;\nUnity_Comparison_Greater_$precision(_Split_247687a757c14c4abfb11a70cc701e6f_R_1_Float, _Split_247687a757c14c4abfb11a70cc701e6f_G_2_Float, _Comparison_9c45526976e84a81bc4b4571f0213d16_Out_2_Boolean);\n$precision _Branch_944b4b5945e94d9fbe7005db01d47e26_Out_3_Float;\nUnity_Branch_$precision(_Comparison_9c45526976e84a81bc4b4571f0213d16_Out_2_Boolean, _Split_247687a757c14c4abfb11a70cc701e6f_R_1_Float, _Split_247687a757c14c4abfb11a70cc701e6f_G_2_Float, _Branch_944b4b5945e94d9fbe7005db01d47e26_Out_3_Float);\n$precision _Branch_e33f757f2cbc4f48b21132f098c82ed9_Out_3_Float;\nUnity_Branch_$precision(_Comparison_9c45526976e84a81bc4b4571f0213d16_Out_2_Boolean, _Split_247687a757c14c4abfb11a70cc701e6f_G_2_Float, _Split_247687a757c14c4abfb11a70cc701e6f_R_1_Float, _Branch_e33f757f2cbc4f48b21132f098c82ed9_Out_3_Float);\n$precision _StrokeDimension_7f573f369a644985a8233c060c28e9ad_Out_0_Float;\nif (_Stroke_Dimension == 0)\n{\n_StrokeDimension_7f573f369a644985a8233c060c28e9ad_Out_0_Float = _Split_247687a757c14c4abfb11a70cc701e6f_R_1_Float;\n}\nelse if (_Stroke_Dimension == 1)\n{\n_StrokeDimension_7f573f369a644985a8233c060c28e9ad_Out_0_Float = _Split_247687a757c14c4abfb11a70cc701e6f_G_2_Float;\n}\nelse if (_Stroke_Dimension == 2)\n{\n_StrokeDimension_7f573f369a644985a8233c060c28e9ad_Out_0_Float = _Branch_944b4b5945e94d9fbe7005db01d47e26_Out_3_Float;\n}\nelse if (_Stroke_Dimension == 3)\n{\n_StrokeDimension_7f573f369a644985a8233c060c28e9ad_Out_0_Float = _Branch_e33f757f2cbc4f48b21132f098c82ed9_Out_3_Float;\n}\nelse\n{\n_StrokeDimension_7f573f369a644985a8233c060c28e9ad_Out_0_Float = _Split_247687a757c14c4abfb11a70cc701e6f_R_1_Float;\n}\n$precision _Property_6c20d980ff4c42119773936b6fd37dac_Out_0_Float = _Stroke_Thickness;\n$precision _Multiply_96a355dcb42a46fd99bb09907bb9886b_Out_2_Float;\nUnity_Multiply_$precision_$precision(_StrokeDimension_7f573f369a644985a8233c060c28e9ad_Out_0_Float, _Property_6c20d980ff4c42119773936b6fd37dac_Out_0_Float, _Multiply_96a355dcb42a46fd99bb09907bb9886b_Out_2_Float);\n$precision _Branch_11ea62b7b9bc4f6d9806b2cb2331fa9b_Out_3_Float;\nUnity_Branch_$precision(_Property_a4aaac0ec16f4af79973fbc85baf5cfb_Out_0_Boolean, _Multiply_96a355dcb42a46fd99bb09907bb9886b_Out_2_Float, _Property_6c20d980ff4c42119773936b6fd37dac_Out_0_Float, _Branch_11ea62b7b9bc4f6d9806b2cb2331fa9b_Out_3_Float);\n$precision2 _Subtract_dd1503bfe04944ddbaeffff4d18ee969_Out_2_Vector2;\nUnity_Subtract_$precision2(_Property_3c82de6aefe24a44aa94b9002fbb7387_Out_0_Vector2, (_Branch_11ea62b7b9bc4f6d9806b2cb2331fa9b_Out_3_Float.xx), _Subtract_dd1503bfe04944ddbaeffff4d18ee969_Out_2_Vector2);\n$precision2 _Add_31f1219817d747d8bee39543cf7238f0_Out_2_Vector2;\nUnity_Add_$precision2(_Property_3c82de6aefe24a44aa94b9002fbb7387_Out_0_Vector2, (_Branch_11ea62b7b9bc4f6d9806b2cb2331fa9b_Out_3_Float.xx), _Add_31f1219817d747d8bee39543cf7238f0_Out_2_Vector2);\n$precision2 _Lerp_de59803454564c0abccbe1e2b368a477_Out_3_Vector2;\nUnity_Lerp_$precision2(_Subtract_dd1503bfe04944ddbaeffff4d18ee969_Out_2_Vector2, _Add_31f1219817d747d8bee39543cf7238f0_Out_2_Vector2, $precision2(0.5, 0.5), _Lerp_de59803454564c0abccbe1e2b368a477_Out_3_Vector2);\n$precision2 _Subtract_fb813b6eb37f4b8aa45cfabe342932ca_Out_2_Vector2;\nUnity_Subtract_$precision2(_Absolute_b5a20a5d19d54aebba7738b5b704f87a_Out_1_Vector2, _Lerp_de59803454564c0abccbe1e2b368a477_Out_3_Vector2, _Subtract_fb813b6eb37f4b8aa45cfabe342932ca_Out_2_Vector2);\n$precision _Property_3511164eaf9247178ccb751d0b7c00c4_Out_0_Boolean = _Keep_Aspect_Ratio;\n$precision2 _Property_57166df11f914828acab46f5c89bde05_Out_0_Vector2 = _Width_Height;\nBindings_AspectRatio_5b6a653b2a925194e99cb0717d2ca593_$precision _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57;\nhalf2 _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57_Ratio_1_Vector2;\nhalf2 _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57_Horizontal_2_Vector2;\nhalf2 _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57_Vertical_3_Vector2;\nSG_AspectRatio_5b6a653b2a925194e99cb0717d2ca593_$precision(_Property_57166df11f914828acab46f5c89bde05_Out_0_Vector2, _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57, _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57_Ratio_1_Vector2, _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57_Horizontal_2_Vector2, _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57_Vertical_3_Vector2);\n$precision2 _Branch_53c966e52fdf43f68f59a47565cd1664_Out_3_Vector2;\nUnity_Branch_$precision2(_Property_3511164eaf9247178ccb751d0b7c00c4_Out_0_Boolean, _AspectRatio_ecdc63fcf2a9479ba6d39c727ce4cb57_Ratio_1_Vector2, $precision2(1, 1), _Branch_53c966e52fdf43f68f59a47565cd1664_Out_3_Vector2);\n$precision2 _Multiply_2ec03375569c46b3996b9f8089658cbc_Out_2_Vector2;\nUnity_Multiply_$precision2_$precision2(_Subtract_fb813b6eb37f4b8aa45cfabe342932ca_Out_2_Vector2, _Branch_53c966e52fdf43f68f59a47565cd1664_Out_3_Vector2, _Multiply_2ec03375569c46b3996b9f8089658cbc_Out_2_Vector2);\n$precision4 _Property_6c54fb5eb57a45a181e440cdd459e030_Out_0_Vector4 = _Corner_Radii;\nBindings_RoundedCorners_3072da88864d5ec479f76bfbd7b1e440_$precision _RoundedCorners_75e16eff62444619be11354c1374fbad;\n_RoundedCorners_75e16eff62444619be11354c1374fbad.uv0 = IN.uv0;\nhalf _RoundedCorners_75e16eff62444619be11354c1374fbad_Corners_1_Float;\nSG_RoundedCorners_3072da88864d5ec479f76bfbd7b1e440_$precision(_BranchOnInputConnection_c1208dbf92854ac1a265159df139d91f_Out_3_Vector2, true, _Property_6c54fb5eb57a45a181e440cdd459e030_Out_0_Vector4, _RoundedCorners_75e16eff62444619be11354c1374fbad, _RoundedCorners_75e16eff62444619be11354c1374fbad_Corners_1_Float);\n$precision2 _Add_d31aebecdca6400196623940cf5690e1_Out_2_Vector2;\nUnity_Add_$precision2(_Multiply_2ec03375569c46b3996b9f8089658cbc_Out_2_Vector2, (_RoundedCorners_75e16eff62444619be11354c1374fbad_Corners_1_Float.xx), _Add_d31aebecdca6400196623940cf5690e1_Out_2_Vector2);\n$precision2 _Maximum_092cca018cd144ff9bfb908a116c6be2_Out_2_Vector2;\nUnity_Maximum_$precision2(_Add_d31aebecdca6400196623940cf5690e1_Out_2_Vector2, $precision2(0, 0), _Maximum_092cca018cd144ff9bfb908a116c6be2_Out_2_Vector2);\n$precision _Length_bea66bdb83ce4c48a269f1cdc0057c26_Out_1_Float;\nUnity_Length_$precision2(_Maximum_092cca018cd144ff9bfb908a116c6be2_Out_2_Vector2, _Length_bea66bdb83ce4c48a269f1cdc0057c26_Out_1_Float);\n$precision _Split_ec2a97ed994a46dd8aaebcaf521a2bd7_R_1_Float = _Add_d31aebecdca6400196623940cf5690e1_Out_2_Vector2[0];\n$precision _Split_ec2a97ed994a46dd8aaebcaf521a2bd7_G_2_Float = _Add_d31aebecdca6400196623940cf5690e1_Out_2_Vector2[1];\n$precision _Split_ec2a97ed994a46dd8aaebcaf521a2bd7_B_3_Float = 0;\n$precision _Split_ec2a97ed994a46dd8aaebcaf521a2bd7_A_4_Float = 0;\n$precision _Maximum_76325eabbacf4d3398a56b48acf1bb08_Out_2_Float;\nUnity_Maximum_$precision(_Split_ec2a97ed994a46dd8aaebcaf521a2bd7_R_1_Float, _Split_ec2a97ed994a46dd8aaebcaf521a2bd7_G_2_Float, _Maximum_76325eabbacf4d3398a56b48acf1bb08_Out_2_Float);\n$precision _Minimum_76e0303673604480b49a7b7333d56fda_Out_2_Float;\nUnity_Minimum_$precision(_Maximum_76325eabbacf4d3398a56b48acf1bb08_Out_2_Float, $precision(0), _Minimum_76e0303673604480b49a7b7333d56fda_Out_2_Float);\n$precision _Add_3e42f32493064a1dac40331613420302_Out_2_Float;\nUnity_Add_$precision(_Length_bea66bdb83ce4c48a269f1cdc0057c26_Out_1_Float, _Minimum_76e0303673604480b49a7b7333d56fda_Out_2_Float, _Add_3e42f32493064a1dac40331613420302_Out_2_Float);\n$precision _Subtract_1b2bb897236b4011b6199a9a3c651267_Out_2_Float;\nUnity_Subtract_$precision(_Add_3e42f32493064a1dac40331613420302_Out_2_Float, _RoundedCorners_75e16eff62444619be11354c1374fbad_Corners_1_Float, _Subtract_1b2bb897236b4011b6199a9a3c651267_Out_2_Float);\n$precision _InverseLerp_0986cb422fd2497782fc5498ad4e2e59_Out_3_Float;\nUnity_InverseLerp_$precision(_Property_0023cb48f19f42dd8cad2727970a36f9_Out_0_Float, _Property_3deb98bac4b44610ae297497ce3f9ddb_Out_0_Float, _Subtract_1b2bb897236b4011b6199a9a3c651267_Out_2_Float, _InverseLerp_0986cb422fd2497782fc5498ad4e2e59_Out_3_Float);\n$precision _OneMinus_fe70af8cc8bd46d6bc7408b837ce95ac_Out_1_Float;\nUnity_OneMinus_$precision(_InverseLerp_0986cb422fd2497782fc5498ad4e2e59_Out_3_Float, _OneMinus_fe70af8cc8bd46d6bc7408b837ce95ac_Out_1_Float);\n$precision _Saturate_a6e3406854294fbbb8620ed2d3be6fbc_Out_1_Float;\nUnity_Saturate_$precision(_OneMinus_fe70af8cc8bd46d6bc7408b837ce95ac_Out_1_Float, _Saturate_a6e3406854294fbbb8620ed2d3be6fbc_Out_1_Float);\n$precision _Absolute_69b73d33cd9545e89ef06a25aed39445_Out_1_Float;\nUnity_Absolute_$precision(_Subtract_1b2bb897236b4011b6199a9a3c651267_Out_2_Float, _Absolute_69b73d33cd9545e89ef06a25aed39445_Out_1_Float);\n$precision _Subtract_ac741dc24d5c437cb2430a89b6399bc3_Out_2_Float;\nUnity_Subtract_$precision(_Absolute_69b73d33cd9545e89ef06a25aed39445_Out_1_Float, _Branch_11ea62b7b9bc4f6d9806b2cb2331fa9b_Out_3_Float, _Subtract_ac741dc24d5c437cb2430a89b6399bc3_Out_2_Float);\n$precision _Maximum_fcea12470a2646ae9f50488bf7b15877_Out_2_Float;\nUnity_Maximum_$precision(_Subtract_1b2bb897236b4011b6199a9a3c651267_Out_2_Float, _Subtract_ac741dc24d5c437cb2430a89b6399bc3_Out_2_Float, _Maximum_fcea12470a2646ae9f50488bf7b15877_Out_2_Float);\n$precision _InverseLerp_c75b49ccbe594950bf6402f25aad0d5e_Out_3_Float;\nUnity_InverseLerp_$precision(_Property_0023cb48f19f42dd8cad2727970a36f9_Out_0_Float, _Property_3deb98bac4b44610ae297497ce3f9ddb_Out_0_Float, _Maximum_fcea12470a2646ae9f50488bf7b15877_Out_2_Float, _InverseLerp_c75b49ccbe594950bf6402f25aad0d5e_Out_3_Float);\n$precision _OneMinus_8b7bf0f29fda4236bcef9b099d5a8308_Out_1_Float;\nUnity_OneMinus_$precision(_InverseLerp_c75b49ccbe594950bf6402f25aad0d5e_Out_3_Float, _OneMinus_8b7bf0f29fda4236bcef9b099d5a8308_Out_1_Float);\n$precision _Saturate_8a59e4373aa44731a1f1fce29e887336_Out_1_Float;\nUnity_Saturate_$precision(_OneMinus_8b7bf0f29fda4236bcef9b099d5a8308_Out_1_Float, _Saturate_8a59e4373aa44731a1f1fce29e887336_Out_1_Float);\nFill_2 = _Saturate_a6e3406854294fbbb8620ed2d3be6fbc_Out_1_Float;\nStroke_3 = _Saturate_8a59e4373aa44731a1f1fce29e887336_Out_1_Float;\nSDF_1 = _Subtract_1b2bb897236b4011b6199a9a3c651267_Out_2_Float;\nSDFStroke_4 = _Subtract_ac741dc24d5c437cb2430a89b6399bc3_Out_2_Float;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Step_$precision",
+            "value": "void Unity_Step_$precision($precision Edge, $precision In, out $precision Out)\n{\n    Out = step(Edge, In);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Multiply_$precision3_$precision3",
+            "value": "void Unity_Multiply_$precision3_$precision3($precision3 A, $precision3 B, out $precision3 Out)\n{\nOut = A * B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Clamp_$precision",
+            "value": "void Unity_Clamp_$precision($precision In, $precision Min, $precision Max, out $precision Out)\n{\n    Out = clamp(In, Min, Max);\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Multiply_$precision4_$precision4",
+            "value": "void Unity_Multiply_$precision4_$precision4($precision4 A, $precision4 B, out $precision4 Out)\n{\nOut = A * B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Subtract_$precision4",
+            "value": "void Unity_Subtract_$precision4($precision4 A, $precision4 B, out $precision4 Out)\n{\n    Out = A - B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "Unity_Add_$precision3",
+            "value": "void Unity_Add_$precision3($precision3 A, $precision3 B, out $precision3 Out)\n{\n    Out = A + B;\n}\n",
+            "graphPrecisionFlags": 2
+        },
+        {
+            "key": "SG_StatsBar_7bb1644c006455c4988350a52fafd14c_$precision",
+            "value": "struct Bindings_StatsBar_7bb1644c006455c4988350a52fafd14c_$precision\n{\nhalf4 uv0;\n};\n\nvoid SG_StatsBar_7bb1644c006455c4988350a52fafd14c_$precision($precision _progress, $precision4 _Color, $precision4 _Vector4, $precision3 _Vector3, Bindings_StatsBar_7bb1644c006455c4988350a52fafd14c_$precision IN, out $precision4 OutVector4_1, out $precision3 OutVector3_2, out $precision OutVector1_3)\n{\n$precision4 _Property_86fd5e8cca424414a8868691192ec57d_Out_0_Vector4 = _Color;\n$precision _Split_ec9400b4bb164ff089667c7837a1cc28_R_1_Float = _Property_86fd5e8cca424414a8868691192ec57d_Out_0_Vector4[0];\n$precision _Split_ec9400b4bb164ff089667c7837a1cc28_G_2_Float = _Property_86fd5e8cca424414a8868691192ec57d_Out_0_Vector4[1];\n$precision _Split_ec9400b4bb164ff089667c7837a1cc28_B_3_Float = _Property_86fd5e8cca424414a8868691192ec57d_Out_0_Vector4[2];\n$precision _Split_ec9400b4bb164ff089667c7837a1cc28_A_4_Float = _Property_86fd5e8cca424414a8868691192ec57d_Out_0_Vector4[3];\n$precision3 _Vector3_76ccdb119d3c4620b2c9b3f2e71511ae_Out_0_Vector3 = $precision3(_Split_ec9400b4bb164ff089667c7837a1cc28_R_1_Float, _Split_ec9400b4bb164ff089667c7837a1cc28_G_2_Float, _Split_ec9400b4bb164ff089667c7837a1cc28_B_3_Float);\n$precision _Float_569782c9f56f424b85890ac739eda0b9_Out_0_Float = $precision(8);\n$precision3 _Divide_7f100885e33a4198af02d97cdfd6e643_Out_2_Vector3;\nUnity_Divide_$precision3(_Vector3_76ccdb119d3c4620b2c9b3f2e71511ae_Out_0_Vector3, (_Float_569782c9f56f424b85890ac739eda0b9_Out_0_Float.xxx), _Divide_7f100885e33a4198af02d97cdfd6e643_Out_2_Vector3);\n$precision4 _Property_5266ae7db8e94f32adb4b46e6b33b682_Out_0_Vector4 = _Vector4;\nBindings_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e;\n_Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e.uv0 = IN.uv0;\nhalf _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_Fill_2_Float;\nhalf _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_Stroke_3_Float;\nhalf _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_SDF_1_Float;\nhalf _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_SDFStroke_4_Float;\nSG_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision((_Property_5266ae7db8e94f32adb4b46e6b33b682_Out_0_Vector4.xy), true, half2 (0.97, 0.85), half(0), half(0), half4 (0.1, 0.1, 0.1, 0.1), half(0.1), 1, 0, half2 (100, 100), 3, _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e, _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_Fill_2_Float, _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_Stroke_3_Float, _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_SDF_1_Float, _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_SDFStroke_4_Float);\n$precision _Step_8d02ab7fecf34b1c9d51890be4a38380_Out_2_Float;\nUnity_Step_$precision($precision(1), _Rectangle_767b82d9e4804db69ecd0b4c32eb9a4e_Fill_2_Float, _Step_8d02ab7fecf34b1c9d51890be4a38380_Out_2_Float);\n$precision3 _Multiply_dda696f80f474f69a4c023d89e4740fa_Out_2_Vector3;\nUnity_Multiply_$precision3_$precision3(_Divide_7f100885e33a4198af02d97cdfd6e643_Out_2_Vector3, (_Step_8d02ab7fecf34b1c9d51890be4a38380_Out_2_Float.xxx), _Multiply_dda696f80f474f69a4c023d89e4740fa_Out_2_Vector3);\n$precision4 _Property_5eee7b59febb4966b7bbb3c3cd299eeb_Out_0_Vector4 = _Color;\n$precision3 _Property_df7f2fdd926847a0b945cecbbe06d301_Out_0_Vector3 = _Vector3;\nBindings_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision _Rectangle_d4f016f1c15a464a82f1f79bce46973e;\n_Rectangle_d4f016f1c15a464a82f1f79bce46973e.uv0 = IN.uv0;\nhalf _Rectangle_d4f016f1c15a464a82f1f79bce46973e_Fill_2_Float;\nhalf _Rectangle_d4f016f1c15a464a82f1f79bce46973e_Stroke_3_Float;\nhalf _Rectangle_d4f016f1c15a464a82f1f79bce46973e_SDF_1_Float;\nhalf _Rectangle_d4f016f1c15a464a82f1f79bce46973e_SDFStroke_4_Float;\nSG_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision((_Property_df7f2fdd926847a0b945cecbbe06d301_Out_0_Vector3.xy), true, half2 (0.97, 0.43), half(0), half(0), half4 (0.1, 0.1, 0.1, 0.1), half(0.1), 1, 1, half2 (100, 100), 2, _Rectangle_d4f016f1c15a464a82f1f79bce46973e, _Rectangle_d4f016f1c15a464a82f1f79bce46973e_Fill_2_Float, _Rectangle_d4f016f1c15a464a82f1f79bce46973e_Stroke_3_Float, _Rectangle_d4f016f1c15a464a82f1f79bce46973e_SDF_1_Float, _Rectangle_d4f016f1c15a464a82f1f79bce46973e_SDFStroke_4_Float);\n$precision _Split_bc8cceaaa7fc4c5481f16557c3fa8909_R_1_Float = _Property_5266ae7db8e94f32adb4b46e6b33b682_Out_0_Vector4[0];\n$precision _Split_bc8cceaaa7fc4c5481f16557c3fa8909_G_2_Float = _Property_5266ae7db8e94f32adb4b46e6b33b682_Out_0_Vector4[1];\n$precision _Split_bc8cceaaa7fc4c5481f16557c3fa8909_B_3_Float = _Property_5266ae7db8e94f32adb4b46e6b33b682_Out_0_Vector4[2];\n$precision _Split_bc8cceaaa7fc4c5481f16557c3fa8909_A_4_Float = _Property_5266ae7db8e94f32adb4b46e6b33b682_Out_0_Vector4[3];\n$precision _Property_0fa31d9fa6cf469fbdc21e6b5ce103cd_Out_0_Float = _progress;\n$precision _Step_616f8548817640cea402c220c0459fb0_Out_2_Float;\nUnity_Step_$precision(_Split_bc8cceaaa7fc4c5481f16557c3fa8909_R_1_Float, _Property_0fa31d9fa6cf469fbdc21e6b5ce103cd_Out_0_Float, _Step_616f8548817640cea402c220c0459fb0_Out_2_Float);\n$precision _Multiply_af329e74070242b0a46d70191784999d_Out_2_Float;\nUnity_Multiply_$precision_$precision(_Rectangle_d4f016f1c15a464a82f1f79bce46973e_Fill_2_Float, _Step_616f8548817640cea402c220c0459fb0_Out_2_Float, _Multiply_af329e74070242b0a46d70191784999d_Out_2_Float);\n$precision _Step_71181b291f7143979225d1dd77ccfe78_Out_2_Float;\nUnity_Step_$precision($precision(1), _Multiply_af329e74070242b0a46d70191784999d_Out_2_Float, _Step_71181b291f7143979225d1dd77ccfe78_Out_2_Float);\n$precision _Clamp_d06fb15cd31a4debaefbe725554f2b6e_Out_3_Float;\nUnity_Clamp_$precision(_Step_71181b291f7143979225d1dd77ccfe78_Out_2_Float, $precision(0), $precision(1), _Clamp_d06fb15cd31a4debaefbe725554f2b6e_Out_3_Float);\n$precision4 _Multiply_3e042d6ce5da444ba20c324d6925a5c3_Out_2_Vector4;\nUnity_Multiply_$precision4_$precision4(_Property_5eee7b59febb4966b7bbb3c3cd299eeb_Out_0_Vector4, (_Clamp_d06fb15cd31a4debaefbe725554f2b6e_Out_3_Float.xxxx), _Multiply_3e042d6ce5da444ba20c324d6925a5c3_Out_2_Vector4);\n$precision3 _Property_e31449f52313455e96be57dc24e2a698_Out_0_Vector3 = _Vector3;\nBindings_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision _Rectangle_f55cd898709e4f17be390e630946ea18;\n_Rectangle_f55cd898709e4f17be390e630946ea18.uv0 = IN.uv0;\nhalf _Rectangle_f55cd898709e4f17be390e630946ea18_Fill_2_Float;\nhalf _Rectangle_f55cd898709e4f17be390e630946ea18_Stroke_3_Float;\nhalf _Rectangle_f55cd898709e4f17be390e630946ea18_SDF_1_Float;\nhalf _Rectangle_f55cd898709e4f17be390e630946ea18_SDFStroke_4_Float;\nSG_Rectangle_3ba89c70772d2ac429d932a0a5fdf787_$precision((_Property_e31449f52313455e96be57dc24e2a698_Out_0_Vector3.xy), true, half2 (0.97, 0.43), half(0), half(0), half4 (0.1, 0.1, 0.1, 0.1), half(0.5), 1, 1, half2 (400, 30), 1, _Rectangle_f55cd898709e4f17be390e630946ea18, _Rectangle_f55cd898709e4f17be390e630946ea18_Fill_2_Float, _Rectangle_f55cd898709e4f17be390e630946ea18_Stroke_3_Float, _Rectangle_f55cd898709e4f17be390e630946ea18_SDF_1_Float, _Rectangle_f55cd898709e4f17be390e630946ea18_SDFStroke_4_Float);\n$precision _Multiply_4abc531c64594373a61d4e31f863a94b_Out_2_Float;\nUnity_Multiply_$precision_$precision(_Rectangle_f55cd898709e4f17be390e630946ea18_Stroke_3_Float, _Step_616f8548817640cea402c220c0459fb0_Out_2_Float, _Multiply_4abc531c64594373a61d4e31f863a94b_Out_2_Float);\n$precision _Step_dc2efa083ac2426fa419810810ce9027_Out_2_Float;\nUnity_Step_$precision($precision(1), _Multiply_4abc531c64594373a61d4e31f863a94b_Out_2_Float, _Step_dc2efa083ac2426fa419810810ce9027_Out_2_Float);\n$precision _Clamp_032745ef375f4f738e2ec4e004bce16d_Out_3_Float;\nUnity_Clamp_$precision(_Step_dc2efa083ac2426fa419810810ce9027_Out_2_Float, $precision(0), $precision(1), _Clamp_032745ef375f4f738e2ec4e004bce16d_Out_3_Float);\n$precision _Multiply_77348119fbae4b1dae038d834c652934_Out_2_Float;\nUnity_Multiply_$precision_$precision(_Clamp_032745ef375f4f738e2ec4e004bce16d_Out_3_Float, 0.5, _Multiply_77348119fbae4b1dae038d834c652934_Out_2_Float);\n$precision4 _Subtract_d9d685a37a2c4b05ba8ac44a8c01de21_Out_2_Vector4;\nUnity_Subtract_$precision4(_Multiply_3e042d6ce5da444ba20c324d6925a5c3_Out_2_Vector4, (_Multiply_77348119fbae4b1dae038d834c652934_Out_2_Float.xxxx), _Subtract_d9d685a37a2c4b05ba8ac44a8c01de21_Out_2_Vector4);\n$precision3 _Add_a290079b2f74498abf5e85f21d9e26ac_Out_2_Vector3;\nUnity_Add_$precision3(_Multiply_dda696f80f474f69a4c023d89e4740fa_Out_2_Vector3, (_Subtract_d9d685a37a2c4b05ba8ac44a8c01de21_Out_2_Vector4.xyz), _Add_a290079b2f74498abf5e85f21d9e26ac_Out_2_Vector3);\nOutVector4_1 = $precision4 (0, 0, 0, 0);\nOutVector3_2 = _Add_a290079b2f74498abf5e85f21d9e26ac_Out_2_Vector3;\nOutVector1_3 = _Step_8d02ab7fecf34b1c9d51890be4a38380_Out_2_Float;\n}\n",
+            "graphPrecisionFlags": 2
+        }
+    ],
+    "includes": {
+        "includes": []
+    },
+    "vtFeedbackVariables": [],
+    "m_SerializedSubGraphData": {
+        "typeInfo": {
+            "fullName": ""
+        },
+        "JSONnodeData": "{\n    \"m_SGVersion\": 0,\n    \"m_Type\": \"UnityEditor.ShaderGraph.SubGraphData\",\n    \"m_ObjectId\": \"e3f0260c41f587818ecfc7046f47d66c\",\n    \"inputs\": [\n        {\n            \"m_Id\": \"b940f13b8c9d4ed9a086b12a848be96e\"\n        },\n        {\n            \"m_Id\": \"bc57e712577b49ae9d7ccd34740988d4\"\n        },\n        {\n            \"m_Id\": \"8b507d16301c4d7b9c1600fda6a76743\"\n        },\n        {\n            \"m_Id\": \"0613eed5cacc4793bf873a1b784c9056\"\n        }\n    ],\n    \"keywords\": [],\n    \"dropdowns\": [],\n    \"nodeProperties\": [],\n    \"outputs\": [\n        {\n            \"m_Id\": \"0f7932a71bb743af9dfe90820e4cf626\"\n        },\n        {\n            \"m_Id\": \"9b1c9ead5bee450abdb1514967229c15\"\n        },\n        {\n            \"m_Id\": \"3633d4b212fb4ff6815f980fda825797\"\n        }\n    ],\n    \"unsupportedTargets\": []\n}\n\n{\n    \"m_SGVersion\": 1,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Internal.Vector3ShaderProperty\",\n    \"m_ObjectId\": \"0613eed5cacc4793bf873a1b784c9056\",\n    \"m_Guid\": {\n        \"m_GuidSerialized\": \"5f370850-a862-4c5a-bd80-1f5e13911147\"\n    },\n    \"promotedFromAssetID\": \"\",\n    \"promotedFromCategoryName\": \"\",\n    \"promotedOrdering\": -1,\n    \"m_Name\": \"Vector3\",\n    \"m_DefaultRefNameVersion\": 1,\n    \"m_RefNameGeneratedByDisplayName\": \"Vector3\",\n    \"m_DefaultReferenceName\": \"_Vector3\",\n    \"m_OverrideReferenceName\": \"\",\n    \"m_GeneratePropertyBlock\": true,\n    \"m_UseCustomSlotLabel\": false,\n    \"m_CustomSlotLabel\": \"\",\n    \"m_DismissedVersion\": 0,\n    \"m_Precision\": 0,\n    \"overrideHLSLDeclaration\": false,\n    \"hlslDeclarationOverride\": 0,\n    \"hideConnector\": false,\n    \"m_Hidden\": false,\n    \"m_PerRendererData\": false,\n    \"m_customAttributes\": [],\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    }\n}\n\n{\n    \"m_SGVersion\": 0,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Vector4MaterialSlot\",\n    \"m_ObjectId\": \"0f7932a71bb743af9dfe90820e4cf626\",\n    \"m_Id\": 1,\n    \"m_DisplayName\": \"Out_Vector4\",\n    \"m_SlotType\": 0,\n    \"m_Hidden\": false,\n    \"m_HideConnector\": false,\n    \"m_ShaderOutputName\": \"OutVector4\",\n    \"m_StageCapability\": 3,\n    \"m_CustomBinding\": \"\",\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    },\n    \"m_DefaultValue\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    },\n    \"m_Labels\": []\n}\n\n{\n    \"m_SGVersion\": 0,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Vector1MaterialSlot\",\n    \"m_ObjectId\": \"3633d4b212fb4ff6815f980fda825797\",\n    \"m_Id\": 3,\n    \"m_DisplayName\": \"Out_Vector1\",\n    \"m_SlotType\": 0,\n    \"m_Hidden\": false,\n    \"m_HideConnector\": false,\n    \"m_ShaderOutputName\": \"OutVector1\",\n    \"m_StageCapability\": 3,\n    \"m_CustomBinding\": \"\",\n    \"m_Value\": 0.0,\n    \"m_DefaultValue\": 0.0,\n    \"m_Labels\": [],\n    \"m_LiteralMode\": false\n}\n\n{\n    \"m_SGVersion\": 1,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Internal.Vector4ShaderProperty\",\n    \"m_ObjectId\": \"8b507d16301c4d7b9c1600fda6a76743\",\n    \"m_Guid\": {\n        \"m_GuidSerialized\": \"addfdcdf-f3b5-4fda-9205-123a49fa7eec\"\n    },\n    \"promotedFromAssetID\": \"\",\n    \"promotedFromCategoryName\": \"\",\n    \"promotedOrdering\": -1,\n    \"m_Name\": \"Vector4\",\n    \"m_DefaultRefNameVersion\": 1,\n    \"m_RefNameGeneratedByDisplayName\": \"Vector4\",\n    \"m_DefaultReferenceName\": \"_Vector4\",\n    \"m_OverrideReferenceName\": \"\",\n    \"m_GeneratePropertyBlock\": true,\n    \"m_UseCustomSlotLabel\": false,\n    \"m_CustomSlotLabel\": \"\",\n    \"m_DismissedVersion\": 0,\n    \"m_Precision\": 0,\n    \"overrideHLSLDeclaration\": false,\n    \"hlslDeclarationOverride\": 0,\n    \"hideConnector\": false,\n    \"m_Hidden\": false,\n    \"m_PerRendererData\": false,\n    \"m_customAttributes\": [],\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    }\n}\n\n{\n    \"m_SGVersion\": 0,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Vector3MaterialSlot\",\n    \"m_ObjectId\": \"9b1c9ead5bee450abdb1514967229c15\",\n    \"m_Id\": 2,\n    \"m_DisplayName\": \"Out_Vector3\",\n    \"m_SlotType\": 0,\n    \"m_Hidden\": false,\n    \"m_HideConnector\": false,\n    \"m_ShaderOutputName\": \"OutVector3\",\n    \"m_StageCapability\": 3,\n    \"m_CustomBinding\": \"\",\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0\n    },\n    \"m_DefaultValue\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0\n    },\n    \"m_Labels\": []\n}\n\n{\n    \"m_SGVersion\": 1,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty\",\n    \"m_ObjectId\": \"b940f13b8c9d4ed9a086b12a848be96e\",\n    \"m_Guid\": {\n        \"m_GuidSerialized\": \"dabfccfa-ee28-4156-b5dd-ad0874ad7251\"\n    },\n    \"promotedFromAssetID\": \"\",\n    \"promotedFromCategoryName\": \"\",\n    \"promotedOrdering\": -1,\n    \"m_Name\": \"progress\",\n    \"m_DefaultRefNameVersion\": 1,\n    \"m_RefNameGeneratedByDisplayName\": \"progress\",\n    \"m_DefaultReferenceName\": \"_progress\",\n    \"m_OverrideReferenceName\": \"\",\n    \"m_GeneratePropertyBlock\": true,\n    \"m_UseCustomSlotLabel\": false,\n    \"m_CustomSlotLabel\": \"\",\n    \"m_DismissedVersion\": 0,\n    \"m_Precision\": 0,\n    \"overrideHLSLDeclaration\": false,\n    \"hlslDeclarationOverride\": 0,\n    \"hideConnector\": false,\n    \"m_Hidden\": false,\n    \"m_PerRendererData\": false,\n    \"m_customAttributes\": [],\n    \"m_Value\": 0.0,\n    \"m_FloatType\": 0,\n    \"m_LiteralFloatMode\": false,\n    \"m_RangeValues\": {\n        \"x\": 0.0,\n        \"y\": 1.0\n    },\n    \"m_SliderType\": 0,\n    \"m_SliderPower\": 3.0,\n    \"m_EnumType\": 0,\n    \"m_CSharpEnumString\": \"\",\n    \"m_EnumNames\": [\n        \"Default\"\n    ],\n    \"m_EnumValues\": [\n        0\n    ]\n}\n\n{\n    \"m_SGVersion\": 1,\n    \"m_Type\": \"UnityEditor.ShaderGraph.Internal.Vector4ShaderProperty\",\n    \"m_ObjectId\": \"bc57e712577b49ae9d7ccd34740988d4\",\n    \"m_Guid\": {\n        \"m_GuidSerialized\": \"830b6942-5ae6-45e1-9bcb-a6f50d4cc9d2\"\n    },\n    \"promotedFromAssetID\": \"\",\n    \"promotedFromCategoryName\": \"\",\n    \"promotedOrdering\": -1,\n    \"m_Name\": \"Color\",\n    \"m_DefaultRefNameVersion\": 1,\n    \"m_RefNameGeneratedByDisplayName\": \"Color\",\n    \"m_DefaultReferenceName\": \"_Color\",\n    \"m_OverrideReferenceName\": \"\",\n    \"m_GeneratePropertyBlock\": true,\n    \"m_UseCustomSlotLabel\": false,\n    \"m_CustomSlotLabel\": \"\",\n    \"m_DismissedVersion\": 0,\n    \"m_Precision\": 0,\n    \"overrideHLSLDeclaration\": false,\n    \"hlslDeclarationOverride\": 0,\n    \"hideConnector\": false,\n    \"m_Hidden\": false,\n    \"m_PerRendererData\": false,\n    \"m_customAttributes\": [],\n    \"m_Value\": {\n        \"x\": 0.0,\n        \"y\": 0.0,\n        \"z\": 0.0,\n        \"w\": 0.0\n    }\n}\n\n"
+    },
+    "children": [
+        "3ba89c70772d2ac429d932a0a5fdf787"
+    ],
+    "descendents": [
+        "3072da88864d5ec479f76bfbd7b1e440",
+        "3ba89c70772d2ac429d932a0a5fdf787",
+        "5b6a653b2a925194e99cb0717d2ca593"
+    ],
+    "inputCapabilities": [
+        {
+            "slotName": "progress",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Color",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Vector4",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Vector3",
+            "capabilities": 3
+        }
+    ],
+    "outputCapabilities": [
+        {
+            "slotName": "Out_Vector4",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Out_Vector3",
+            "capabilities": 3
+        },
+        {
+            "slotName": "Out_Vector1",
+            "capabilities": 3
+        }
+    ],
+    "slotDependencies": [
+        {
+            "inputSlotName": "Color",
+            "outputSlotName": "Out_Vector3"
+        },
+        {
+            "inputSlotName": "Vector4",
+            "outputSlotName": "Out_Vector3"
+        },
+        {
+            "inputSlotName": "Vector3",
+            "outputSlotName": "Out_Vector3"
+        },
+        {
+            "inputSlotName": "progress",
+            "outputSlotName": "Out_Vector3"
+        },
+        {
+            "inputSlotName": "Vector4",
+            "outputSlotName": "Out_Vector1"
+        }
+    ],
+    "subGraphGraphPrecision": 1,
+    "outputGraphPrecision": 1,
+    "previewMode": 2
+}}

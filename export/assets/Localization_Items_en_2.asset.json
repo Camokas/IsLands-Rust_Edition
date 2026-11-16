@@ -1,0 +1,1176 @@
+{"_type":"UnityEngine.Localization.Tables.StringTable","_path":"Assets/Project/Localization/Items_en 2.asset","data":{
+    "m_LocaleId": {
+        "m_Code": "en"
+    },
+    "m_SharedData": {
+        "instanceID": 568105584918869556
+    },
+    "m_Metadata": {
+        "m_Items": [
+            {
+                "rid": 1000
+            }
+        ]
+    },
+    "m_TableData": [
+        {
+            "m_Id": 18573893632,
+            "m_Localized": "Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419584,
+            "m_Localized": "Tools",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419585,
+            "m_Localized": "Workplaces",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419586,
+            "m_Localized": "Food",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613888,
+            "m_Localized": "Materials",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613889,
+            "m_Localized": "Flora",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613890,
+            "m_Localized": "Dirt Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613891,
+            "m_Localized": "Many Dirt Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613892,
+            "m_Localized": "Dirt Piece",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613893,
+            "m_Localized": "Many Dirt Pieces",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613894,
+            "m_Localized": "Grass Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613895,
+            "m_Localized": "Many Grass Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613896,
+            "m_Localized": "Grass Piece",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613897,
+            "m_Localized": "Many Grass Pieces",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613898,
+            "m_Localized": "Stone Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613899,
+            "m_Localized": "Many Stone Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613900,
+            "m_Localized": "Stone Piece",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613901,
+            "m_Localized": "Many Stone Pieces",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613902,
+            "m_Localized": "Sand Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613903,
+            "m_Localized": "Many Sand Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613904,
+            "m_Localized": "Sand Piece",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613905,
+            "m_Localized": "Many Sand Pieces",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613906,
+            "m_Localized": "Forest Floor Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613907,
+            "m_Localized": "Many Forest Floor Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613908,
+            "m_Localized": "Oak Boards Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613909,
+            "m_Localized": "Many Oak Boards Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613910,
+            "m_Localized": "Oak Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613911,
+            "m_Localized": "Many Oak Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613912,
+            "m_Localized": "Stick",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613913,
+            "m_Localized": "Many Sticks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613914,
+            "m_Localized": "Stone Axe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613915,
+            "m_Localized": "Stone Pickaxe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613916,
+            "m_Localized": "Stone Shovel",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613917,
+            "m_Localized": "Cactus Needles",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613918,
+            "m_Localized": "Many Cactus Needles",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613919,
+            "m_Localized": "Cactus Pulp",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613920,
+            "m_Localized": "Many Cactus Pulp",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613921,
+            "m_Localized": "Campfire",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613922,
+            "m_Localized": "Rabbit Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613923,
+            "m_Localized": "Many Rabbit Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613924,
+            "m_Localized": "Roasted Rabbit Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613925,
+            "m_Localized": "Many Roasted Rabbit Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613926,
+            "m_Localized": "Coal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613927,
+            "m_Localized": "Many Coal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613928,
+            "m_Localized": "Clay Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613929,
+            "m_Localized": "Many Clay Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613930,
+            "m_Localized": "Clay",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613931,
+            "m_Localized": "Many Clay",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613932,
+            "m_Localized": "Brick Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613933,
+            "m_Localized": "Many Brick Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613934,
+            "m_Localized": "Brick",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613935,
+            "m_Localized": "Many Bricks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613936,
+            "m_Localized": "Birch Boards Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613937,
+            "m_Localized": "Many Birch Boards Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613938,
+            "m_Localized": "Birch Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613939,
+            "m_Localized": "Many Birch Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613940,
+            "m_Localized": "Taiga Grass Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613941,
+            "m_Localized": "Many Taiga Grass Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613942,
+            "m_Localized": "Pine Boards Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613943,
+            "m_Localized": "Many Pine Boards Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613944,
+            "m_Localized": "Pine Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613945,
+            "m_Localized": "Many Pine Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613946,
+            "m_Localized": "Raw Potato",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613947,
+            "m_Localized": "Many Raw Potatoes",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613948,
+            "m_Localized": "Bonfire Fried Potato",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613949,
+            "m_Localized": "Many Bonfire Fried Potatoes",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613950,
+            "m_Localized": "Boar Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613951,
+            "m_Localized": "Many Boar Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613952,
+            "m_Localized": "Roasted Boar Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613953,
+            "m_Localized": "Many Roasted Boar Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613954,
+            "m_Localized": "Clay Oven",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613955,
+            "m_Localized": "Frozen Dirt Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613956,
+            "m_Localized": "Many Frozen Dirt Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613957,
+            "m_Localized": "Frozen Stone Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613958,
+            "m_Localized": "Many Frozen Stone Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613959,
+            "m_Localized": "Frozen Grass Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613960,
+            "m_Localized": "Many Frozen Grass Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613961,
+            "m_Localized": "Bubble Ice Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613962,
+            "m_Localized": "Many Bubble Ice Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613963,
+            "m_Localized": "Sequoia Boards Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613964,
+            "m_Localized": "Many Sequoia Boards Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613965,
+            "m_Localized": "Sequoia Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613966,
+            "m_Localized": "Many Sequoia Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613967,
+            "m_Localized": "Rowan Boards Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613968,
+            "m_Localized": "Many Rowan Boards Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613969,
+            "m_Localized": "Rowan Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613970,
+            "m_Localized": "Many Rowan Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613971,
+            "m_Localized": "Rowan Berries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613972,
+            "m_Localized": "Many Rowan Berries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613973,
+            "m_Localized": "Sea Buckthorn Boards Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613974,
+            "m_Localized": "Many Sea Buckthorn Boards Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613975,
+            "m_Localized": "Sea Buckthorn Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613976,
+            "m_Localized": "Many Sea Buckthorn Boards",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613977,
+            "m_Localized": "Sea Buckthorn Berries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613978,
+            "m_Localized": "Many Sea Buckthorn Berries",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613979,
+            "m_Localized": "Oak Sprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613980,
+            "m_Localized": "Many Oak Sprouts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613981,
+            "m_Localized": "Birch Sprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613982,
+            "m_Localized": "Many Birch Sprouts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613983,
+            "m_Localized": "Pine Sprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613984,
+            "m_Localized": "Many Pine Sprouts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613985,
+            "m_Localized": "Sequoia Sprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613986,
+            "m_Localized": "Many Sequoia Sprouts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613987,
+            "m_Localized": "Rowan Sprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613988,
+            "m_Localized": "Many Rowan Sprouts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613989,
+            "m_Localized": "Sea Buckthorn Sprout",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613990,
+            "m_Localized": "Many Sea Buckthorn Sprouts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613991,
+            "m_Localized": "Flint",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613992,
+            "m_Localized": "Many Flint",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613993,
+            "m_Localized": "Rope",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613994,
+            "m_Localized": "Many Ropes",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613995,
+            "m_Localized": "Amber Ore",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613996,
+            "m_Localized": "Many Amber Ore",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613997,
+            "m_Localized": "Torch",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613998,
+            "m_Localized": "Iron Ore",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613999,
+            "m_Localized": "Many Iron Ores",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614000,
+            "m_Localized": "Iron Ingot",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614001,
+            "m_Localized": "Many Iron Ingots",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614002,
+            "m_Localized": "Iron Axe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614003,
+            "m_Localized": "Iron Pickaxe",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614004,
+            "m_Localized": "Iron Shovel",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614005,
+            "m_Localized": "Meadow Mushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614006,
+            "m_Localized": "Forest Cap Mushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614007,
+            "m_Localized": "Bog Mushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614008,
+            "m_Localized": "Frost Mushroom",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614009,
+            "m_Localized": "Many Meadow Mushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614010,
+            "m_Localized": "Many Forest Cap Mushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614011,
+            "m_Localized": "Many Bog Mushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614012,
+            "m_Localized": "Many Frost Mushrooms",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614013,
+            "m_Localized": "Bone",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614014,
+            "m_Localized": "Many Bones",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614015,
+            "m_Localized": "Bone Meal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614016,
+            "m_Localized": "Many Bone Meal",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614017,
+            "m_Localized": "Bone Needle",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614018,
+            "m_Localized": "Many Bone Needles",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614019,
+            "m_Localized": "Bag",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614020,
+            "m_Localized": "Many Bags",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614021,
+            "m_Localized": "Pelt",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614022,
+            "m_Localized": "Many Pelts",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614023,
+            "m_Localized": "Quartz",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614024,
+            "m_Localized": "Many Quartz",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614029,
+            "m_Localized": "Worm Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614030,
+            "m_Localized": "Many Worm Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614031,
+            "m_Localized": "Roasted Worm Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614032,
+            "m_Localized": "Many Roasted Worm Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614033,
+            "m_Localized": "Spider Web",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614034,
+            "m_Localized": "Many Spider Web",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614025,
+            "m_Localized": "Quartz Bricks Block",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614026,
+            "m_Localized": "Many Quartz Bricks Blocks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614027,
+            "m_Localized": "Straw",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614028,
+            "m_Localized": "Many Straw",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614035,
+            "m_Localized": "Wolf Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614036,
+            "m_Localized": "Many Wolf Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614037,
+            "m_Localized": "Roasted Wolf Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614038,
+            "m_Localized": "Many Roasted Wolf Meat",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129536,
+            "m_Localized": "{itemName} (x{countText})",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 8565976536129537,
+            "m_Localized": "{armorName}\nDefense: {defense}\nWeight: {weight}\nDurability: {durabilityCurrent}/{durabilityMax}\nMaterials:\n{materialsText}",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 8565976536129538,
+            "m_Localized": "- none",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129539,
+            "m_Localized": "Armor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129540,
+            "m_Localized": "Armor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129541,
+            "m_Localized": "Armor Table",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        }
+    ],
+    "references": {
+        "version": 2,
+        "RefIds": [
+            {
+                "rid": 1000,
+                "type": {
+                    "class": "SmartFormatTag",
+                    "ns": "UnityEngine.Localization.Metadata",
+                    "asm": "Unity.Localization"
+                },
+                "data": {
+                    "m_Entries": [],
+                    "m_SharedEntries": [
+                        {
+                            "id": 8565976536129536
+                        },
+                        {
+                            "id": 8565976536129537
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}}

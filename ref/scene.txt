@@ -1,0 +1,9 @@
+camera Main Camera ortho=False fov=45 near=0.3 far=1000 pos=(0.00, 10.00, -30.00) rot=(16.70, 0.00, 0.00) bg=RGBA(0.000, 0.000, 0.000, 0.000) clear=Skybox
+camera Main Camera ortho=False fov=30 near=0.3 far=1000 pos=(0.00, 66.20, 30.00) rot=(16.70, 180.00, 0.00) bg=RGBA(0.000, 0.000, 0.000, 0.000) clear=Skybox
+cinemachineFollow CM TopDown offset=(0.00, 10.00, -30.00)
+cinemachineFollow CM TopDown offset=(0.00, 10.00, -30.00)
+cinemachineCamera CM TopDown lens fov=30 ortho=10 near=0.3 far=1000
+cinemachineCamera CM TopDown lens fov=45 ortho=10 near=0.3 far=1000
+ambient mode=Skybox color=RGBA(0.020, 0.030, 0.050, 1.000) fog=True fogColor=RGBA(1.000, 1.000, 1.000, 1.000) fogMode=ExponentialSquared fogStart=0 fogEnd=300 fogDensity=0.0025
+light Sun Light type=Directional color=RGBA(1.000, 1.000, 1.000, 1.000) intensity=0 rot=(0.00, 0.00, 0.00) shadows=Hard
+light Moon Light type=Directional color=RGBA(1.000, 1.000, 1.000, 1.000) intensity=0 rot=(0.00, 180.00, 180.00) shadows=Hard

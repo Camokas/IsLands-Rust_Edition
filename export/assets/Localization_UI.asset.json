@@ -1,0 +1,19 @@
+{"_type":"UnityEditor.Localization.StringTableCollection","_path":"Assets/Project/Localization/UI.asset","data":{
+    "m_SharedTableData": {
+        "instanceID": 568105584918869706
+    },
+    "m_Tables": [
+        {
+            "instanceID": 568105584918866650
+        },
+        {
+            "instanceID": 568105584918865864
+        }
+    ],
+    "m_Extensions": [],
+    "m_Group": "String Table",
+    "references": {
+        "version": 2,
+        "RefIds": []
+    }
+}}

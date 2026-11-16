@@ -1,0 +1,1330 @@
+{"_type":"StructuresSfxDatabase","_path":"Assets/Project/Code/Core/Sounds/Structures/StructuresSfxDatabase.asset","data":{
+    "entries": [
+        {
+            "id": "Cactus",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873074
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873074
+                    },
+                    {
+                        "instanceID": 568105584918873076
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Oak 0",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Oak 1",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Oak 2",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Oak_WithoutFoliage",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873086
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Birch 0",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.399999976158142
+            }
+        },
+        {
+            "id": "Birch 1",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.399999976158142
+            }
+        },
+        {
+            "id": "Birch 2",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.399999976158142
+            }
+        },
+        {
+            "id": "Birch_WithoutFoliage",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873086
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.2000000476837159,
+                "pitchMax": 1.399999976158142
+            }
+        },
+        {
+            "id": "Pine 0",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Pine 1",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Pine 2",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Pine_WithoutFoliage",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873086
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Campfire",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873086
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "loop": {
+                    "instanceID": 568105584918873088
+                },
+                "volumeMin": 0.20000000298023225,
+                "volumeMax": 0.5,
+                "pitchMin": 1.0,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "PotatoPlant",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873074
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873074
+                    },
+                    {
+                        "instanceID": 568105584918873076
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.5
+            }
+        },
+        {
+            "id": "Sequoia 0",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 0.800000011920929
+            }
+        },
+        {
+            "id": "Sequoia 1",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 0.800000011920929
+            }
+        },
+        {
+            "id": "Sequoia 2",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 0.800000011920929
+            }
+        },
+        {
+            "id": "Rowan 0",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 2.0
+            }
+        },
+        {
+            "id": "Rowan 1",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 2.0
+            }
+        },
+        {
+            "id": "Rowan 2",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 2.0
+            }
+        },
+        {
+            "id": "SeaBuchthorn 0",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 2.0
+            }
+        },
+        {
+            "id": "SeaBuchthorn 1",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 2.0
+            }
+        },
+        {
+            "id": "SeaBuchthorn 2",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873082
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 2.0
+            }
+        },
+        {
+            "id": "ClayOven",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873014
+                    },
+                    {
+                        "instanceID": 568105584918873016
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873010
+                    },
+                    {
+                        "instanceID": 568105584918873012
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873018
+                    },
+                    {
+                        "instanceID": 568105584918873020
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873084
+                    }
+                ],
+                "loop": {
+                    "instanceID": 568105584918873088
+                },
+                "volumeMin": 0.20000000298023225,
+                "volumeMax": 0.5,
+                "pitchMin": 0.5,
+                "pitchMax": 0.800000011920929
+            }
+        },
+        {
+            "id": "Amber_Ore",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918872960
+                    },
+                    {
+                        "instanceID": 568105584918872962
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918872956
+                    },
+                    {
+                        "instanceID": 568105584918872958
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918872964
+                    },
+                    {
+                        "instanceID": 568105584918872966
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918872960
+                    },
+                    {
+                        "instanceID": 568105584918872962
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 1.0
+            }
+        },
+        {
+            "id": "Iron_Ore",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918872960
+                    },
+                    {
+                        "instanceID": 568105584918872962
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918872956
+                    },
+                    {
+                        "instanceID": 568105584918872958
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918872964
+                    },
+                    {
+                        "instanceID": 568105584918872966
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918872960
+                    },
+                    {
+                        "instanceID": 568105584918872962
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 0.800000011920929
+            }
+        },
+        {
+            "id": "MeadowMushroom",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873074
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873074
+                    },
+                    {
+                        "instanceID": 568105584918873076
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 1.7999999523162842
+            }
+        },
+        {
+            "id": "ForestCapMushroom",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873074
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873074
+                    },
+                    {
+                        "instanceID": 568105584918873076
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 1.7999999523162842
+            }
+        },
+        {
+            "id": "BogMushroom",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873074
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873074
+                    },
+                    {
+                        "instanceID": 568105584918873076
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 1.7999999523162842
+            }
+        },
+        {
+            "id": "FrostMushroom",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873070
+                    },
+                    {
+                        "instanceID": 568105584918873072
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873074
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873074
+                    },
+                    {
+                        "instanceID": 568105584918873076
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 1.5,
+                "pitchMax": 1.7999999523162842
+            }
+        },
+        {
+            "id": "AnimalBones",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873034
+                    },
+                    {
+                        "instanceID": 568105584918873036
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 568105584918873034
+                    },
+                    {
+                        "instanceID": 568105584918873036
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 568105584918873042
+                    },
+                    {
+                        "instanceID": 568105584918873044
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 568105584918873038
+                    },
+                    {
+                        "instanceID": 568105584918873040
+                    }
+                ],
+                "loop": {
+                    "instanceID": 0
+                },
+                "volumeMin": 0.5,
+                "volumeMax": 1.0,
+                "pitchMin": 0.5,
+                "pitchMax": 0.800000011920929
+            }
+        },
+        {
+            "id": "Torch",
+            "sfx": {
+                "damage": [
+                    {
+                        "instanceID": 568105584918873078
+                    },
+                    {
+                        "instanceID": 568105584918873080
+                    }
+                ],
+                "step": [
+                    {
+                        "instanceID": 0
+                    },
+                    {
+                        "instanceID": 0
+                    }
+                ],
+                "death": [
+                    {
+                        "instanceID": 0
+                    },
+                    {
+                        "instanceID": 0
+                    }
+                ],
+                "interact": [
+                    {
+                        "instanceID": 0
+                    }
+                ],
+                "loop": {
+                    "instanceID": 568105584918873088
+                },
+                "volumeMin": 0.009999999776482582,
+                "volumeMax": 0.009999999776482582,
+                "pitchMin": 0.5,
+                "pitchMax": 0.800000011920929
+            }
+        }
+    ]
+}}

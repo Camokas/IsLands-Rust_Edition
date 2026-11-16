@@ -1,0 +1,1176 @@
+{"_type":"UnityEngine.Localization.Tables.StringTable","_path":"Assets/Project/Localization/Items_ru 2.asset","data":{
+    "m_LocaleId": {
+        "m_Code": "ru"
+    },
+    "m_SharedData": {
+        "instanceID": 568105584918869556
+    },
+    "m_Metadata": {
+        "m_Items": [
+            {
+                "rid": 1000
+            }
+        ]
+    },
+    "m_TableData": [
+        {
+            "m_Id": 18573893632,
+            "m_Localized": "Блоки",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419584,
+            "m_Localized": "Инструменты",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419585,
+            "m_Localized": "Рабочие места",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18628419586,
+            "m_Localized": "Еда",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613888,
+            "m_Localized": "Материалы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613889,
+            "m_Localized": "Флора",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613890,
+            "m_Localized": "Блок земли",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613891,
+            "m_Localized": "Много блоков земли",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613892,
+            "m_Localized": "Кусок земли",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613893,
+            "m_Localized": "Много кусков земли",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613894,
+            "m_Localized": "Блок травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613895,
+            "m_Localized": "Много блоков травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613896,
+            "m_Localized": "Пучок травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613897,
+            "m_Localized": "Много пучков травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613898,
+            "m_Localized": "Блок камня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613899,
+            "m_Localized": "Много блоков камня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613900,
+            "m_Localized": "Кусок камня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613901,
+            "m_Localized": "Много кусков камня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613902,
+            "m_Localized": "Блок песка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613903,
+            "m_Localized": "Много блоков песка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613904,
+            "m_Localized": "Кусок песка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613905,
+            "m_Localized": "Много кусков песка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613906,
+            "m_Localized": "Блок лесной подстилки",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613907,
+            "m_Localized": "Много блоков лесной подстилки",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613908,
+            "m_Localized": "Блок дубовых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613909,
+            "m_Localized": "Много блоков дубовых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613910,
+            "m_Localized": "Дубовые доски",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613911,
+            "m_Localized": "Много дубовых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613912,
+            "m_Localized": "Палка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613913,
+            "m_Localized": "Много палок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613914,
+            "m_Localized": "Каменный топор",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613915,
+            "m_Localized": "Каменная кирка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613916,
+            "m_Localized": "Каменная лопата",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613917,
+            "m_Localized": "Кактусовые иглы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613918,
+            "m_Localized": "Много кактусовых игл",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613919,
+            "m_Localized": "Кактусовая мякоть",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613920,
+            "m_Localized": "Много кактусовой мякоти",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613921,
+            "m_Localized": "Костер",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613922,
+            "m_Localized": "Мясо кролика",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613923,
+            "m_Localized": "Много мяса кролика",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613924,
+            "m_Localized": "Жареное мясо кролика",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613925,
+            "m_Localized": "Много жареного мяса кролика",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613926,
+            "m_Localized": "Уголь",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613927,
+            "m_Localized": "Много угля",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613928,
+            "m_Localized": "Блок глины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613929,
+            "m_Localized": "Много блоков глины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613930,
+            "m_Localized": "Глина",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613931,
+            "m_Localized": "Много глины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613932,
+            "m_Localized": "Блок кирпича",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613933,
+            "m_Localized": "Много блоков кирпича",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613934,
+            "m_Localized": "Кирпич",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613935,
+            "m_Localized": "Много кирпичей",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613936,
+            "m_Localized": "Блок березовых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613937,
+            "m_Localized": "Много блоков березовых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613938,
+            "m_Localized": "Березовые доски",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613939,
+            "m_Localized": "Много березовых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613940,
+            "m_Localized": "Блок таежной травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613941,
+            "m_Localized": "Много блоков таежной травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613942,
+            "m_Localized": "Блок сосновых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613943,
+            "m_Localized": "Много блоков сосновых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613944,
+            "m_Localized": "Сосновые доски",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613945,
+            "m_Localized": "Много сосновых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613946,
+            "m_Localized": "Сырой картофель",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613947,
+            "m_Localized": "Много сырого картофеля",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613948,
+            "m_Localized": "Картофель на костре",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613949,
+            "m_Localized": "Много картофеля на костре",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613950,
+            "m_Localized": "Мясо кабана",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613951,
+            "m_Localized": "Много мяса кабана",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613952,
+            "m_Localized": "Жареное мясо кабана",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613953,
+            "m_Localized": "Много жареного мяса кабана",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613954,
+            "m_Localized": "Глиняная печь",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613955,
+            "m_Localized": "Блок мерзлой земли",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613956,
+            "m_Localized": "Много блоков мерзлой земли",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613957,
+            "m_Localized": "Блок мерзлого камня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613958,
+            "m_Localized": "Много блоков мерзлого камня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613959,
+            "m_Localized": "Блок мерзлой травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613960,
+            "m_Localized": "Много блоков мерзлой травы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613961,
+            "m_Localized": "Блок пузырчатого льда",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613962,
+            "m_Localized": "Много блоков пузырчатого льда",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613963,
+            "m_Localized": "Блок досок секвойи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613964,
+            "m_Localized": "Много блоков досок секвойи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613965,
+            "m_Localized": "Доски секвойи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613966,
+            "m_Localized": "Много досок секвойи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613967,
+            "m_Localized": "Блок рябиновых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613968,
+            "m_Localized": "Много блоков рябиновых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613969,
+            "m_Localized": "Рябиновые доски",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613970,
+            "m_Localized": "Много рябиновых досок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613971,
+            "m_Localized": "Ягоды рябины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613972,
+            "m_Localized": "Много ягод рябины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613973,
+            "m_Localized": "Блок досок облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613974,
+            "m_Localized": "Много блоков досок облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613975,
+            "m_Localized": "Доски облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613976,
+            "m_Localized": "Много досок облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613977,
+            "m_Localized": "Ягоды облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613978,
+            "m_Localized": "Много ягод облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613979,
+            "m_Localized": "Саженец дуба",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613980,
+            "m_Localized": "Много саженцев дуба",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613981,
+            "m_Localized": "Саженец березы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613982,
+            "m_Localized": "Много саженцев березы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613983,
+            "m_Localized": "Саженец сосны",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613984,
+            "m_Localized": "Много саженцев сосны",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613985,
+            "m_Localized": "Саженец секвойи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613986,
+            "m_Localized": "Много саженцев секвойи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613987,
+            "m_Localized": "Саженец рябины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613988,
+            "m_Localized": "Много саженцев рябины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613989,
+            "m_Localized": "Саженец облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613990,
+            "m_Localized": "Много саженцев облепихи",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613991,
+            "m_Localized": "Кремень",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613992,
+            "m_Localized": "Много кремня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613993,
+            "m_Localized": "Веревка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613994,
+            "m_Localized": "Много веревок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613995,
+            "m_Localized": "Янтарная руда",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613996,
+            "m_Localized": "Много янтарной руды",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613997,
+            "m_Localized": "Факел",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613998,
+            "m_Localized": "Железная руда",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632613999,
+            "m_Localized": "Много железной руды",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614000,
+            "m_Localized": "Железный слиток",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614001,
+            "m_Localized": "Много железных слитков",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614002,
+            "m_Localized": "Железный топор",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614003,
+            "m_Localized": "Железная кирка",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614004,
+            "m_Localized": "Железная лопата",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614005,
+            "m_Localized": "Луговой гриб",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614006,
+            "m_Localized": "Лесной гриб",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614007,
+            "m_Localized": "Болотный гриб",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614008,
+            "m_Localized": "Морозный гриб",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614009,
+            "m_Localized": "Много луговых грибов",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614010,
+            "m_Localized": "Много лесных грибов",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614011,
+            "m_Localized": "Много болотных грибов",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614012,
+            "m_Localized": "Много морозных грибов",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614013,
+            "m_Localized": "Кость",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614014,
+            "m_Localized": "Много костей",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614015,
+            "m_Localized": "Костная мука",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614016,
+            "m_Localized": "Много костной муки",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614017,
+            "m_Localized": "Костяная игла",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614018,
+            "m_Localized": "Много костяных игл",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614019,
+            "m_Localized": "Мешок",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614020,
+            "m_Localized": "Много мешков",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614021,
+            "m_Localized": "Шкура",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614022,
+            "m_Localized": "Много шкур",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614023,
+            "m_Localized": "Кварц",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614024,
+            "m_Localized": "Много кварца",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614029,
+            "m_Localized": "Мясо червя",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614030,
+            "m_Localized": "Много мяса червя",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614031,
+            "m_Localized": "Жареное мясо червя",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614032,
+            "m_Localized": "Много жареного мяса червя",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614033,
+            "m_Localized": "Паутина",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614034,
+            "m_Localized": "Много паутины",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614025,
+            "m_Localized": "Блок кварцевого кирпича",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614026,
+            "m_Localized": "Много блоков кварцевого кирпича",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614027,
+            "m_Localized": "Солома",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614028,
+            "m_Localized": "Много соломы",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614035,
+            "m_Localized": "Волчье мясо",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614036,
+            "m_Localized": "Много волчьего мяса",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614037,
+            "m_Localized": "Жареное волчье мясо",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 18632614038,
+            "m_Localized": "Много жареного волчьего мяса",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129536,
+            "m_Localized": "{itemName} (x{countText})",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 8565976536129537,
+            "m_Localized": "{armorName}\nЗащита: {defense}\nВес: {weight}\nПрочность: {durabilityCurrent}/{durabilityMax}\nМатериалы:\n{materialsText}",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 8565976536129538,
+            "m_Localized": "- нет",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129539,
+            "m_Localized": "Броня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129540,
+            "m_Localized": "Броня",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8565976536129541,
+            "m_Localized": "Стол брони",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        }
+    ],
+    "references": {
+        "version": 2,
+        "RefIds": [
+            {
+                "rid": 1000,
+                "type": {
+                    "class": "SmartFormatTag",
+                    "ns": "UnityEngine.Localization.Metadata",
+                    "asm": "Unity.Localization"
+                },
+                "data": {
+                    "m_Entries": [],
+                    "m_SharedEntries": [
+                        {
+                            "id": 8565976536129536
+                        },
+                        {
+                            "id": 8565976536129537
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}}

@@ -1,0 +1,2184 @@
+{"_type":"UnityEngine.Localization.Tables.StringTable","_path":"Assets/Project/Localization/UI_en.asset","data":{
+    "m_LocaleId": {
+        "m_Code": "en"
+    },
+    "m_SharedData": {
+        "instanceID": 568105584918869706
+    },
+    "m_Metadata": {
+        "m_Items": [
+            {
+                "rid": 1000
+            }
+        ]
+    },
+    "m_TableData": [
+        {
+            "m_Id": 6676695949312,
+            "m_Localized": "Key",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676716920832,
+            "m_Localized": "Singleplayer",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086656,
+            "m_Localized": "Multiplayer",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086657,
+            "m_Localized": "Astra Editor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086658,
+            "m_Localized": "Settings\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086659,
+            "m_Localized": "About",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086660,
+            "m_Localized": "Exit",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086661,
+            "m_Localized": "by Camoka & Team \tv 0.5.2 Alpha",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676742086662,
+            "m_Localized": "Saves",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676754669568,
+            "m_Localized": "Create new",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676754669569,
+            "m_Localized": "Open folder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676754669570,
+            "m_Localized": "Astra Editor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863872,
+            "m_Localized": "New Pack",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863873,
+            "m_Localized": "Sound",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863874,
+            "m_Localized": "Characters Settings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863875,
+            "m_Localized": "Upload your track in the format.wav, .mp3 or .ogg to the game folder on the path \"Astra/Sounds/Music\"",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863876,
+            "m_Localized": "Enter nickname",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 10356409180160,
+            "m_Localized": "Singleplayer",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863878,
+            "m_Localized": "Sounds Settings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863879,
+            "m_Localized": "Upload your track in the format.wav, .mp3 or .ogg to the game folder on the path \"Astra/Sounds/Music\"",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863880,
+            "m_Localized": "CREATE NEW GAME",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863881,
+            "m_Localized": "Name",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863882,
+            "m_Localized": "World name",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863883,
+            "m_Localized": "New game​",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863884,
+            "m_Localized": "Seed\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676758863885,
+            "m_Localized": "empty - random",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676779835393,
+            "m_Localized": "Size of World Map Size",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676779835394,
+            "m_Localized": "256 default",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029697,
+            "m_Localized": "Create",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029698,
+            "m_Localized": "Multiplayer\n<size=40%><color=#6D2828>(local)</color></size>\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029699,
+            "m_Localized": "Nick",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029700,
+            "m_Localized": "Nickname",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029701,
+            "m_Localized": "Nick​",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029702,
+            "m_Localized": "Create game",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029703,
+            "m_Localized": "Join game",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029704,
+            "m_Localized": "Status",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676784029705,
+            "m_Localized": "Address",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612608,
+            "m_Localized": "World name",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612609,
+            "m_Localized": "localhost​",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612610,
+            "m_Localized": "Port",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612611,
+            "m_Localized": "World name",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612612,
+            "m_Localized": "7777​",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612613,
+            "m_Localized": "Join",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612614,
+            "m_Localized": "Graphics",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612615,
+            "m_Localized": "Wait All Chunks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612617,
+            "m_Localized": "Vertical Sync",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676796612619,
+            "m_Localized": "FPS Limit",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676817584128,
+            "m_Localized": "Draw Distance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676821778432,
+            "m_Localized": "Grass Draw Distance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676825972737,
+            "m_Localized": "Structures Draw Distance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676825972739,
+            "m_Localized": "Fog",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676825972741,
+            "m_Localized": "UI",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555648,
+            "m_Localized": "Music Panel",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555650,
+            "m_Localized": "Game Settings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555651,
+            "m_Localized": "Volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555652,
+            "m_Localized": "Total volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555654,
+            "m_Localized": "UI volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676838555656,
+            "m_Localized": "Game volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676859527169,
+            "m_Localized": "Music volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676863721472,
+            "m_Localized": "Sound Setttings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915776,
+            "m_Localized": "Bindings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915777,
+            "m_Localized": "Controls Settings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915778,
+            "m_Localized": "Reset to default",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915779,
+            "m_Localized": "Button",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676867915780,
+            "m_Localized": "Button",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498688,
+            "m_Localized": "Game Guide",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498689,
+            "m_Localized": "Progression",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498690,
+            "m_Localized": "Controls",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498691,
+            "m_Localized": "Chat & Commands",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498692,
+            "m_Localized": "Multiplayer",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498693,
+            "m_Localized": "Crafting Your First Tools",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498694,
+            "m_Localized": "Tools are a core part of the gameplay. Some structures and blocks can only be gathered using the correct tool.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676880498695,
+            "m_Localized": "For example, trees can only be chopped with an axe, and stone can only be mined with a pickaxe.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676897275904,
+            "m_Localized": "To craft your first stone tools in Survival mode, you need sticks, stone, and grass",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676897275905,
+            "m_Localized": "Gathering Resources for Tools",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664512,
+            "m_Localized": "The basic resources for your first tools can be obtained from the Forest Floor block.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664513,
+            "m_Localized": "It can be found in many biomes, including the starting biome, Plains.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664514,
+            "m_Localized": "The block can be gathered by hand and drops a random amount of items:\n- Dirt: 4 to 6\n- Sticks and Stone: 0 to 2",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664515,
+            "m_Localized": "Crafting",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664516,
+            "m_Localized": "In Survival mode, new recipes appear in the crafting panel and unlock as you collect different items required to craft them.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664517,
+            "m_Localized": "Recipes highlighted in a lighter color indicate that you have enough resources to craft that item.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676905664518,
+            "m_Localized": "NPCs",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676918247424,
+            "m_Localized": "The game features various mobs, each with unique stats and behavior.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676918247425,
+            "m_Localized": "Some exist only for ambience and do not drop anything. Others can drop resources, such as meat. Certain mobs are aggressive and can deal damage.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441728,
+            "m_Localized": "For example, rabbits and boars drop their respective types of meat.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441729,
+            "m_Localized": "Hunger and Food",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441730,
+            "m_Localized": "The game includes a hunger system.\nTo survive and avoid starving, you need to learn how to obtain food.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441731,
+            "m_Localized": "There are several ways to get food:",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441732,
+            "m_Localized": "- You can travel and hunt animals for food. Using tools is recommended, as they deal more damage.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441733,
+            "m_Localized": "- You can grow potatoes. Wild potato sprouts can be found on certain blocks. They can be eaten right away, but using a shovel you can dig soil, plant the potatoes, and harvest more after some time.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441734,
+            "m_Localized": "- Some trees also drop edible fruits.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676922441735,
+            "m_Localized": "Cooking and Smelting",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676939218944,
+            "m_Localized": "The game includes cooking and overcooking mechanics.\n\nThis is done using items such as the Campfire and the Clay Furnace.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676939218945,
+            "m_Localized": "The Campfire can hold only one item and needs to be refueled with burnable materials, such as wood. It is crafted from sticks.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676939218946,
+            "m_Localized": "The Clay Furnace has its own interface with three slots and status information. To craft it, you need to gather clay, fire it, and turn it into bricks.\n\n- The first slot is for fuel\n- The second slot is for the item being cooked or smelted\n- The third slot outputs the result",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607552,
+            "m_Localized": "You can cook meat and potatoes, and smelt clay into bricks.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607553,
+            "m_Localized": "Freezing",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607554,
+            "m_Localized": "The game features a freezing mechanic under certain conditions.\nA freezing meter appears, for example when you are in the Frozen biome.\nWhen the meter fills up, the character starts taking damage.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607555,
+            "m_Localized": "To warm up, you can move away from the cold source, such as traveling to another biome, or place and light a campfire or furnace and stay nearby.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607556,
+            "m_Localized": "Basic Controls",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676947607557,
+            "m_Localized": "WASD - Move the character relative to the camera direction\nSpace - Jump\nShift (hold) - Run\nSpace (x2) - Toggle flight (Creative mode)\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676960190464,
+            "m_Localized": "Camera",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676960190465,
+            "m_Localized": "Alt + Mouse (move) - Move the camera\nAlt + Mouse Wheel - Zoom the camera in or out",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676964384768,
+            "m_Localized": "User Interfaces",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676964384769,
+            "m_Localized": "Esc - Go back in interface menus\nE - Inventory\nT - Chat\nF1 - Technical information",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676972773376,
+            "m_Localized": "Key bindings can be changed in the game settings.\n\nGamepad support is available, but it is incomplete and may contain bugs.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676972773377,
+            "m_Localized": "Basic Rules",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676972773378,
+            "m_Localized": "All commands are entered in chat with the \">\" symbol at the beginning.\nExample of entering a command: > help\n\nSome commands work without cheats, but many require cheats to be enabled.\nIn multiplayer, commands that affect other players can usually be executed only by the host.\n\nIf a command contains @Nick this means the command is aimed at a specific player by nickname.\nIf @Nick is not specified, the command is applied to you.\n\nIncorrect arguments will result in an error message or a hint about the correct syntax.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676976967680,
+            "m_Localized": "Commands",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676976967681,
+            "m_Localized": "\"> help\" - Shows a list of all available commands with a short description.\n\"> clear\" - Clears the chat on your screen. Does not affect other players.\n\"> seed\" - Prints the current world seed to chat for all players.\n\nTeleport\n\">tp @Nick\" - Teleports you to the specified player.\n\">tp @Nick1 @Nick2\" - Teleports one player to another (host only).\n\">tp x y z\" - Teleports you to the specified coordinates.\n\">tp @Nick x y z\" - Teleports another player by coordinates (host only).\n\">tp BiomeName [p|s]\" - Teleports you to the planet island of that biome by default. Use p for planet and s for the nearest satellite island.\n\">tp @Nick BiomeName [p|s]\" - Teleports another player to a biome island (host only). p = planet, s = nearest satellite.\n\nNote: biome name must match an in-game biome (Plains, Sandy, Taiga, etc.). If the biome is unknown, the game will show available names.\n\nCHEATS\n\">cheat true\" - Enable cheats for yourself (multiplayer: host only).\n\">cheat false\" - Disable cheats for yourself.\n\">cheat @Nick true\" - Enable cheats for another player (host only).\n\">cheat @Nick false\" - Disable cheats for another player (host only).\n\nGAME MODE\n\">gm survival\" - Set your game mode to survival.\n\">gm creative\" - Set your game mode to creative.\n\">gm @Nick survival\" - Set another player's mode to survival (host only).\n\">gm @Nick creative\" - Set another player's mode to creative (host only).\n\nAccepted values: survival, creative, 0, 1.\n\nGIVE ITEMS\n\">give Wood 10\" - Give items to yourself by name.\n\">give 5 64\" - Give items to yourself by item index.\n\">give @Nick Wood 10\" - Give items to another player (host only).\n\nNote: amount must be a positive integer. If inventory is full, some items may not fit.\n\nWORLD TIME\n\">clock\" - Show current world time.\n\">clock freeze\" - Freeze or unfreeze time (toggle).\n\">clock 12 30\" - Set time using hours and minutes.\n\">clock 23:15\" - Set time using HH:MM format.\n\">clock speed 1800\" - Set day length in seconds.\n\nNote: time range is 00:00-24:00. Very short day length may be limited by the game.\n\nPRECIPITATION\n\">precip\" - Toggle rain on or off.\n\">precip true\" - Enable rain.\n\">precip false\" - Disable rain.\n\">precip 1\" - Enable rain (alternative).\n\">precip 0\" - Disable rain (alternative).\n\nBAN\n\">ban @Nick\" - ban player by nick\n\">unban @Nick\" - unban player by nick\n\">banlist\" - show the list of banned players\n\nNote: In multiplayer, some commands are available, usually only available to the host.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676976967682,
+            "m_Localized": "DISCLAIMER / IMPORTANT NOTICE",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676985356288,
+            "m_Localized": "Multiplayer in this game is officially implemented only for Local Area Network (LAN).\nAny methods of connection via the Internet are not a feature of the game and are not provided by the developer. The developer is not the creator, owner, distributor, or partner of any third-party programs, services, or servers used for network connectivity.\n\nThe developer is not responsible for:\n\nsecurity or stability of third-party software and services;\n\navailability, content, and rules of any user-hosted servers;\n\nactions of third parties on such servers;\n\nuser-generated content, messages, files, or links;\n\nany technical issues, restrictions, bans, or consequences arising from the use of external solutions.\n\nBy connecting to any unofficial servers or using third-party connectivity tools, the user acts independently and at their own risk.\nMention of any external programs, services, or servers is provided solely for informational purposes and does not constitute advertising, recommendation, or official instruction.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550592,
+            "m_Localized": "Connecting Players",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550593,
+            "m_Localized": "The game supports connecting multiple players to the same world via Local Area Network (LAN).\nTo play together, devices must be connected to the same local network and be able to communicate directly with each other.\n\nIn some cases, users may simulate a local network using third-party programs or services. Such connection methods are not part of the game and are not provided by the developer. Before using any external solutions, please read the “DISCLAIMER / IMPORTANT NOTICE” section.\n\nExamples of third-party tools mentioned within the community include Radmin VPN, Hamachi, and other similar services. Their functionality and security are determined solely by their respective owners and are not related to the game developer.\n\n\nCreating a Server in Your World\n- From the main menu open Multiplayer.\n- Enter your nickname in the Nickname field.\n- Press Create.\n- Select the world you want to play in.\nYour device will start working as a server, and other players will be able to connect to it via the local network.\n\nJoining an Existing Server\n- From the main menu open Multiplayer.\n- Enter your nickname in the Nickname field.\n- Press Join.\nEnter the server IP address within the local network and press Connect.\n\nThe IP address is the network address of the device hosting the server inside your local network. It can be found in the system network settings.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550594,
+            "m_Localized": "Information",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550595,
+            "m_Localized": "Project",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676989550596,
+            "m_Localized": "<size=50>Islands 0.5.4 alpha</size>\n<size=40>Sandbox, open-world survival.\nIslands is an indie sandbox survival set on procedurally generated floating islands. </size>\n\n<color=#a32f2f>Development discontinued by Camoka.\nDistributed under a custom non-commercial license.\nSource code and license:\ngithub.com/Camokas/islands</color>",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939200,
+            "m_Localized": "Platforms\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939201,
+            "m_Localized": "PC:Windows, Linux officially supported. \n<color=#a32f2f>Builds for other platforms are unofficial, unsupported, and not responsible by the developers. </color>",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939202,
+            "m_Localized": "Credits",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939203,
+            "m_Localized": "Design, programming, concept, music & sound — Camoka",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939204,
+            "m_Localized": "Music — INNA1",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939205,
+            "m_Localized": "<color=#a32f2f>Font:</color> Fixedsys Excelsior 3.01 (2007) by Darien Valentine — Public Domain, free for commercial use\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6676997939206,
+            "m_Localized": "Links\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6677006327808,
+            "m_Localized": "<size=50>Camoka</size>\nOfficial Telegram: <link=\"https://t.me/C_amoka\"><color=#4c4cd4>@C_amoka</color></link>\nItch.io: <link=\"https://camoka.itch.io/\"><color=#4c4cd4>camoka.itch.io</color></link>\n\n<size=50>INNA1</size>\n<link=\"https://band.link/Y13Ck\"><color=#4c4cd4>Link</color></link>\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 6677006327809,
+            "m_Localized": "Music",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587214008320,
+            "m_Localized": "Loading",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448832,
+            "m_Localized": "Resume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448833,
+            "m_Localized": "Settings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448834,
+            "m_Localized": "Guide",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448835,
+            "m_Localized": "Save & Exit",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448836,
+            "m_Localized": "Graphics",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448837,
+            "m_Localized": "Fullscreen",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587331448838,
+            "m_Localized": "1",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587356614656,
+            "m_Localized": "Vertical Sync",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587356614657,
+            "m_Localized": "1",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587360808960,
+            "m_Localized": "FPS Limit",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003264,
+            "m_Localized": "100",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003265,
+            "m_Localized": "Draw Distance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003266,
+            "m_Localized": "4",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003267,
+            "m_Localized": "Grass Draw Distance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587365003268,
+            "m_Localized": "0.5",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391872,
+            "m_Localized": "Structures Draw Distance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391873,
+            "m_Localized": "0.5",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391874,
+            "m_Localized": "Fog",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391875,
+            "m_Localized": "1",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391876,
+            "m_Localized": "UI",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391877,
+            "m_Localized": "Music Panel",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391878,
+            "m_Localized": "1",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391879,
+            "m_Localized": "Game Settings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391880,
+            "m_Localized": "Volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391881,
+            "m_Localized": "Total volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587373391882,
+            "m_Localized": "100",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169088,
+            "m_Localized": "UI volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169089,
+            "m_Localized": "100",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169090,
+            "m_Localized": "Game volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169091,
+            "m_Localized": "100",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169092,
+            "m_Localized": "Music volume",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587390169093,
+            "m_Localized": "100",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752000,
+            "m_Localized": "Sound Setttings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752001,
+            "m_Localized": "Bindings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752002,
+            "m_Localized": "Controls Settings",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752003,
+            "m_Localized": "Reset to default",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752004,
+            "m_Localized": "Button",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752005,
+            "m_Localized": "Button",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752006,
+            "m_Localized": "Button",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752007,
+            "m_Localized": "Game Guide",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587402752008,
+            "m_Localized": "Progression",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140608,
+            "m_Localized": "Controls",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140609,
+            "m_Localized": "Chat & Commands",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140610,
+            "m_Localized": "Multiplayer",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140611,
+            "m_Localized": "Crafting Your First Tools",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140612,
+            "m_Localized": "Tools are a core part of the gameplay. Some structures and blocks can only be gathered using the correct tool.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140613,
+            "m_Localized": "For example, trees can only be chopped with an axe, and stone can only be mined with a pickaxe.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140614,
+            "m_Localized": "To craft your first stone tools in Survival mode, you need sticks, stone, and grass",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140615,
+            "m_Localized": "Gathering Resources for Tools",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140616,
+            "m_Localized": "The basic resources for your first tools can be obtained from the Forest Floor block.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140617,
+            "m_Localized": "It can be found in many biomes, including the starting biome, Plains.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140618,
+            "m_Localized": "The block can be gathered by hand and drops a random amount of items:\n- Dirt: 4 to 6\n- Sticks and Stone: 0 to 2",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140619,
+            "m_Localized": "Crafting",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140620,
+            "m_Localized": "In Survival mode, new recipes appear in the crafting panel and unlock as you collect different items required to craft them.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140621,
+            "m_Localized": "Recipes highlighted in a lighter color indicate that you have enough resources to craft that item.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140622,
+            "m_Localized": "NPCs",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140623,
+            "m_Localized": "The game features various mobs, each with unique stats and behavior.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140624,
+            "m_Localized": "Some exist only for ambience and do not drop anything. Others can drop resources, such as meat. Certain mobs are aggressive and can deal damage.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140625,
+            "m_Localized": "For example, rabbits and boars drop their respective types of meat.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140626,
+            "m_Localized": "Hunger and Food",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140627,
+            "m_Localized": "The game includes a hunger system.\nTo survive and avoid starving, you need to learn how to obtain food.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140628,
+            "m_Localized": "There are several ways to get food:",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140629,
+            "m_Localized": "- You can travel and hunt animals for food. Using tools is recommended, as they deal more damage.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140630,
+            "m_Localized": "- You can grow potatoes. Wild potato sprouts can be found on certain blocks. They can be eaten right away, but using a shovel you can dig soil, plant the potatoes, and harvest more after some time.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140631,
+            "m_Localized": "- Some trees also drop edible fruits.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140632,
+            "m_Localized": "Cooking and Smelting",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587411140633,
+            "m_Localized": "The game includes cooking and overcooking mechanics.\n\nThis is done using items such as the Campfire and the Clay Furnace.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723520,
+            "m_Localized": "The Campfire can hold only one item and needs to be refueled with burnable materials, such as wood. It is crafted from sticks.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723521,
+            "m_Localized": "The Clay Furnace has its own interface with three slots and status information. To craft it, you need to gather clay, fire it, and turn it into bricks.\n\n- The first slot is for fuel\n- The second slot is for the item being cooked or smelted\n- The third slot outputs the result",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723522,
+            "m_Localized": "You can cook meat and potatoes, and smelt clay into bricks.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723523,
+            "m_Localized": "Freezing",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723524,
+            "m_Localized": "The game features a freezing mechanic under certain conditions.\nA freezing meter appears, for example when you are in the Frozen biome.\nWhen the meter fills up, the character starts taking damage.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723525,
+            "m_Localized": "To warm up, you can move away from the cold source, such as traveling to another biome, or place and light a campfire or furnace and stay nearby.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723526,
+            "m_Localized": "Basic Controls",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723527,
+            "m_Localized": "WASD - Move the character relative to the camera direction\nSpace - Jump\nShift (hold) - Run\nSpace (x2) - Toggle flight (Creative mode)\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723528,
+            "m_Localized": "Camera",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723529,
+            "m_Localized": "Alt + Mouse (move) - Move the camera\nAlt + Mouse Wheel - Zoom the camera in or out",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723530,
+            "m_Localized": "User Interfaces",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587423723531,
+            "m_Localized": "Esc - Go back in interface menus\nE - Inventory\nT - Chat\nF1 - Technical information",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112128,
+            "m_Localized": "Key bindings can be changed in the game settings.\n\nGamepad support is available, but it is incomplete and may contain bugs.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112129,
+            "m_Localized": "Basic Rules",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112130,
+            "m_Localized": "All commands are entered in chat with the \">\" symbol at the beginning.\nExample of entering a command: > help\n\nSome commands work without cheats, but many require cheats to be enabled.\nIn multiplayer, commands that affect other players can usually be executed only by the host.\n\nIf a command contains @Nick this means the command is aimed at a specific player by nickname.\nIf @Nick is not specified, the command is applied to you.\n\nIncorrect arguments will result in an error message or a hint about the correct syntax.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112131,
+            "m_Localized": "Commands",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112132,
+            "m_Localized": "\"> help\" - Shows a list of all available commands with a short description.\n\"> clear\" - Clears the chat on your screen. Does not affect other players.\n\"> seed\" - Prints the current world seed to chat for all players.\n\nTeleport\n\">tp @Nick\" - Teleports you to the specified player.\n\">tp @Nick1 @Nick2\" - Teleports one player to another (host only).\n\">tp x y z\" - Teleports you to the specified coordinates.\n\">tp @Nick x y z\" - Teleports another player by coordinates (host only).\n\">tp BiomeName [p|s]\" - Teleports you to the planet island of that biome by default. Use p for planet and s for the nearest satellite island.\n\">tp @Nick BiomeName [p|s]\" - Teleports another player to a biome island (host only). p = planet, s = nearest satellite.\n\nNote: biome name must match an in-game biome (Plains, Sandy, Taiga, etc.). If the biome is unknown, the game will show available names.\n\nCHEATS\n\">cheat true\" - Enable cheats for yourself (multiplayer: host only).\n\">cheat false\" - Disable cheats for yourself.\n\">cheat @Nick true\" - Enable cheats for another player (host only).\n\">cheat @Nick false\" - Disable cheats for another player (host only).\n\nGAME MODE\n\">gm survival\" - Set your game mode to survival.\n\">gm creative\" - Set your game mode to creative.\n\">gm @Nick survival\" - Set another player's mode to survival (host only).\n\">gm @Nick creative\" - Set another player's mode to creative (host only).\n\nAccepted values: survival, creative, 0, 1.\n\nGIVE ITEMS\n\">give Wood 10\" - Give items to yourself by name.\n\">give 5 64\" - Give items to yourself by item index.\n\">give @Nick Wood 10\" - Give items to another player (host only).\n\nNote: amount must be a positive integer. If inventory is full, some items may not fit.\n\nWORLD TIME\n\">clock\" - Show current world time.\n\">clock freeze\" - Freeze or unfreeze time (toggle).\n\">clock 12 30\" - Set time using hours and minutes.\n\">clock 23:15\" - Set time using HH:MM format.\n\">clock speed 1800\" - Set day length in seconds.\n\nNote: time range is 00:00-24:00. Very short day length may be limited by the game.\n\nPRECIPITATION\n\">precip\" - Toggle rain on or off.\n\">precip true\" - Enable rain.\n\">precip false\" - Disable rain.\n\">precip 1\" - Enable rain (alternative).\n\">precip 0\" - Disable rain (alternative).\n\nNote: in multiplayer, precipitation control is server-side and usually host only.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112133,
+            "m_Localized": "DISCLAIMER / IMPORTANT NOTICE",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112134,
+            "m_Localized": "Multiplayer in this game is officially implemented only for Local Area Network (LAN).\nAny methods of connection via the Internet are not a feature of the game and are not provided by the developer. The developer is not the creator, owner, distributor, or partner of any third-party programs, services, or servers used for network connectivity.\n\nThe developer is not responsible for:\n\nsecurity or stability of third-party software and services;\n\navailability, content, and rules of any user-hosted servers;\n\nactions of third parties on such servers;\n\nuser-generated content, messages, files, or links;\n\nany technical issues, restrictions, bans, or consequences arising from the use of external solutions.\n\nBy connecting to any unofficial servers or using third-party connectivity tools, the user acts independently and at their own risk.\nMention of any external programs, services, or servers is provided solely for informational purposes and does not constitute advertising, recommendation, or official instruction.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112135,
+            "m_Localized": "Connecting Players",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112136,
+            "m_Localized": "The game supports connecting multiple players to the same world via Local Area Network (LAN).\nTo play together, devices must be connected to the same local network and be able to communicate directly with each other.\n\nIn some cases, users may simulate a local network using third-party programs or services. Such connection methods are not part of the game and are not provided by the developer. Before using any external solutions, please read the “DISCLAIMER / IMPORTANT NOTICE” section.\n\nExamples of third-party tools mentioned within the community include Radmin VPN, Hamachi, and other similar services. Their functionality and security are determined solely by their respective owners and are not related to the game developer.\n\n\nCreating a Server in Your World\n- From the main menu open Multiplayer.\n- Enter your nickname in the Nickname field.\n- Press Create.\n- Select the world you want to play in.\nYour device will start working as a server, and other players will be able to connect to it via the local network.\n\nJoining an Existing Server\n- From the main menu open Multiplayer.\n- Enter your nickname in the Nickname field.\n- Press Join.\nEnter the server IP address within the local network and press Connect.\n\nThe IP address is the network address of the device hosting the server inside your local network. It can be found in the system network settings.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587432112137,
+            "m_Localized": "You are dead",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889344,
+            "m_Localized": "Exit",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889345,
+            "m_Localized": "Respawn\n",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889346,
+            "m_Localized": "Clay Oven",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889347,
+            "m_Localized": "0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889348,
+            "m_Localized": "0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889349,
+            "m_Localized": "0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587448889350,
+            "m_Localized": "0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860864,
+            "m_Localized": "<-",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860865,
+            "m_Localized": "0 / 0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860866,
+            "m_Localized": "->",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860867,
+            "m_Localized": "Create",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860868,
+            "m_Localized": "-",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860869,
+            "m_Localized": "Count",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860870,
+            "m_Localized": "1​",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587469860871,
+            "m_Localized": "+",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587486638080,
+            "m_Localized": "0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587486638081,
+            "m_Localized": "Enter message or command",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587486638082,
+            "m_Localized": "​",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587490832384,
+            "m_Localized": "Hint",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587490832385,
+            "m_Localized": "Name",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587490832386,
+            "m_Localized": "FPS",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026688,
+            "m_Localized": "0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026689,
+            "m_Localized": "0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026690,
+            "m_Localized": "Seed:",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026691,
+            "m_Localized": "0606",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026692,
+            "m_Localized": "Pos:",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026693,
+            "m_Localized": "0, 0, 0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026694,
+            "m_Localized": "0, 0, 0",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026695,
+            "m_Localized": "Chunk:",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026696,
+            "m_Localized": "-",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587495026697,
+            "m_Localized": "ChunkBiomes:",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587507609600,
+            "m_Localized": "-",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587507609601,
+            "m_Localized": "Notification",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 343587511803904,
+            "m_Localized": "Message",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 376354010243072,
+            "m_Localized": "Language",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 653124550729728,
+            "m_Localized": "Texture Packs",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 653729419698176,
+            "m_Localized": "Texture pack",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673005090316288,
+            "m_Localized": "New Pack",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673388168683520,
+            "m_Localized": "Save Pack",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673515256094720,
+            "m_Localized": "Open folder",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 673670214656000,
+            "m_Localized": "Reset Sprite",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674022607495168,
+            "m_Localized": "Pack",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674173321420800,
+            "m_Localized": "Atlas",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674277365325824,
+            "m_Localized": "Sprite",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674384529793024,
+            "m_Localized": "Tool",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674480147341312,
+            "m_Localized": "Color",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 674585743138816,
+            "m_Localized": "Painting",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 675099130142720,
+            "m_Localized": "Characters",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 675618993152000,
+            "m_Localized": "Atlas",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 1394625912184832,
+            "m_Localized": "Export .zip",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 1395816020779008,
+            "m_Localized": "Import .zip",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 7634108038979584,
+            "m_Localized": "Pre-generated Area",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 7972061235847168,
+            "m_Localized": "NPC Draw Distance",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 7977008283197440,
+            "m_Localized": "Wait All Chunks",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8682219821801472,
+            "m_Localized": "This is fullscreen",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8689149684424704,
+            "m_Localized": "Turns fullscreen mode on or off. In fullscreen mode, the game fills the entire screen.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8695160403075072,
+            "m_Localized": "Syncs the frame rate with your monitor’s refresh rate to reduce screen tearing. It may lower FPS and add input lag.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8695711534620672,
+            "m_Localized": "Limits the maximum number of frames per second. If you set the maximum value, there will be no limit.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8696298326138880,
+            "m_Localized": "Defines the \"radius\" around the player in which chunks of the world are loaded and generated. A long distance increases the load on the system.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8697314639552512,
+            "m_Localized": "The radius around the player within which the game will not perform complex calculations. When leaving the radius, it shifts towards the player. It allows you to play with more stable performance if you don't often move far during the game.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8749771704967168,
+            "m_Localized": "If enabled, when entering the world, the download waits for the generation of all chunks in the radius of the drawing range before the player spawns. If turned off, the download waits for only the minimum required number of chunks, starts the game and continues calculations during the game.\nTurn it on if you want to wait in the download and start playing smoothly, and turn it off if you want to start playing as soon as possible.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8752583335682048,
+            "m_Localized": "Sets how much of the overall draw distance is used for rendering grass. Lower values improve performance.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8753224149835776,
+            "m_Localized": "Sets how much of the overall draw distance is used for rendering structures. Lower values improve performance.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8753681706459136,
+            "m_Localized": "Sets how much of the overall draw distance is used for rendering mobs. Lower values reduce system load.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8754015111684096,
+            "m_Localized": "Enables and disables fog in the game world. It has almost no effect on performance.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8754330858889216,
+            "m_Localized": "Enables and disables the pop-up music bar when starting a new track in the game. It has almost no effect on performance.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8754544344768512,
+            "m_Localized": "Language change.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8758088569397248,
+            "m_Localized": "The total volume of the entire game. Controls all other volumes.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8761088172040192,
+            "m_Localized": "Pressing buttons, navigating through menu screens, etc.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8761431391936512,
+            "m_Localized": "Everything that makes sounds in the game world. Breaking blocks, sounds of characters and mobs, precipitation, structures, etc.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 8761885538590720,
+            "m_Localized": "Our wonderful tracks are in the game. Turn it up :)",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 11472518327508992,
+            "m_Localized": "UI Scale",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 11472957970259968,
+            "m_Localized": "Changes the zoom level of the entire interface in the game.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 13323286487703552,
+            "m_Localized": "New craft unlocked!\\n{itemName}",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 20613000429248512,
+            "m_Localized": "Armor Table",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 20613000429248513,
+            "m_Localized": "World is from an older version.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 20613000429248514,
+            "m_Localized": "World is from a newer version.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21662152336547840,
+            "m_Localized": "Iron",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21662399104229376,
+            "m_Localized": "Iron is a valuable resource found in ore form. It usually appears in clusters within the Plains and Taiga biomes.\n\nTo mine iron ore, you need the right type of pickaxe: weaker tools will not work.\n\nDue to its high melting point, iron cannot be smelted over a simple campfire. You will need more advanced equipment, such as a clay furnace.\n\nAfter smelting, the ore turns into iron ingots. These can be used to craft stronger and more efficient tools, far superior to basic ones.",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669437611909120,
+            "m_Localized": "Armor",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394944,
+            "m_Localized": "The Armor Crafting Table allows you to combine different materials to create armor with unique stats.\n\nThe interface includes:\n\n8 material slots: each item can only occupy one slot\na fuel slot: required for materials that need smelting\na result slot: your crafted armor appears here\n\nAfter pressing the craft button, the process begins. Crafting time depends on the materials used:\n\n1 item: +1 second\nsmeltable item: +2 seconds\n\nThe final armor stats are determined by the materials you use.\n\nMaterials:\n\nGrassPart\nDurability: -2\nDefense: 0\nWeight: 1\nRequires fuel: no\n\nStrawPart\nDurability: -1\nDefense: 0\nWeight: 1\nRequires fuel: no\n\nPelt\nDurability: +6\nDefense: +1\nWeight: +1\nRequires fuel: no\n\nBone\nDurability: +3\nDefense: +2\nWeight: +2\nRequires fuel: no\n\nFlint\nDurability: +7\nDefense: +2\nWeight: +3\nRequires fuel: yes\n\nIronIngot\nDurability: +12\nDefense: +5\nWeight: +7\nRequires fuel: yes\n\nQuartz\nDurability: +1\nDefense: +4\nWeight: +5\nRequires fuel: yes\n\nAmberOre\nDurability: +2\nDefense: +2\nWeight: +1\nRequires fuel: yes\n\nSpiderWeb\nDurability: -3\nDefense: +1\nWeight: +1\nRequires fuel: no",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394945,
+            "m_Localized": "Durability: -\nDefense: -\nWeight: -",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394946,
+            "m_Localized": "Durability: {durability}\nDefense: {defense}\nWeight: {weight}\nHeating: yes",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 21669969789394947,
+            "m_Localized": "Durability: {durability}\nDefense: {defense}\nWeight: {weight}\nHeating: no",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 21669969789394948,
+            "m_Localized": "Progress: idle",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 21669969789394949,
+            "m_Localized": "Progress: {percent}%",
+            "m_Metadata": {
+                "m_Items": [
+                    {
+                        "rid": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "m_Id": 22207632208502784,
+            "m_Localized": "Start",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        }
+    ],
+    "references": {
+        "version": 2,
+        "RefIds": [
+            {
+                "rid": 1000,
+                "type": {
+                    "class": "SmartFormatTag",
+                    "ns": "UnityEngine.Localization.Metadata",
+                    "asm": "Unity.Localization"
+                },
+                "data": {
+                    "m_Entries": [],
+                    "m_SharedEntries": [
+                        {
+                            "id": 13323286487703552
+                        },
+                        {
+                            "id": 21669969789394946
+                        },
+                        {
+                            "id": 21669969789394947
+                        },
+                        {
+                            "id": 21669969789394949
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}}

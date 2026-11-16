@@ -1,0 +1,1905 @@
+{"_type":"TreesDatabase","_path":"Assets/Project/Code/Gameplay/Entities/Trees/DataBase/TreesDatabase.asset","data":{
+    "trees": [
+        {
+            "type": 0,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871756
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871776
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871766
+                        },
+                        {
+                            "instanceID": 568105584918871768
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871764
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 632,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.5
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871770
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 15,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871758
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871778
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871766
+                        },
+                        {
+                            "instanceID": 568105584918871768
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871764
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 40,
+                                "maxDrop": 60,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 8,
+                                "maxDrop": 12,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 632,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.5
+                            }
+                        ],
+                        "durability": 30,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.2000000476837159,
+                                "z": 0.0
+                            },
+                            "radius": 0.30000001192092898,
+                            "height": 2.5,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871772
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 3,
+                                "maxDrop": 6,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 10,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 0.699999988079071,
+                                "y": 0.6499999761581421,
+                                "z": 0.699999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871760
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871780
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871766
+                        },
+                        {
+                            "instanceID": 568105584918871768
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871764
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 632,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.5
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.5,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 3.0,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871774
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 5,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 1.2000000476837159,
+                                "y": 0.6700000166893005,
+                                "z": 1.2000000476837159
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871762
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871782
+                    },
+                    "LeavesSprites": [],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871764
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.5,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 3.0,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871774
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 5,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 1.2000000476837159,
+                                "y": 0.6700000166893005,
+                                "z": 1.2000000476837159
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 1,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871734
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871748
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871730
+                        },
+                        {
+                            "instanceID": 568105584918871732
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871728
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 633,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.5
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.5,
+                                "z": 0.0
+                            },
+                            "radius": 0.20999999344348908,
+                            "height": 3.0,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871742
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 15,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871736
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871750
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871730
+                        },
+                        {
+                            "instanceID": 568105584918871732
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871728
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 633,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.5
+                            }
+                        ],
+                        "durability": 30,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.75,
+                                "z": 0.0
+                            },
+                            "radius": 0.30000001192092898,
+                            "height": 3.5,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871744
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 3,
+                                "maxDrop": 6,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 10,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 0.699999988079071,
+                                "y": 0.6499999761581421,
+                                "z": 0.699999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871738
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871752
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871730
+                        },
+                        {
+                            "instanceID": 568105584918871732
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871728
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 30,
+                                "maxDrop": 50,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 6,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 633,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.5
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.5,
+                                "z": 0.0
+                            },
+                            "radius": 0.3100000023841858,
+                            "height": 3.0,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871746
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 5,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 1.2000000476837159,
+                                "y": 0.6700000166893005,
+                                "z": 1.2000000476837159
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871740
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871754
+                    },
+                    "LeavesSprites": [],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871728
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 30,
+                                "maxDrop": 50,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 6,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.5,
+                                "z": 0.0
+                            },
+                            "radius": 0.3100000023841858,
+                            "height": 3.0,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871746
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 302,
+                                "minDrop": 5,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 1.2000000476837159,
+                                "y": 0.6700000166893005,
+                                "z": 1.2000000476837159
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 3,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871632
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871632
+                    },
+                    "LeavesSprites": [],
+                    "BarkSprite": {
+                        "instanceID": 0
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 152,
+                                "minDrop": 0,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 172,
+                                "minDrop": 0,
+                                "maxDrop": 5,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 0
+                        },
+                        "neededTool": -1,
+                        "drop": [
+                            {
+                                "item": 112,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 1,
+                        "worldScale": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 2,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871790
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871806
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871786
+                        },
+                        {
+                            "instanceID": 568105584918871788
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871784
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 634,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.4000000059604645
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871800
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 15,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871792
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871808
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871786
+                        },
+                        {
+                            "instanceID": 568105584918871788
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871784
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 40,
+                                "maxDrop": 60,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 8,
+                                "maxDrop": 12,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 634,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 30,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.2000000476837159,
+                                "z": 0.0
+                            },
+                            "radius": 0.30000001192092898,
+                            "height": 2.5,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871802
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 3,
+                                "maxDrop": 6,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 6,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 634,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.4000000059604645
+                            }
+                        ],
+                        "durability": 10,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 0.699999988079071,
+                                "y": 0.6499999761581421,
+                                "z": 0.699999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871794
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871810
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871786
+                        },
+                        {
+                            "instanceID": 568105584918871788
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871784
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 634,
+                                "minDrop": 1,
+                                "maxDrop": 3,
+                                "chance": 0.4000000059604645
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.5,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 3.0,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871804
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 5,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 1.2000000476837159,
+                                "y": 0.6700000166893005,
+                                "z": 1.2000000476837159
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871796
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871798
+                    },
+                    "LeavesSprites": [],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871784
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 634,
+                                "minDrop": 1,
+                                "maxDrop": 1,
+                                "chance": 1.0
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.5,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 3.0,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871804
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 342,
+                                "minDrop": 5,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "size": {
+                                "x": 1.2000000476837159,
+                                "y": 0.6700000166893005,
+                                "z": 1.2000000476837159
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 4,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871866
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871878
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871864
+                        },
+                        {
+                            "instanceID": 568105584918871862
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871860
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 532,
+                                "minDrop": 80,
+                                "maxDrop": 160,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 8,
+                                "maxDrop": 16,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 635,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.25
+                            }
+                        ],
+                        "durability": 180,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871872
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 532,
+                                "minDrop": 10,
+                                "maxDrop": 25,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 90,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871868
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871880
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871864
+                        },
+                        {
+                            "instanceID": 568105584918871862
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871860
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 532,
+                                "minDrop": 60,
+                                "maxDrop": 140,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 5,
+                                "maxDrop": 14,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 635,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.25
+                            }
+                        ],
+                        "durability": 150,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871874
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 532,
+                                "minDrop": 8,
+                                "maxDrop": 20,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 75,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871870
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871882
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871864
+                        },
+                        {
+                            "instanceID": 568105584918871862
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871860
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 532,
+                                "minDrop": 45,
+                                "maxDrop": 120,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 635,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.25
+                            }
+                        ],
+                        "durability": 110,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871876
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 532,
+                                "minDrop": 6,
+                                "maxDrop": 16,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 55,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 5,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871814
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871830
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871820
+                        },
+                        {
+                            "instanceID": 568105584918871822
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871812
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 552,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 572,
+                                "minDrop": 0,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 636,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.10000000149011612
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871824
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 552,
+                                "minDrop": 2,
+                                "maxDrop": 5,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871816
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871832
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871820
+                        },
+                        {
+                            "instanceID": 568105584918871822
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871812
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 552,
+                                "minDrop": 15,
+                                "maxDrop": 25,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 572,
+                                "minDrop": 0,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 636,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.10000000149011612
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871826
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 552,
+                                "minDrop": 2,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 15,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871818
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871834
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871820
+                        },
+                        {
+                            "instanceID": 568105584918871822
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871812
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 552,
+                                "minDrop": 10,
+                                "maxDrop": 20,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 572,
+                                "minDrop": 0,
+                                "maxDrop": 6,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 636,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.10000000149011612
+                            }
+                        ],
+                        "durability": 30,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871828
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 552,
+                                "minDrop": 2,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 10,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": 6,
+            "variants": [
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871838
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871854
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871844
+                        },
+                        {
+                            "instanceID": 568105584918871846
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871836
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 592,
+                                "minDrop": 20,
+                                "maxDrop": 40,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 4,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 612,
+                                "minDrop": 0,
+                                "maxDrop": 10,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 637,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.10000000149011612
+                            }
+                        ],
+                        "durability": 50,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871848
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 592,
+                                "minDrop": 2,
+                                "maxDrop": 5,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 20,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871840
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871856
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871812
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871836
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 592,
+                                "minDrop": 15,
+                                "maxDrop": 35,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 2,
+                                "maxDrop": 6,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 612,
+                                "minDrop": 0,
+                                "maxDrop": 8,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 637,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.10000000149011612
+                            }
+                        ],
+                        "durability": 40,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871850
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 592,
+                                "minDrop": 2,
+                                "maxDrop": 5,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 15,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                },
+                {
+                    "sprite": {
+                        "instanceID": 568105584918871842
+                    },
+                    "topSprite": {
+                        "instanceID": 568105584918871858
+                    },
+                    "LeavesSprites": [
+                        {
+                            "instanceID": 568105584918871812
+                        }
+                    ],
+                    "BarkSprite": {
+                        "instanceID": 568105584918871836
+                    },
+                    "stats": {
+                        "neededTool": 2,
+                        "drop": [
+                            {
+                                "item": 592,
+                                "minDrop": 10,
+                                "maxDrop": 30,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 82,
+                                "minDrop": 1,
+                                "maxDrop": 4,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 612,
+                                "minDrop": 0,
+                                "maxDrop": 6,
+                                "chance": 0.0
+                            },
+                            {
+                                "item": 637,
+                                "minDrop": 1,
+                                "maxDrop": 2,
+                                "chance": 0.10000000149011612
+                            }
+                        ],
+                        "durability": 30,
+                        "collider": {
+                            "center": {
+                                "x": 0.0,
+                                "y": 1.0199999809265137,
+                                "z": 0.0
+                            },
+                            "radius": 0.4000000059604645,
+                            "height": 2.049999952316284,
+                            "direction": 1
+                        }
+                    },
+                    "stump": {
+                        "sprite": {
+                            "instanceID": 568105584918871852
+                        },
+                        "neededTool": 3,
+                        "drop": [
+                            {
+                                "item": 592,
+                                "minDrop": 2,
+                                "maxDrop": 5,
+                                "chance": 0.0
+                            }
+                        ],
+                        "durability": 10,
+                        "worldScale": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 1.0
+                        },
+                        "collider": {
+                            "center": {
+                                "x": -0.029999999329447748,
+                                "y": 0.0,
+                                "z": -0.07000000029802323
+                            },
+                            "size": {
+                                "x": 0.8999999761581421,
+                                "y": 0.6499999761581421,
+                                "z": 0.949999988079071
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}}

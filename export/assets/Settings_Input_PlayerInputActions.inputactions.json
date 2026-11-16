@@ -1,0 +1,956 @@
+{"_type":"UnityEngine.InputSystem.InputActionAsset","_path":"Assets/Project/Settings/Input/PlayerInputActions.inputactions","data":{
+    "m_ActionMaps": [
+        {
+            "m_Name": "Gameplay",
+            "m_Id": "3abe853e-1723-48e0-8190-b704349295e0",
+            "m_Asset": {
+                "instanceID": 568105584918791088
+            },
+            "m_Actions": [
+                {
+                    "m_Name": "Move",
+                    "m_Type": 0,
+                    "m_ExpectedControlType": "Vector2",
+                    "m_Id": "3c810136-5910-4a22-b29d-5c00527bfe11",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 1,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Jump",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "719e856f-72ee-4067-b59d-0126b5cabda3",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Sprint",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "145435cb-5457-4195-b7e1-3183945f92e5",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Crouch",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "9b06a39d-cb10-4545-bf6e-146c5feb1b44",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Inv_Scroll",
+                    "m_Type": 0,
+                    "m_ExpectedControlType": "Axis",
+                    "m_Id": "bf1b8e94-9385-4fe6-a87f-79d2e00038a0",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 1,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Chat",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "05837481-8243-4cc3-b092-ef212fee32c7",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Enter",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "ed02403b-8f6b-4652-a25a-4b0625a79a98",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Cam_Rotate",
+                    "m_Type": 0,
+                    "m_ExpectedControlType": "Axis",
+                    "m_Id": "bba7749b-efba-4a3a-b481-8b79b43b733b",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 1,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Cam_Zoom",
+                    "m_Type": 0,
+                    "m_ExpectedControlType": "Axis",
+                    "m_Id": "d314c5b5-874a-4b70-b923-f401cca6103f",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 1,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "InventOpen",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "9e1dbec1-9ad3-4623-a360-38c1191d9669",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "InventSlotSwitch",
+                    "m_Type": 0,
+                    "m_ExpectedControlType": "Integer",
+                    "m_Id": "2b7c30ff-5eb0-4add-a0d3-30bb93ddb841",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 1,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Escape",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "83eef03a-7198-4c52-b8bc-eba2e8f9564a",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "LeftMouse",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "3555771d-95aa-4345-98de-a713b95c0994",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "RightMouse",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "73be0109-2b52-48b6-be88-31fcd3abdf86",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "MiddleMouse",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "a9814913-e064-4e41-8673-e27d63390eb0",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "CursorMove",
+                    "m_Type": 0,
+                    "m_ExpectedControlType": "Vector2",
+                    "m_Id": "03dc44a6-7704-4d17-8be2-90ac68d2a87a",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 1,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Info",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "ffffe611-67c7-4afb-a9c2-820de98c5527",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "MusicPanel",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "9dc577ae-ace1-44c4-b306-992fd1a40091",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Special_Alt",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "0e5c0fae-2da0-4307-b804-b0e1af516756",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Special_Ctrl",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "27626a61-bc70-4a3b-93bc-cceb0d0ed687",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Special_Shift",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "79c486c4-2020-47b1-9541-0b4a6f8a7bc2",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "ArrowUp",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "389ea21e-4071-43ec-bf30-04b590b166a0",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "ArrowDown",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "893b6bcc-e36c-4567-8636-1c8fcde548e5",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "Tab",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "06e8d543-74e3-41a4-b05e-40a25c012cee",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "CtrlZ",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "b82e601f-b05d-4515-b471-4656a7dcc7d4",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "B",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "6aea60fd-0657-4da8-bbf7-c91a3547e43a",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "E",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "eafbdf63-41de-48fc-962e-1c2babac24c8",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                },
+                {
+                    "m_Name": "I",
+                    "m_Type": 1,
+                    "m_ExpectedControlType": "",
+                    "m_Id": "5457d1a2-bf39-49e9-a580-b4c2f814e65c",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                }
+            ],
+            "m_Bindings": [
+                {
+                    "m_Name": "2D Vector",
+                    "m_Id": "472df6e6-c739-447f-9959-863877c1d951",
+                    "m_Path": "2DVector",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "Move",
+                    "m_Flags": 4
+                },
+                {
+                    "m_Name": "up",
+                    "m_Id": "3e53525a-2c30-48be-bd03-2f938d1c15e6",
+                    "m_Path": "<Keyboard>/w",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Move",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "down",
+                    "m_Id": "9fef0779-5215-4088-81f6-f630c84309a6",
+                    "m_Path": "<Keyboard>/s",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Move",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "left",
+                    "m_Id": "8ad4856f-421b-44a4-a772-1b9a016fb733",
+                    "m_Path": "<Keyboard>/a",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Move",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "right",
+                    "m_Id": "5d796fa5-7246-4399-a83f-32f6ad6e3753",
+                    "m_Path": "<Keyboard>/d",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Move",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "35d65056-25b4-492f-84cc-3081e4243c04",
+                    "m_Path": "<Gamepad>/leftStick",
+                    "m_Interactions": "",
+                    "m_Processors": "StickDeadzone(min=0.2),InvertVector2(invertX=false)",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Move",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "cc2b5c47-89a2-46e2-b894-eabd9877baf6",
+                    "m_Path": "<Keyboard>/space",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Jump",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "ef25266c-970a-4819-a8c3-e354c8d0be2d",
+                    "m_Path": "<Gamepad>/buttonNorth",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Jump",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "202486db-6949-4d69-a036-1342ddd8d3f0",
+                    "m_Path": "<Mouse>/scroll/y",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Inv_Scroll",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "1b9138d4-5a83-4f94-bde8-71e491faf79a",
+                    "m_Path": "<Gamepad>/dpad/y",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Inv_Scroll",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "9a1d6ce4-ac03-43e1-8b18-5d5aadd7adc4",
+                    "m_Path": "<Mouse>/scroll/y",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Cam_Rotate",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "53bb95c7-5ca5-4899-be7d-51fd7acdc88d",
+                    "m_Path": "<Mouse>/scroll/y",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Cam_Zoom",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "397a3b56-5aaa-4393-b2a1-03e0c6c7f51c",
+                    "m_Path": "<Gamepad>/dpad/y",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Cam_Zoom",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "0578da3a-1288-4747-a04a-6ceffa230199",
+                    "m_Path": "<Keyboard>/alt",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Special_Alt",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "c8db82e9-142f-40a0-9e32-0ad248687b11",
+                    "m_Path": "<Gamepad>/leftStickPress",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Special_Alt",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "b9779fa1-b003-46cd-b566-9f11578bccf8",
+                    "m_Path": "<Keyboard>/ctrl",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Special_Ctrl",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "9cf2622f-dc02-41fb-b620-b85b39a7563e",
+                    "m_Path": "<Keyboard>/shift",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Special_Shift",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "109a5022-5e22-433a-922e-1e708a3b88b6",
+                    "m_Path": "<Gamepad>/buttonSouth",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Special_Shift",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "d8cd497b-490f-472f-a3dd-83569b2d917b",
+                    "m_Path": "<Keyboard>/e",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "InventOpen",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "de4d2886-a5c9-4485-86cc-f86987caacb0",
+                    "m_Path": "<Gamepad>/buttonEast",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "InventOpen",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "f832e10a-648b-477f-baed-423ba5ad37e6",
+                    "m_Path": "<Keyboard>/escape",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Escape",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "5ed6e92f-b150-4ab1-b83c-afc3e4a83991",
+                    "m_Path": "<Gamepad>/rightStickPress",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Escape",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "71970825-3798-4b09-abf1-c644d7565153",
+                    "m_Path": "<Mouse>/leftButton",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "LeftMouse",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "3feb0879-4d5d-4681-9b99-0bd9c8c8e356",
+                    "m_Path": "<Mouse>/rightButton",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "RightMouse",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "eb58eaa6-43f0-43f7-b328-4f28fc3419c3",
+                    "m_Path": "<Gamepad>/rightShoulder",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "RightMouse",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "2119372d-527c-4ab5-82a6-9451d339354c",
+                    "m_Path": "<Gamepad>/rightStick",
+                    "m_Interactions": "",
+                    "m_Processors": "InvertVector2(invertX=false)",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "CursorMove",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "70eae7f1-a30b-4b25-b89e-906feb45a04a",
+                    "m_Path": "<Keyboard>/t",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Chat",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "One Modifier",
+                    "m_Id": "552db20d-163a-4b17-8082-a4595feaf6d5",
+                    "m_Path": "OneModifier",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "Chat",
+                    "m_Flags": 4
+                },
+                {
+                    "m_Name": "modifier",
+                    "m_Id": "908eab4c-567f-4f63-89d1-1145e4fce471",
+                    "m_Path": "<Gamepad>/leftStickPress",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Chat",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "binding",
+                    "m_Id": "60f82888-b745-4af5-8fc8-947bc7d5b235",
+                    "m_Path": "<Gamepad>/buttonNorth",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Chat",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "3a496a3e-3233-4528-bcf0-86012931d3d7",
+                    "m_Path": "<Keyboard>/f1",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Info",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "One Modifier",
+                    "m_Id": "41158b9d-1160-4919-9f47-04f3af5bc1d4",
+                    "m_Path": "OneModifier",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "Info",
+                    "m_Flags": 4
+                },
+                {
+                    "m_Name": "modifier",
+                    "m_Id": "90ebb459-cb71-4eee-85bf-4eeedff4ae6a",
+                    "m_Path": "<Gamepad>/leftStickPress",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Info",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "binding",
+                    "m_Id": "f35cdbfa-ca09-47d0-a5f0-89cabcaae08e",
+                    "m_Path": "<Gamepad>/buttonEast",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Info",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "a0168a64-40a8-4ac0-994a-4a944bc6b7d7",
+                    "m_Path": "<Keyboard>/1",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "3353caa4-3265-4102-9e20-d8edb556617e",
+                    "m_Path": "<Keyboard>/2",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "4300abb1-6ff1-486f-9800-806a582d0d36",
+                    "m_Path": "<Keyboard>/3",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "95b92133-5b0b-4513-ac80-a2672548e522",
+                    "m_Path": "<Keyboard>/4",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "224eb017-752d-4396-a460-79b3edd29c09",
+                    "m_Path": "<Keyboard>/5",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "dbe39250-1e64-439b-818b-bac6d1bc98b7",
+                    "m_Path": "<Keyboard>/6",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "95907067-d3b2-4bcc-985e-fe2c5de165af",
+                    "m_Path": "<Keyboard>/7",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "c4f6ac53-cc8d-4b30-895b-0df58f99f8e7",
+                    "m_Path": "<Keyboard>/8",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "InventSlotSwitch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "e336a1ce-02e0-4404-a44a-58f8c9bed392",
+                    "m_Path": "<Keyboard>/capsLock",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Sprint",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "70ee2dc3-e992-4875-ab95-c7c86a2c5188",
+                    "m_Path": "<Keyboard>/shift",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Crouch",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "6106b52f-d18d-405c-8a31-c223bb5dfb3c",
+                    "m_Path": "<Keyboard>/f9",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "MusicPanel",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "a61d3eed-d5f9-4d60-9028-c3039cfa03cb",
+                    "m_Path": "<Keyboard>/enter",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Enter",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "19858469-7073-4b31-9820-46676b51a084",
+                    "m_Path": "<Keyboard>/upArrow",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "ArrowUp",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "2704aeaa-d645-432c-8b27-26125e71f38f",
+                    "m_Path": "<Keyboard>/downArrow",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "ArrowDown",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "5bd62cd8-de8d-4a65-be33-2ec7207b8638",
+                    "m_Path": "<Mouse>/middleButton",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "MiddleMouse",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "ac1d8d34-cb11-44c0-a042-cbddc6afc53f",
+                    "m_Path": "<Keyboard>/tab",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "Tab",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "e2dc9b64-7db2-4ee3-bf9d-f4536d670b64",
+                    "m_Path": "<Gamepad>/buttonSouth",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Gamepad",
+                    "m_Action": "Tab",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "One Modifier",
+                    "m_Id": "252a92ec-ffc4-40d7-b363-03392902c145",
+                    "m_Path": "OneModifier",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": "",
+                    "m_Action": "CtrlZ",
+                    "m_Flags": 4
+                },
+                {
+                    "m_Name": "modifier",
+                    "m_Id": "2170cc89-8170-42ac-9dd8-31bca6952507",
+                    "m_Path": "<Keyboard>/ctrl",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "CtrlZ",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "binding",
+                    "m_Id": "5c4eec06-7405-42bb-b662-d61ac141bc6c",
+                    "m_Path": "<Keyboard>/z",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "CtrlZ",
+                    "m_Flags": 8
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "2b07ad74-bf10-407b-9f2c-8c780d1feb4c",
+                    "m_Path": "<Keyboard>/b",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "B",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "2342d8a6-5b54-467d-84a0-fa896464675c",
+                    "m_Path": "<Keyboard>/e",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "E",
+                    "m_Flags": 0
+                },
+                {
+                    "m_Name": "",
+                    "m_Id": "31696f07-81c4-406d-8eeb-40aceffa5a99",
+                    "m_Path": "<Keyboard>/i",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard",
+                    "m_Action": "I",
+                    "m_Flags": 0
+                }
+            ]
+        },
+        {
+            "m_Name": "UI",
+            "m_Id": "3f88f68f-5f17-4756-82ac-a578e54a66ca",
+            "m_Asset": {
+                "instanceID": 568105584918791088
+            },
+            "m_Actions": [
+                {
+                    "m_Name": "Point",
+                    "m_Type": 2,
+                    "m_ExpectedControlType": "Vector2",
+                    "m_Id": "656d9f16-4a59-40cd-978c-d6f96a953210",
+                    "m_Processors": "",
+                    "m_Interactions": "",
+                    "m_SingletonActionBindings": [],
+                    "m_Flags": 0,
+                    "m_Priority": 0
+                }
+            ],
+            "m_Bindings": [
+                {
+                    "m_Name": "",
+                    "m_Id": "b2a3890d-e45f-44ef-91ff-e0e9fc97ae6d",
+                    "m_Path": "<Pointer>/position",
+                    "m_Interactions": "",
+                    "m_Processors": "",
+                    "m_Groups": ";Keyboard;Gamepad",
+                    "m_Action": "Point",
+                    "m_Flags": 0
+                }
+            ]
+        }
+    ],
+    "m_ControlSchemes": [
+        {
+            "m_Name": "Keyboard",
+            "m_BindingGroup": "Keyboard",
+            "m_DeviceRequirements": [
+                {
+                    "m_ControlPath": "<Keyboard>",
+                    "m_Flags": 0
+                },
+                {
+                    "m_ControlPath": "<Mouse>",
+                    "m_Flags": 0
+                }
+            ]
+        },
+        {
+            "m_Name": "Gamepad",
+            "m_BindingGroup": "Gamepad",
+            "m_DeviceRequirements": [
+                {
+                    "m_ControlPath": "<Gamepad>",
+                    "m_Flags": 0
+                },
+                {
+                    "m_ControlPath": "<Joystick>",
+                    "m_Flags": 0
+                }
+            ]
+        }
+    ],
+    "m_IsProjectWide": false
+}}

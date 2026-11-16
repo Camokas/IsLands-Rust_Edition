@@ -1,0 +1,675 @@
+{"_type":"UnityEngine.Localization.Tables.StringTable","_path":"Assets/Project/Localization/Items_ru.asset","data":{
+    "m_LocaleId": {
+        "m_Code": "ru"
+    },
+    "m_SharedData": {
+        "instanceID": 0
+    },
+    "m_Metadata": {
+        "m_Items": []
+    },
+    "m_TableData": [
+        {
+            "m_Id": 5906831450116,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450117,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450122,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450154,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450123,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450172,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450152,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450171,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450151,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450132,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450131,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450133,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450134,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450119,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450118,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450120,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450121,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450211,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450180,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450112,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450114,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450176,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450143,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450165,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450140,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450164,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450173,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450174,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450183,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450182,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450177,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450178,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450115,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450153,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450147,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450168,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450148,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450169,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450142,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450188,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450197,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450202,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450141,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450187,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450125,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450155,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450126,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450156,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450136,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450160,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450137,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450138,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450162,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450128,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450129,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450158,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450130,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450159,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450150,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450190,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450203,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450146,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450189,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450124,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450184,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450135,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450186,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450127,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450185,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450196,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450139,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450205,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450113,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450192,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450209,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450193,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450210,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450207,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450206,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450179,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450191,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450195,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450201,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450194,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450199,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450198,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450200,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450204,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450149,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450170,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450145,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450167,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450144,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        },
+        {
+            "m_Id": 5906831450166,
+            "m_Localized": "",
+            "m_Metadata": {
+                "m_Items": []
+            }
+        }
+    ],
+    "references": {
+        "version": 2,
+        "RefIds": []
+    }
+}}

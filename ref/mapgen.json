@@ -1,0 +1,111 @@
+{
+    "width": 256,
+    "height": 256,
+    "dotSize": 1,
+    "filterMode": 0,
+    "wrapMode": 1,
+    "frequency": 0.054999999701976779,
+    "distanceFunc": 0,
+    "jitter": 0.5,
+    "nonMaxRadius": 1,
+    "minPeak": 0.8500000238418579,
+    "maxDots": 0,
+    "stride": 1,
+    "colors": [
+        {
+            "name": "White",
+            "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+            },
+            "baseChance": 0.800000011920929,
+            "noiseFactor": 0.0,
+            "ringCount": 3,
+            "satellitesOnFirstRing": 7,
+            "satellitesCountMul": 0.699999988079071,
+            "minSatellitesPerRing": 3,
+            "ringSpacingPx": 8.0,
+            "ringRadiusJitterPx": 1.0,
+            "angleJitter": 0.20000000298023225,
+            "ringSizeFalloff": 0.6000000238418579
+        },
+        {
+            "name": "Yellow",
+            "color": {
+                "r": 255,
+                "g": 255,
+                "b": 0,
+                "a": 255
+            },
+            "baseChance": 0.25,
+            "noiseFactor": 0.0,
+            "ringCount": 2,
+            "satellitesOnFirstRing": 8,
+            "satellitesCountMul": 0.699999988079071,
+            "minSatellitesPerRing": 3,
+            "ringSpacingPx": 4.0,
+            "ringRadiusJitterPx": 1.0,
+            "angleJitter": 0.15000000596046449,
+            "ringSizeFalloff": 0.699999988079071
+        },
+        {
+            "name": "Turquoise",
+            "color": {
+                "r": 0,
+                "g": 255,
+                "b": 128,
+                "a": 255
+            },
+            "baseChance": 0.25,
+            "noiseFactor": 0.0,
+            "ringCount": 1,
+            "satellitesOnFirstRing": 5,
+            "satellitesCountMul": 0.699999988079071,
+            "minSatellitesPerRing": 3,
+            "ringSpacingPx": 5.0,
+            "ringRadiusJitterPx": 1.0,
+            "angleJitter": 0.20000000298023225,
+            "ringSizeFalloff": 0.25
+        },
+        {
+            "name": "Light Blue",
+            "color": {
+                "r": 128,
+                "g": 255,
+                "b": 255,
+                "a": 255
+            },
+            "baseChance": 0.15000000596046449,
+            "noiseFactor": 0.0,
+            "ringCount": 3,
+            "satellitesOnFirstRing": 8,
+            "satellitesCountMul": 0.25,
+            "minSatellitesPerRing": 1,
+            "ringSpacingPx": 8.0,
+            "ringRadiusJitterPx": 1.0,
+            "angleJitter": 0.20000000298023225,
+            "ringSizeFalloff": 0.25
+        }
+    ],
+    "biomeSeedOffset": 100003,
+    "biomeFrequency": 0.019999999552965165,
+    "biomeNoiseType": 0,
+    "useBiomeDifficultyRings": true,
+    "ringAssignmentJitter01": 0.0,
+    "ringJitterSeedOffset": 700001,
+    "highlightStartIsland": true,
+    "startBiomeColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+    },
+    "anchorBrightestToCenter": true,
+    "baseNoiseOffsetPx": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "regenerateOnValidate": false
+}
