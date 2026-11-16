@@ -10,8 +10,8 @@ use islands::daynight::ClockRole;
 use islands::sky::SkyState;
 use islands::text;
 use islands::flora::{load_all_protos, trees_for_chunk, FloraProto};
-use islands::structures::Occupancy;
-use islands::tree_visual::{instance_batches, load_visuals, LocalMesh, TreeBatch};
+use islands::structures::{structures_for_chunk, Occupancy};
+use islands::tree_visual::{instance_batches, load_all_visuals, LocalMesh, TreeBatch};
 use islands::weather::NetRole;
 use islands::world::WorldGenConfig;
 use std::collections::{HashMap, HashSet};
@@ -196,7 +196,7 @@ impl App {
         // worker threads
         let (req_tx, req_rx) = channel::<Request>();
         let (built_tx, built_rx) = channel::<Built>();
-        let visuals = Arc::new(load_visuals(include_str!("../../data/trees_visual.json")));
+        let visuals = Arc::new(load_all_visuals());
         let protos = Arc::new(load_all_protos(include_str!("../../data/flora_protos.json")));
         let req_rx = Arc::new(Mutex::new(req_rx));
         let workers = std::thread::available_parallelism().map(|n| n.get().saturating_sub(1).max(1)).unwrap_or(2);
@@ -864,14 +864,22 @@ fn overlay_quad(win_w: u32, win_h: u32, tex_w: u32, tex_h: u32) -> [[f32; 4]; 6]
 /// Trees of chunk (cx, cz) as world-space batches. Occupancy is per chunk: a column belongs to one chunk,
 /// so the result does not depend on the order in which chunks are generated.
 fn tree_batches_for(world: &World, protos: &[FloraProto], visuals: &HashMap<String, Vec<LocalMesh>>, cx: i32, cz: i32) -> Vec<TreeBatch> {
-    let spawns = trees_for_chunk(world, protos, &mut Occupancy::new(), cx, cz, world.seed);
+    // one occupancy for the chunk: trees first, then structures (as in the game)
+    let mut occ = Occupancy::new();
+    let trees = trees_for_chunk(world, protos, &mut occ, cx, cz, world.seed);
+    let structs = structures_for_chunk(world, protos, &mut occ, cx, cz, world.seed);
+    let placed: Vec<(usize, [f32; 3], f32, f32)> = trees
+        .iter()
+        .map(|s| (s.proto_index, s.pos, s.rot_y, s.scale))
+        .chain(structs.iter().map(|s| (s.proto_index, s.pos, s.rot_y, s.scale)))
+        .collect();
     let mut out: Vec<TreeBatch> = Vec::new();
-    for s in spawns {
-        let meshes = match visuals.get(&protos[s.proto_index].id) {
+    for (pi, pos, rot_y, scale) in placed {
+        let meshes = match visuals.get(&protos[pi].id) {
             Some(m) => m,
             None => continue,
         };
-        for b in instance_batches(meshes, s.pos, s.rot_y, s.scale) {
+        for b in instance_batches(meshes, pos, rot_y, scale) {
             match out.iter_mut().find(|o| o.texture == b.texture) {
                 Some(o) => {
                     let base = o.verts.len() as u32;
@@ -884,7 +892,6 @@ fn tree_batches_for(world: &World, protos: &[FloraProto], visuals: &HashMap<Stri
     }
     out
 }
-
 /// Loads a tree texture (by asset path) into a bind group of the sprite layout.
 fn load_tree_texture(device: &wgpu::Device, queue: &wgpu::Queue, bgl: &wgpu::BindGroupLayout, globals_buf: &wgpu::Buffer, assets: &Assets, path: &str) -> Option<wgpu::BindGroup> {
     let entry = assets.textures.iter().find(|t| t.path == path)?;
@@ -922,7 +929,7 @@ fn load_tree_texture(device: &wgpu::Device, queue: &wgpu::Queue, bgl: &wgpu::Bin
 /// Tree pipeline (textured sprite quads in world space, alpha cut, fog) and the tree textures.
 fn build_tree_gfx(device: &wgpu::Device, queue: &wgpu::Queue, format: wgpu::TextureFormat, globals_buf: &wgpu::Buffer, sprite: &SpriteGpu, assets: Option<&Assets>) -> Option<TreeGfx> {
     let assets = assets?;
-    let visuals = load_visuals(include_str!("../../data/trees_visual.json"));
+    let visuals = load_all_visuals();
     let mut paths: Vec<String> = visuals.values().flat_map(|v| v.iter().map(|m| m.texture.clone())).collect();
     paths.sort();
     paths.dedup();

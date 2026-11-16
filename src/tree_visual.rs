@@ -18,6 +18,9 @@ pub struct SpriteRenderer {
     pub pos: [f32; 3],
     pub rot: [f32; 4],
     pub scale: [f32; 3],
+    /// Row-major 4x4 matrix from the renderer up to the prefab root (structures only).
+    #[serde(default)]
+    pub matrix: Option<Vec<f32>>,
 }
 
 #[derive(Deserialize, Debug)]
@@ -54,6 +57,12 @@ pub struct TreeBatch {
 
 /// Transforms sprite-local vertices exactly like `Matrix4x4.TRS(renderer.localPosition, localRotation, localScale)`.
 fn to_local(r: &SpriteRenderer, v: [f32; 2]) -> [f32; 3] {
+    if let Some(m) = &r.matrix {
+        let x = m[0] * v[0] + m[1] * v[1] + m[3];
+        let y = m[4] * v[0] + m[5] * v[1] + m[7];
+        let z = m[8] * v[0] + m[9] * v[1] + m[11];
+        return [x, y, z];
+    }
     let q = Quat::from_xyzw(r.rot[0], r.rot[1], r.rot[2], r.rot[3]);
     let s = Vec3::new(r.scale[0] * v[0], r.scale[1] * v[1], 0.0);
     let p = q * s + Vec3::from_array(r.pos);
@@ -73,6 +82,13 @@ fn local_mesh(r: &SpriteRenderer) -> LocalMesh {
 /// Texture key used by the renderer: the asset path as exported by Unity.
 pub fn texture_key(asset_path: &str) -> String {
     asset_path.to_string()
+}
+
+/// Visuals of trees, cacti and structures (ore, mushroom, bones, potato) in one map keyed by prototype id.
+pub fn load_all_visuals() -> HashMap<String, Vec<LocalMesh>> {
+    let mut all = load_visuals(include_str!("../data/trees_visual.json"));
+    all.extend(load_visuals(include_str!("../data/structs_visual.json")));
+    all
 }
 
 /// Local meshes per prototype id (main sprite first, then the top sprite).
