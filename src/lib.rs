@@ -24,3 +24,4 @@ pub mod player_stats;
 pub mod daynight;
 pub mod weather;
 pub mod sky;
+pub mod text;

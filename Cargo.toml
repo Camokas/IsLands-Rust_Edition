@@ -6,6 +6,7 @@ description = "Islands (Rust port) - base game, 1:1 world generation"
 
 [dependencies]
 bytemuck = "1.25.2"
+fontdue = "0.9"
 glam = "0.34.3"
 png = "0.18.1"
 pollster = "1.0.1"

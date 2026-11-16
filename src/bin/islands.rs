@@ -6,6 +6,7 @@ use islands::mapgen::MapGenConfig;
 use islands::mesher::{mesh_chunk, Vertex};
 use islands::player::{Player, FIXED_DT, MOVE_SPEED};
 use islands::store::World;
+use islands::text;
 use islands::world::WorldGenConfig;
 use std::collections::{HashMap, HashSet};
 use std::sync::mpsc::{channel, Receiver, Sender};
@@ -50,7 +51,28 @@ struct Gfx {
     depth: wgpu::TextureView,
     sprite: SpriteGpu,
     char_atlas: Option<AtlasGpu>,
+    overlay: Option<OverlayGpu>,
 }
+
+/// Screen-space HUD text: one pre-rasterised texture drawn as a quad in the top-left corner.
+struct OverlayGpu {
+    pipeline: wgpu::RenderPipeline,
+    bind_group: wgpu::BindGroup,
+    vb: wgpu::Buffer,
+    tex_w: u32,
+    tex_h: u32,
+}
+
+/// Text shown in the HUD (Russian first, English second). Kept short so it fits a 1280-px window.
+const HUD_LINES: &[&str] = &[
+    "Islands - Rust Edition v0.2.1",
+    "Оригинал: Islands 0.5.4 Alpha (Unity)",
+    "WASD - ходьба   Space - прыжок   Esc - выход",
+    "ЛКМ / ПКМ - камера   Колесо - приближение",
+];
+const HUD_PIXEL_SIZE: f32 = 16.0;
+const HUD_SCALE: f32 = 2.0;
+const HUD_MARGIN: f32 = 16.0;
 
 #[repr(C)]
 #[derive(Clone, Copy, bytemuck::Pod, bytemuck::Zeroable)]
@@ -236,7 +258,8 @@ impl App {
         let sprite = create_sprite_pipeline(&device, format);
         let char_atlas = self.assets.as_ref().and_then(|a| load_atlas(&device, &queue, &sprite, &globals_buf, a, "Art_Sprites_Player_CharFullSprite.png"));
 
-        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas });
+        let overlay = build_overlay(&device, &queue, format);
+        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas, overlay });
     }
 
     fn stream_chunks(&mut self) {
@@ -359,6 +382,9 @@ impl App {
             sun_dir: [0.35, 0.85, 0.40, 0.45],
         };
         gfx.queue.write_buffer(&gfx.globals_buf, 0, bytemuck::bytes_of(&globals));
+        if let Some(ov) = &gfx.overlay {
+            gfx.queue.write_buffer(&ov.vb, 0, bytemuck::cast_slice(&overlay_quad(w, h, ov.tex_w, ov.tex_h)));
+        }
 
         let frame = match gfx.surface.get_current_texture() {
             wgpu::CurrentSurfaceTexture::Success(f) | wgpu::CurrentSurfaceTexture::Suboptimal(f) => f,
@@ -406,6 +432,12 @@ impl App {
                 pass.set_vertex_buffer(0, p.vb.slice(..));
                 pass.set_index_buffer(p.ib.slice(..), wgpu::IndexFormat::Uint32);
                 pass.draw_indexed(0..p.index_count, 0, 0..1);
+            }
+            if let Some(ov) = &gfx.overlay {
+                pass.set_pipeline(&ov.pipeline);
+                pass.set_bind_group(0, &ov.bind_group, &[]);
+                pass.set_vertex_buffer(0, ov.vb.slice(..));
+                pass.draw(0..6, 0..1);
             }
         }
         gfx.queue.submit(Some(enc.finish()));
@@ -607,6 +639,147 @@ fn player_sprite_verts(assets: &Assets, player: &Player, facing: f32, cam_yaw: f
         c(x0, y0, u0, v0), c(x1, y0, u1, v0), c(x1, y1, u1, v1),
         c(x0, y0, u0, v0), c(x1, y1, u1, v1), c(x0, y1, u0, v1),
     ])
+}
+
+/// Loads `Fixedsys.ttf` from `assets/` next to the exe (release), or from the crate (dev runs).
+fn load_hud_font() -> Option<fontdue::Font> {
+    let mut candidates = Vec::new();
+    if let Ok(exe) = std::env::current_exe() {
+        if let Some(dir) = exe.parent() {
+            candidates.push(dir.join("assets").join("Fixedsys.ttf"));
+        }
+    }
+    candidates.push(std::path::PathBuf::from(concat!(env!("CARGO_MANIFEST_DIR"), "/assets/Fixedsys.ttf")));
+    for p in candidates {
+        if let Ok(bytes) = std::fs::read(&p) {
+            match text::load_font(&bytes) {
+                Ok(f) => return Some(f),
+                Err(e) => eprintln!("font {}: {e}", p.display()),
+            }
+        }
+    }
+    eprintln!("HUD font not found, HUD text disabled");
+    None
+}
+
+/// Rasterises HUD text once and uploads it as an RGBA texture with its own pipeline.
+fn build_overlay(device: &wgpu::Device, queue: &wgpu::Queue, format: wgpu::TextureFormat) -> Option<OverlayGpu> {
+    let font = load_hud_font()?;
+    let bmp = text::rasterize_lines(&font, HUD_PIXEL_SIZE, HUD_LINES, 4);
+    let size = wgpu::Extent3d { width: bmp.width, height: bmp.height, depth_or_array_layers: 1 };
+    let tex = device.create_texture(&wgpu::TextureDescriptor {
+        label: Some("hud text"),
+        size,
+        mip_level_count: 1,
+        sample_count: 1,
+        dimension: wgpu::TextureDimension::D2,
+        format: wgpu::TextureFormat::Rgba8Unorm,
+        usage: wgpu::TextureUsages::TEXTURE_BINDING | wgpu::TextureUsages::COPY_DST,
+        view_formats: &[],
+    });
+    queue.write_texture(
+        wgpu::TexelCopyTextureInfo { texture: &tex, mip_level: 0, origin: wgpu::Origin3d::ZERO, aspect: wgpu::TextureAspect::All },
+        &bmp.rgba,
+        wgpu::TexelCopyBufferLayout { offset: 0, bytes_per_row: Some(bmp.width * 4), rows_per_image: Some(bmp.height) },
+        size,
+    );
+    let view = tex.create_view(&wgpu::TextureViewDescriptor::default());
+    let sampler = device.create_sampler(&wgpu::SamplerDescriptor {
+        mag_filter: wgpu::FilterMode::Nearest,
+        min_filter: wgpu::FilterMode::Nearest,
+        ..Default::default()
+    });
+    let bgl = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
+        label: Some("hud bgl"),
+        entries: &[
+            wgpu::BindGroupLayoutEntry {
+                binding: 0,
+                visibility: wgpu::ShaderStages::FRAGMENT,
+                ty: wgpu::BindingType::Texture { sample_type: wgpu::TextureSampleType::Float { filterable: true }, view_dimension: wgpu::TextureViewDimension::D2, multisampled: false },
+                count: None,
+            },
+            wgpu::BindGroupLayoutEntry {
+                binding: 1,
+                visibility: wgpu::ShaderStages::FRAGMENT,
+                ty: wgpu::BindingType::Sampler(wgpu::SamplerBindingType::Filtering),
+                count: None,
+            },
+        ],
+    });
+    let bind_group = device.create_bind_group(&wgpu::BindGroupDescriptor {
+        label: Some("hud bg"),
+        layout: &bgl,
+        entries: &[
+            wgpu::BindGroupEntry { binding: 0, resource: wgpu::BindingResource::TextureView(&view) },
+            wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::Sampler(&sampler) },
+        ],
+    });
+    let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor { label: Some("overlay"), source: wgpu::ShaderSource::Wgsl(include_str!("../overlay.wgsl").into()) });
+    let layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor { label: None, bind_group_layouts: &[Some(&bgl)], immediate_size: 0 });
+    let pipeline = device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
+        label: Some("overlay pipeline"),
+        layout: Some(&layout),
+        vertex: wgpu::VertexState {
+            module: &shader,
+            entry_point: Some("vs_main"),
+            compilation_options: Default::default(),
+            buffers: &[Some(wgpu::VertexBufferLayout {
+                array_stride: 16,
+                step_mode: wgpu::VertexStepMode::Vertex,
+                attributes: &wgpu::vertex_attr_array![0 => Float32x2, 1 => Float32x2],
+            })],
+        },
+        fragment: Some(wgpu::FragmentState {
+            module: &shader,
+            entry_point: Some("fs_main"),
+            compilation_options: Default::default(),
+            targets: &[Some(wgpu::ColorTargetState {
+                format,
+                blend: Some(wgpu::BlendState::ALPHA_BLENDING),
+                write_mask: wgpu::ColorWrites::ALL,
+            })],
+        }),
+        primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
+        // the HUD is drawn inside the world pass: always pass the depth test, never write depth
+        depth_stencil: Some(wgpu::DepthStencilState {
+            format: wgpu::TextureFormat::Depth32Float,
+            depth_write_enabled: Some(false),
+            depth_compare: Some(wgpu::CompareFunction::Always),
+            stencil: Default::default(),
+            bias: Default::default(),
+        }),
+        multisample: Default::default(),
+        multiview_mask: None,
+        cache: None,
+    });
+    let vb = device.create_buffer(&wgpu::BufferDescriptor {
+        label: Some("hud quad"),
+        size: (6 * 16) as u64,
+        usage: wgpu::BufferUsages::VERTEX | wgpu::BufferUsages::COPY_DST,
+        mapped_at_creation: false,
+    });
+    Some(OverlayGpu { pipeline, bind_group, vb, tex_w: bmp.width, tex_h: bmp.height })
+}
+
+/// Two triangles covering the HUD texture at the top-left corner, in NDC (x right, y up).
+/// Each vertex is [x, y, u, v].
+fn overlay_quad(win_w: u32, win_h: u32, tex_w: u32, tex_h: u32) -> [[f32; 4]; 6] {
+    let (ww, wh) = (win_w as f32, win_h as f32);
+    let x0 = HUD_MARGIN;
+    let y0 = HUD_MARGIN;
+    let x1 = x0 + tex_w as f32 * HUD_SCALE;
+    let y1 = y0 + tex_h as f32 * HUD_SCALE;
+    let nx = |px: f32| px / ww * 2.0 - 1.0;
+    let ny = |py: f32| 1.0 - py / wh * 2.0;
+    let (l, r, t, b) = (nx(x0), nx(x1), ny(y0), ny(y1));
+    [
+        [l, t, 0.0, 0.0],
+        [r, t, 1.0, 0.0],
+        [l, b, 0.0, 1.0],
+        [r, t, 1.0, 0.0],
+        [r, b, 1.0, 1.0],
+        [l, b, 0.0, 1.0],
+    ]
 }
 
 fn create_sprite_pipeline(device: &wgpu::Device, format: wgpu::TextureFormat) -> SpriteGpu {
