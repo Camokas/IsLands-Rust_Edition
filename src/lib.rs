@@ -13,3 +13,14 @@ pub mod mesher;
 pub mod store;
 pub mod player;
 pub mod assets;
+
+pub mod items;
+pub mod blockdb;
+pub mod crafting;
+pub mod inventory;
+pub mod interact;
+pub mod drops;
+pub mod player_stats;
+pub mod daynight;
+pub mod weather;
+pub mod sky;
