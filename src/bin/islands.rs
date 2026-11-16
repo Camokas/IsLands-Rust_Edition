@@ -9,7 +9,11 @@ use islands::store::World;
 use islands::daynight::ClockRole;
 use islands::sky::SkyState;
 use islands::text;
-use islands::flora::{load_all_protos, trees_for_chunk, FloraProto};
+use islands::flora::{explain_candidate, load_all_protos, trees_for_chunk, FloraProto};
+use islands::chat::{Chat, ChatEnv, Effect};
+use islands::chat_view;
+use islands::grass::{instances_for_chunk, load_grass_protos, GRASS_ATLAS_PNG, GRASS_RADIUS, INSTANCE_FLOATS};
+use islands::chunk::{DEPTH, WIDTH};
 use islands::structures::{structures_for_chunk, Occupancy};
 use islands::tree_visual::{instance_batches, load_all_visuals, LocalMesh, MatKind, TreeBatch};
 use islands::animator::{quadrant_from_yaw, Animator, Facing};
@@ -23,7 +27,7 @@ use wgpu::util::DeviceExt;
 use winit::application::ApplicationHandler;
 use winit::event::{ElementState, MouseButton, MouseScrollDelta, WindowEvent};
 use winit::event_loop::{ActiveEventLoop, ControlFlow, EventLoop};
-use winit::keyboard::{KeyCode, PhysicalKey};
+use winit::keyboard::{Key, KeyCode, NamedKey, PhysicalKey};
 use winit::window::{Window, WindowId};
 
 const BIOMES_JSON: &str = include_str!("../../data/biomes.json");
@@ -64,6 +68,8 @@ struct Gfx {
     char_atlas: Option<AtlasGpu>,
     overlay: Option<OverlayGpu>,
     tree: Option<TreeGfx>,
+    grass: Option<GrassGfx>,
+    chat: Option<ChatGfx>,
 }
 
 /// Screen-space HUD text: one pre-rasterised texture drawn as a quad in the top-left corner.
@@ -85,6 +91,8 @@ const HUD_LINES: &[&str] = &[
 const HUD_PIXEL_SIZE: f32 = 16.0;
 const HUD_SCALE: f32 = 2.0;
 const HUD_MARGIN: f32 = 16.0;
+
+const CHAT_MAX_FLORA_LINES: usize = 40;
 
 #[repr(C)]
 #[derive(Clone, Copy, bytemuck::Pod, bytemuck::Zeroable)]
@@ -116,6 +124,22 @@ struct Built {
     vertices: Vec<Vertex>,
     indices: Vec<u32>,
     trees: Vec<TreeBatch>,
+    /// grass instances, `INSTANCE_FLOATS` floats each
+    grass: Vec<f32>,
+}
+
+/// Grass instances of one chunk uploaded to the GPU.
+struct GrassGpuChunk {
+    vb: wgpu::Buffer,
+    count: u32,
+}
+
+/// Grass pipeline, the atlas bind group and the quad that every grass instance is drawn with.
+struct GrassGfx {
+    pipe: wgpu::RenderPipeline,
+    bind: wgpu::BindGroup,
+    quad_vb: wgpu::Buffer,
+    quad_ib: wgpu::Buffer,
 }
 
 /// Tree batch uploaded to the GPU for one chunk.
@@ -140,6 +164,7 @@ struct App {
     player: Player,
     chunks: HashMap<(i32, i32), GpuChunk>,
     tree_chunks: HashMap<(i32, i32), Vec<TreeGpuBatch>>,
+    grass_chunks: HashMap<(i32, i32), GrassGpuChunk>,
     pending: HashSet<(i32, i32)>,
     req_tx: Sender<Request>,
     built_rx: Receiver<Built>,
@@ -161,6 +186,9 @@ struct App {
     player_buf: Option<GpuChunk>,
     assets: Option<Assets>,
     facing: f32,
+    /// `>rust` chat: log, input line, history (T opens, Enter sends, Esc closes).
+    chat: Chat,
+    flora_protos: Vec<FloraProto>,
     /// Animator of the character (Sprite.controller) and its facing (PlayerSpriteManager).
     anim: Option<Animator>,
     face: Facing,
@@ -207,6 +235,7 @@ impl App {
         let (built_tx, built_rx) = channel::<Built>();
         let visuals = Arc::new(load_all_visuals());
         let protos = Arc::new(load_all_protos(include_str!("../../data/flora_protos.json")));
+        let grass_protos = Arc::new(load_grass_protos(include_str!("../../data/flora_protos.json"), include_str!("../../data/grass_protos.json")));
         let req_rx = Arc::new(Mutex::new(req_rx));
         let workers = std::thread::available_parallelism().map(|n| n.get().saturating_sub(1).max(1)).unwrap_or(2);
         for _ in 0..workers {
@@ -215,6 +244,7 @@ impl App {
             let w = world.clone();
             let vis = visuals.clone();
             let pro = protos.clone();
+            let gpro = grass_protos.clone();
             std::thread::spawn(move || loop {
                 let r = { rx.lock().unwrap().recv() };
                 let r = match r { Ok(r) => r, Err(_) => break };
@@ -226,7 +256,8 @@ impl App {
                     None => (Vec::new(), Vec::new()),
                 };
                 let trees = tree_batches_for(&w, &pro, &vis, r.cx, r.cz);
-                if tx.send(Built { cx: r.cx, cz: r.cz, vertices, indices, trees }).is_err() {
+                let grass = instances_for_chunk(&w, &gpro, r.cx, r.cz, w.seed);
+                if tx.send(Built { cx: r.cx, cz: r.cz, vertices, indices, trees, grass }).is_err() {
                     break;
                 }
             });
@@ -238,6 +269,7 @@ impl App {
             player,
             chunks: HashMap::new(),
             tree_chunks: HashMap::new(),
+            grass_chunks: HashMap::new(),
             pending: HashSet::new(),
             req_tx,
             built_rx,
@@ -259,6 +291,8 @@ impl App {
             player_buf: None,
             assets: Assets::locate().and_then(|d| Assets::load(&d)),
             facing: 0.0,
+            chat: Chat::new(),
+            flora_protos: load_all_protos(include_str!("../../data/flora_protos.json")),
             anim: None,
             face: Facing::new(),
             anim_time: 0.0,
@@ -305,7 +339,9 @@ impl App {
 
         let overlay = build_overlay(&device, &queue, format);
         let tree = build_tree_gfx(&device, &queue, format, &globals_buf, &sprite, self.assets.as_ref());
-        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas, overlay, tree });
+        let grass = build_grass_gfx(&device, &queue, format, &globals_buf, &sprite, self.assets.as_ref());
+        let chat = build_chat_gfx(&device, format);
+        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas, overlay, tree, grass, chat: Some(chat) });
     }
 
     fn stream_chunks(&mut self) {
@@ -338,6 +374,7 @@ impl App {
             let keep = r + 2;
             self.chunks.retain(|&(x, z), _| (x - pcx).abs() <= keep && (z - pcz).abs() <= keep);
             self.tree_chunks.retain(|&(x, z), _| (x - pcx).abs() <= keep && (z - pcz).abs() <= keep);
+            self.grass_chunks.retain(|&(x, z), _| (x - pcx).abs() <= keep && (z - pcz).abs() <= keep);
             self.world.forget_far(pcx, pcz, keep + 2);
         }
     }
@@ -357,6 +394,12 @@ impl App {
                 tb.push(TreeGpuBatch { texture: t.texture.clone(), kind: t.kind, vb, ib, count: t.idx.len() as u32 });
             }
             self.tree_chunks.insert((b.cx, b.cz), tb);
+            if b.grass.is_empty() {
+                self.grass_chunks.remove(&(b.cx, b.cz));
+            } else {
+                let vb = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: Some("grass chunk"), contents: bytemuck::cast_slice(&b.grass), usage: wgpu::BufferUsages::VERTEX });
+                self.grass_chunks.insert((b.cx, b.cz), GrassGpuChunk { vb, count: (b.grass.len() / INSTANCE_FLOATS) as u32 });
+            }
             if !b.indices.is_empty() {
                 let vb = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
                     label: None,
@@ -379,6 +422,7 @@ impl App {
     }
 
     fn physics(&mut self, dt: f32) {
+        self.chat.tick(dt);
         self.accum += dt.min(0.1);
         let fwd = (self.keys.contains(&KeyCode::KeyW) as i32 - self.keys.contains(&KeyCode::KeyS) as i32) as f32;
         let right = (self.keys.contains(&KeyCode::KeyD) as i32 - self.keys.contains(&KeyCode::KeyA) as i32) as f32;
@@ -424,6 +468,7 @@ impl App {
     fn render(&mut self) {
         let (w, h) = match &self.gfx { Some(g) => (g.config.width, g.config.height), None => return };
         if w == 0 || h == 0 { return; }
+        self.prepare_chat(w, h);
 
         let now = Instant::now();
         let dt = (now - self.last_frame).as_secs_f32();
@@ -531,6 +576,24 @@ impl App {
                     }
                 }
             }
+            if let Some(gg) = &gfx.grass {
+                pass.set_pipeline(&gg.pipe);
+                pass.set_bind_group(0, &gg.bind, &[]);
+                pass.set_vertex_buffer(0, gg.quad_vb.slice(..));
+                pass.set_index_buffer(gg.quad_ib.slice(..), wgpu::IndexFormat::Uint32);
+                let (px, pz) = (self.player.pos[0], self.player.pos[2]);
+                let r2 = GRASS_RADIUS * GRASS_RADIUS;
+                for (&(cx, cz), c) in &self.grass_chunks {
+                    // GrassGPUManager: chunk centre within the view distance of the player
+                    let dx = (cx as f32 + 0.5) * WIDTH as f32 - px;
+                    let dz = (cz as f32 + 0.5) * DEPTH as f32 - pz;
+                    if dx * dx + dz * dz > r2 {
+                        continue;
+                    }
+                    pass.set_vertex_buffer(1, c.vb.slice(..));
+                    pass.draw_indexed(0..6, 0, 0..c.count);
+                }
+            }
             if let (Some(sv), Some(at)) = (&sprite_vb, &gfx.char_atlas) {
                 pass.set_pipeline(&gfx.sprite.pipeline);
                 pass.set_bind_group(0, &at.bind_group, &[]);
@@ -546,6 +609,14 @@ impl App {
                 pass.set_bind_group(0, &ov.bind_group, &[]);
                 pass.set_vertex_buffer(0, ov.vb.slice(..));
                 pass.draw(0..6, 0..1);
+            }
+            if let Some(cg) = &gfx.chat {
+                if let Some(bg) = &cg.bind_group {
+                    pass.set_pipeline(&cg.pipeline);
+                    pass.set_bind_group(0, bg, &[]);
+                    pass.set_vertex_buffer(0, cg.vb.slice(..));
+                    pass.draw(0..6, 0..1);
+                }
             }
         }
         gfx.queue.submit(Some(enc.finish()));
@@ -582,6 +653,119 @@ impl App {
         gfx.char_atlas.as_ref()?;
         let verts = player_sprite_verts(self.assets.as_ref()?, self.anim.as_ref()?, &self.player, self.face.flip_x)?;
         Some(gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&verts), usage: wgpu::BufferUsages::VERTEX }))
+    }
+
+    /// Keys while the chat is open: typing goes to the input line, movement keys stay released.
+    fn chat_key(&mut self, event: &winit::event::KeyEvent) {
+        if let PhysicalKey::Code(code) = event.physical_key {
+            if event.state == ElementState::Released {
+                self.keys.remove(&code);
+                return;
+            }
+        }
+        if event.state != ElementState::Pressed {
+            return;
+        }
+        match &event.logical_key {
+            Key::Named(NamedKey::Escape) => self.chat.close(),
+            Key::Named(NamedKey::Enter) => self.chat_submit(),
+            Key::Named(NamedKey::Backspace) => self.chat.backspace(),
+            Key::Named(NamedKey::ArrowUp) => self.chat.history_up(),
+            Key::Named(NamedKey::ArrowDown) => self.chat.history_down(),
+            Key::Named(NamedKey::Tab) => self.chat.tab(),
+            _ => {
+                if let Some(text) = &event.text {
+                    for c in text.chars() {
+                        self.chat.type_char(c);
+                    }
+                }
+            }
+        }
+    }
+
+    /// Enter: sends the line (a `/rust` command or a local message) and applies the command's effects.
+    fn chat_submit(&mut self) {
+        let Some(text) = self.chat.submit() else { return };
+        let mut chat = std::mem::take(&mut self.chat);
+        let effects = chat.handle(&text, &*self);
+        self.chat = chat;
+        for fx in effects {
+            self.apply_effect(fx);
+        }
+    }
+
+    fn apply_effect(&mut self, fx: Effect) {
+        match fx {
+            Effect::Teleport { x, z, y } => {
+                let y = y.unwrap_or_else(|| {
+                    self.world.surface_y(x.floor() as i32, z.floor() as i32).map_or(80.0, |s| s as f32 + 1.0)
+                });
+                self.player = Player::new([x, y, z]);
+            }
+            Effect::SetTime(t) => self.sky.daynight.set_time_external01(t),
+            Effect::ClearLog => self.chat.lines.clear(),
+        }
+    }
+
+    /// Lays out the chat (log or feed) when its state changed and places it at the top centre of the screen.
+    fn prepare_chat(&mut self, win_w: u32, win_h: u32) {
+        let key = format!(
+            "{}|{}|{}|{:?}|{}|{:?}",
+            win_w,
+            self.chat.open,
+            self.chat.input,
+            self.chat.suggestions(),
+            self.chat.visible_texts().join("
+"),
+            self.chat.tab_index()
+        );
+        let Some(gfx) = self.gfx.as_mut() else { return };
+        let Some(cg) = gfx.chat.as_mut() else { return };
+        if key != cg.key {
+            cg.key = key;
+            cg.bind_group = None;
+            cg.tex_w = 0;
+            cg.tex_h = 0;
+            let bitmap = match cg.font.as_ref() {
+                Some(font) => chat_view::build(&self.chat, font, &mut cg.cache, win_w),
+                None => None,
+            };
+            if let Some(bmp) = bitmap {
+                let size = wgpu::Extent3d { width: bmp.width, height: bmp.height, depth_or_array_layers: 1 };
+                let tex = gfx.device.create_texture(&wgpu::TextureDescriptor {
+                    label: Some("chat"),
+                    size,
+                    mip_level_count: 1,
+                    sample_count: 1,
+                    dimension: wgpu::TextureDimension::D2,
+                    format: wgpu::TextureFormat::Rgba8Unorm,
+                    usage: wgpu::TextureUsages::TEXTURE_BINDING | wgpu::TextureUsages::COPY_DST,
+                    view_formats: &[],
+                });
+                gfx.queue.write_texture(
+                    wgpu::TexelCopyTextureInfo { texture: &tex, mip_level: 0, origin: wgpu::Origin3d::ZERO, aspect: wgpu::TextureAspect::All },
+                    &bmp.rgba,
+                    wgpu::TexelCopyBufferLayout { offset: 0, bytes_per_row: Some(bmp.width * 4), rows_per_image: Some(bmp.height) },
+                    size,
+                );
+                let view = tex.create_view(&wgpu::TextureViewDescriptor::default());
+                cg.bind_group = Some(gfx.device.create_bind_group(&wgpu::BindGroupDescriptor {
+                    label: Some("chat bg"),
+                    layout: &cg.bgl,
+                    entries: &[
+                        wgpu::BindGroupEntry { binding: 0, resource: wgpu::BindingResource::TextureView(&view) },
+                        wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::Sampler(&cg.sampler) },
+                    ],
+                }));
+                cg.tex_w = bmp.width;
+                cg.tex_h = bmp.height;
+            }
+        }
+        if cg.bind_group.is_some() {
+            let (x, y) = chat_view::origin(win_w, cg.tex_w);
+            let quad = pixel_quad(win_w, win_h, x, y, cg.tex_w as f32, cg.tex_h as f32);
+            gfx.queue.write_buffer(&cg.vb, 0, bytemuck::cast_slice(&quad));
+        }
     }
 
     fn update_player_marker(&mut self) {
@@ -913,6 +1097,12 @@ fn tree_batches_for(world: &World, protos: &[FloraProto], visuals: &HashMap<Stri
 /// Loads a tree texture (by asset path) into a bind group of the sprite layout.
 fn load_tree_texture(device: &wgpu::Device, queue: &wgpu::Queue, bgl: &wgpu::BindGroupLayout, globals_buf: &wgpu::Buffer, assets: &Assets, path: &str) -> Option<wgpu::BindGroup> {
     let entry = assets.textures.iter().find(|t| t.path == path)?;
+    load_texture_entry_bind(device, queue, bgl, globals_buf, assets, entry)
+}
+
+/// Uploads one exported texture and binds it with the globals (layout of the sprite, tree and grass pipelines).
+fn load_texture_entry_bind(device: &wgpu::Device, queue: &wgpu::Queue, bgl: &wgpu::BindGroupLayout, globals_buf: &wgpu::Buffer, assets: &Assets, entry: &islands::assets::TextureEntry) -> Option<wgpu::BindGroup> {
+    let path = entry.path.as_str();
     let file = std::fs::File::open(assets.texture_path(entry)).ok()?;
     let mut reader = png::Decoder::new(std::io::BufReader::new(file)).read_info().ok()?;
     let mut buf = vec![0u8; reader.output_buffer_size()?];
@@ -942,6 +1132,53 @@ fn load_tree_texture(device: &wgpu::Device, queue: &wgpu::Queue, bgl: &wgpu::Bin
             wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::TextureView(&view) },
         ],
     }))
+}
+
+/// Grass pipeline: the grass billboards (`grass.wgsl`) with the atlas, and the shared quad.
+fn build_grass_gfx(device: &wgpu::Device, queue: &wgpu::Queue, format: wgpu::TextureFormat, globals_buf: &wgpu::Buffer, sprite: &SpriteGpu, assets: Option<&Assets>) -> Option<GrassGfx> {
+    let assets = assets?;
+    let entry = assets.texture_by_png(GRASS_ATLAS_PNG)?;
+    let bind = load_texture_entry_bind(device, queue, &sprite.bgl, globals_buf, assets, entry)?;
+    let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor { label: Some("grass"), source: wgpu::ShaderSource::Wgsl(include_str!("../grass.wgsl").into()) });
+    let layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor { label: None, bind_group_layouts: &[Some(&sprite.bgl)], immediate_size: 0 });
+    // buffer 0: quad corner (3) and uv (2); buffer 1: per instance origin, basis columns, atlas rect (16 floats)
+    let quad_attrs = wgpu::vertex_attr_array![0 => Float32x3, 1 => Float32x2];
+    let inst_attrs = wgpu::vertex_attr_array![2 => Float32x3, 3 => Float32x3, 4 => Float32x3, 5 => Float32x3, 6 => Float32x4];
+    let pipe = device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
+        label: Some("grass pipeline"),
+        layout: Some(&layout),
+        vertex: wgpu::VertexState {
+            module: &shader,
+            entry_point: Some("vs_main"),
+            compilation_options: Default::default(),
+            buffers: &[
+                Some(wgpu::VertexBufferLayout { array_stride: 20, step_mode: wgpu::VertexStepMode::Vertex, attributes: &quad_attrs }),
+                Some(wgpu::VertexBufferLayout { array_stride: (INSTANCE_FLOATS * 4) as u64, step_mode: wgpu::VertexStepMode::Instance, attributes: &inst_attrs }),
+            ],
+        },
+        fragment: Some(wgpu::FragmentState {
+            module: &shader,
+            entry_point: Some("fs_grass"),
+            compilation_options: Default::default(),
+            targets: &[Some(wgpu::ColorTargetState { format, blend: None, write_mask: wgpu::ColorWrites::ALL })],
+        }),
+        primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
+        depth_stencil: Some(wgpu::DepthStencilState {
+            format: wgpu::TextureFormat::Depth32Float,
+            depth_write_enabled: Some(true),
+            depth_compare: Some(wgpu::CompareFunction::Less),
+            stencil: Default::default(),
+            bias: Default::default(),
+        }),
+        multisample: Default::default(),
+        multiview_mask: None,
+        cache: None,
+    });
+    // unit quad centred on the origin, as Unity's built-in Quad (the billboard pivot is its centre)
+    let quad: [f32; 20] = [-0.5, -0.5, 0.0, 0.0, 0.0, 0.5, -0.5, 0.0, 1.0, 0.0, -0.5, 0.5, 0.0, 0.0, 1.0, 0.5, 0.5, 0.0, 1.0, 1.0];
+    let quad_vb = device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: Some("grass quad"), contents: bytemuck::cast_slice(&quad), usage: wgpu::BufferUsages::VERTEX });
+    let quad_ib = device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: Some("grass quad indices"), contents: bytemuck::cast_slice(&[0u32, 1, 2, 2, 1, 3]), usage: wgpu::BufferUsages::INDEX });
+    Some(GrassGfx { pipe, bind, quad_vb, quad_ib })
 }
 
 /// Tree pipeline (textured sprite quads in world space, alpha cut, fog) and the tree textures.
@@ -1122,12 +1359,19 @@ impl ApplicationHandler for App {
                 }
             }
             WindowEvent::KeyboardInput { event, .. } => {
-                if let PhysicalKey::Code(code) = event.physical_key {
+                if self.chat.open {
+                    self.chat_key(&event);
+                } else if let PhysicalKey::Code(code) = event.physical_key {
                     match event.state {
                         ElementState::Pressed => {
                             if code == KeyCode::Escape { event_loop.exit(); }
-                            if code == KeyCode::Space && !event.repeat { self.jump_pressed = true; }
-                            self.keys.insert(code);
+                            if code == KeyCode::KeyT && !event.repeat {
+                                self.chat.open();
+                                self.keys.clear();
+                            } else {
+                                if code == KeyCode::Space && !event.repeat { self.jump_pressed = true; }
+                                self.keys.insert(code);
+                            }
                         }
                         ElementState::Released => { self.keys.remove(&code); }
                     }
@@ -1317,9 +1561,162 @@ fn screenshot(path: &str) {
     println!("saved {path}");
 }
 
+impl ChatEnv for App {
+    fn status(&self) -> Vec<String> {
+        let p = self.player.pos;
+        let v = self.player.vel;
+        let speed = (v[0] * v[0] + v[2] * v[2]).sqrt();
+        let (cx, cz) = ((p[0].floor() as i32).div_euclid(16), (p[2].floor() as i32).div_euclid(16));
+        let mut out = vec![
+            format!("pos {:.2} {:.2} {:.2}  chunk {cx} {cz}", p[0], p[1], p[2]),
+            format!("vel {:.2} {:.2} {:.2}  speed {:.2}  grounded {}", v[0], v[1], v[2], speed, self.player.grounded),
+            format!("facing: world side {}  view {}  flipX {}", self.face.world_side, self.face.visual, self.face.flip_x),
+        ];
+        if let Some(a) = &self.anim {
+            out.push(format!("anim: state {}  Velocity {:.2}  Side {:.2}  isFall {}", a.current_state(), a.get("Velocity"), a.get("Side"), a.get("isFall") > 0.5));
+        }
+        out
+    }
+
+    fn block(&self, x: i32, y: i32, z: i32) -> u8 {
+        self.world.block(x, y, z)
+    }
+
+    fn surface_y(&self, x: i32, z: i32) -> Option<i32> {
+        self.world.surface_y(x, z)
+    }
+
+    fn seed(&self) -> i32 {
+        self.world.seed
+    }
+
+    fn time01(&self) -> f32 {
+        self.sky.daynight.time01
+    }
+
+    fn streaming(&self) -> Vec<String> {
+        vec![
+            format!("chunks loaded {}  pending {}  islands {}", self.chunks.len(), self.pending.len(), self.world.island_count()),
+            format!("chunks with tree batches {}", self.tree_chunks.len()),
+        ]
+    }
+
+    fn flora(&self, x: i32, z: i32) -> Vec<String> {
+        let (cx, cz) = (x.div_euclid(16), z.div_euclid(16));
+        let mut out = vec![format!("column {x} {z} in chunk {cx} {cz}")];
+        for proto in &self.flora_protos {
+            let lines = explain_candidate(&self.world, proto, cx, cz, self.world.seed, x, z);
+            if lines.is_empty() {
+                continue;
+            }
+            out.push(format!("{}:", proto.id));
+            out.extend(lines.into_iter().map(|l| format!("  {l}")));
+            if out.len() > CHAT_MAX_FLORA_LINES {
+                out.push("  ...".into());
+                break;
+            }
+        }
+        out
+    }
+}
+
+/// Chat pipeline (same overlay shader as the HUD) and its text texture, rebuilt when the text changes.
+struct ChatGfx {
+    pipeline: wgpu::RenderPipeline,
+    bgl: wgpu::BindGroupLayout,
+    sampler: wgpu::Sampler,
+    vb: wgpu::Buffer,
+    font: Option<fontdue::Font>,
+    cache: chat_view::GlyphCache,
+    key: String,
+    bind_group: Option<wgpu::BindGroup>,
+    tex_w: u32,
+    tex_h: u32,
+}
+
+fn build_chat_gfx(device: &wgpu::Device, format: wgpu::TextureFormat) -> ChatGfx {
+    let font = load_hud_font();
+    let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor { label: Some("chat"), source: wgpu::ShaderSource::Wgsl(include_str!("../overlay.wgsl").into()) });
+    let bgl = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
+        label: Some("chat bgl"),
+        entries: &[
+            wgpu::BindGroupLayoutEntry {
+                binding: 0,
+                visibility: wgpu::ShaderStages::FRAGMENT,
+                ty: wgpu::BindingType::Texture { sample_type: wgpu::TextureSampleType::Float { filterable: true }, view_dimension: wgpu::TextureViewDimension::D2, multisampled: false },
+                count: None,
+            },
+            wgpu::BindGroupLayoutEntry {
+                binding: 1,
+                visibility: wgpu::ShaderStages::FRAGMENT,
+                ty: wgpu::BindingType::Sampler(wgpu::SamplerBindingType::Filtering),
+                count: None,
+            },
+        ],
+    });
+    let layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor { label: None, bind_group_layouts: &[Some(&bgl)], immediate_size: 0 });
+    let pipeline = device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
+        label: Some("chat pipeline"),
+        layout: Some(&layout),
+        vertex: wgpu::VertexState {
+            module: &shader,
+            entry_point: Some("vs_main"),
+            compilation_options: Default::default(),
+            buffers: &[Some(wgpu::VertexBufferLayout {
+                array_stride: 16,
+                step_mode: wgpu::VertexStepMode::Vertex,
+                attributes: &wgpu::vertex_attr_array![0 => Float32x2, 1 => Float32x2],
+            })],
+        },
+        fragment: Some(wgpu::FragmentState {
+            module: &shader,
+            entry_point: Some("fs_main"),
+            compilation_options: Default::default(),
+            targets: &[Some(wgpu::ColorTargetState { format, blend: Some(wgpu::BlendState::ALPHA_BLENDING), write_mask: wgpu::ColorWrites::ALL })],
+        }),
+        primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
+        // drawn inside the world pass like the HUD: always pass the depth test, never write depth
+        depth_stencil: Some(wgpu::DepthStencilState {
+            format: wgpu::TextureFormat::Depth32Float,
+            depth_write_enabled: Some(false),
+            depth_compare: Some(wgpu::CompareFunction::Always),
+            stencil: Default::default(),
+            bias: Default::default(),
+        }),
+        multisample: Default::default(),
+        multiview_mask: None,
+        cache: None,
+    });
+    let vb = device.create_buffer(&wgpu::BufferDescriptor { label: Some("chat quad"), size: (6 * 16) as u64, usage: wgpu::BufferUsages::VERTEX | wgpu::BufferUsages::COPY_DST, mapped_at_creation: false });
+    let sampler = device.create_sampler(&wgpu::SamplerDescriptor { mag_filter: wgpu::FilterMode::Nearest, min_filter: wgpu::FilterMode::Nearest, ..Default::default() });
+    ChatGfx { pipeline, bgl, sampler, vb, font, cache: Default::default(), key: String::new(), bind_group: None, tex_w: 0, tex_h: 0 }
+}
+
+/// Quad of a rectangle given in window pixels (top-left corner and size), as two triangles in NDC.
+fn pixel_quad(win_w: u32, win_h: u32, x: f32, y: f32, w: f32, h: f32) -> [[f32; 4]; 6] {
+    let (ww, wh) = (win_w as f32, win_h as f32);
+    let nx = |px: f32| px / ww * 2.0 - 1.0;
+    let ny = |py: f32| 1.0 - py / wh * 2.0;
+    let (l, r, t, b) = (nx(x), nx(x + w), ny(y), ny(y + h));
+    [[l, t, 0.0, 0.0], [r, t, 1.0, 0.0], [l, b, 0.0, 1.0], [r, t, 1.0, 0.0], [r, b, 1.0, 1.0], [l, b, 0.0, 1.0]]
+}
+
 fn main() {
     if let Some(path) = arg_value("--screenshot") {
         screenshot(&path);
+        return;
+    }
+    if let Some(script) = arg_value("--chat") {
+        // headless check of the chat: "line1; line2" is sent in order, then the log is printed
+        let mut app = App::new();
+        app.chat.open();
+        for line in script.split(';').map(str::trim).filter(|l| !l.is_empty()) {
+            app.chat.input = line.to_string();
+            app.chat_submit();
+        }
+        for l in &app.chat.lines {
+            println!("{}", l.text);
+        }
         return;
     }
     let event_loop = EventLoop::new().expect("event loop");

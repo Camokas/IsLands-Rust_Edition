@@ -138,14 +138,14 @@ pub fn mix_seed(world_seed: i32, code_hash: i32, variant: i32) -> i32 {
 }
 
 pub struct Surface {
-    valid: [bool; WIDTH * DEPTH],
-    heights: [i32; WIDTH * DEPTH],
-    tops: [u8; WIDTH * DEPTH],
-    slopes: [f32; WIDTH * DEPTH],
+    pub(crate) valid: [bool; WIDTH * DEPTH],
+    pub(crate) heights: [i32; WIDTH * DEPTH],
+    pub(crate) tops: [u8; WIDTH * DEPTH],
+    pub(crate) slopes: [f32; WIDTH * DEPTH],
 }
 
 #[inline]
-fn sidx(lx: usize, lz: usize) -> usize {
+pub(crate) fn sidx(lx: usize, lz: usize) -> usize {
     lz * WIDTH + lx
 }
 
@@ -200,14 +200,14 @@ pub fn build_surface(types: &[u8]) -> Surface {
 }
 
 /// `HeightFromBottom01` (island-relative height in [0, 1]).
-fn height_from_bottom01(isl: &crate::island::Island, p: [f32; 3]) -> f32 {
+pub(crate) fn height_from_bottom01(isl: &crate::island::Island, p: [f32; 3]) -> f32 {
     let py = (p[1] - isl.center[1]) / isl.scale[1];
     let r = isl.radius;
     clamp01((py + r) / (2.0 * r.max(1e-4)))
 }
 
 #[inline]
-fn clamp01(v: f32) -> f32 {
+pub(crate) fn clamp01(v: f32) -> f32 {
     if v < 0.0 {
         0.0
     } else if v > 1.0 {
@@ -218,7 +218,7 @@ fn clamp01(v: f32) -> f32 {
 }
 
 /// `OwnedByChunk`: a grid cell belongs to the chunk that contains its centre.
-fn owned_by_chunk(cx: i32, cz: i32, wx: f32, wz: f32, cell: f32) -> bool {
+pub(crate) fn owned_by_chunk(cx: i32, cz: i32, wx: f32, wz: f32, cell: f32) -> bool {
     let gx = (wx / cell).floor() as i32;
     let gz = (wz / cell).floor() as i32;
     let cxw = (gx as f32 + 0.5) * cell;

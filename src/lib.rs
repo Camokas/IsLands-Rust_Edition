@@ -30,3 +30,6 @@ pub mod structures;
 pub mod block_structures;
 pub mod tree_visual;
 pub mod animator;
+pub mod chat;
+pub mod chat_view;
+pub mod grass;

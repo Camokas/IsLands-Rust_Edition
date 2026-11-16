@@ -26,3 +26,15 @@ pub const QUARTZ_BRICKS: u8 = 20;
 pub fn is_solid(b: u8) -> bool {
     b != AIR && b <= QUARTZ_BRICKS
 }
+
+/// Names of the block ids (`BlockType` of the Unity project, same numbering).
+pub const BLOCK_NAMES: [&str; 21] = [
+    "Air", "Grass", "Dirt", "Stone", "ForestFloor", "OakBoards", "Sand", "Clay", "BrickBlock", "BirchBoards",
+    "TaigaGrass", "PineBoardsBlock", "TilledDirt", "FrozenDirt", "FrozenStone", "FrozenGrass", "BubbleIce",
+    "SequoiaBoards", "RowanBoards", "SeaBuchthornBoards", "QuartzBricksBlock",
+];
+
+/// Name of a block id, or "Unknown(<id>)" for ids the port does not know.
+pub fn block_name(b: u8) -> String {
+    BLOCK_NAMES.get(b as usize).map_or_else(|| format!("Unknown({b})"), |n| n.to_string())
+}

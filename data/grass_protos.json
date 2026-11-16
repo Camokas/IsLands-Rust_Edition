@@ -1,0 +1,487 @@
+{
+ "protos": [
+  {
+   "id": "Plains Grass",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Plains_Grass_Var1",
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Plains_Grass_Var2",
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Plains_Grass_Var3",
+     "x": 32,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Plains Grass 1",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_Grass_Var1",
+     "x": 0,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_Grass_Var2",
+     "x": 16,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_Grass_Var3",
+     "x": 32,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Taiga Grass",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_TaigaGrass_Var1",
+     "x": 48,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_TaigaGrass_Var2",
+     "x": 64,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_TaigaGrass_Var3",
+     "x": 80,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Taiga Grass 1",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Taiga_Grass_Var1",
+     "x": 48,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Taiga_Grass_Var2",
+     "x": 64,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Taiga_Grass_Var3",
+     "x": 80,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Frozen Grass",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_FrozenGrass_Var1",
+     "x": 96,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_FrozenGrass_Var2",
+     "x": 112,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Min_FrozenGrass_Var3",
+     "x": 128,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Frozen Grass 1",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Frozen_Grass_Var1",
+     "x": 96,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Frozen_Grass_Var2",
+     "x": 112,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Frozen_Grass_Var3",
+     "x": 128,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "FrozenDrift",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Frozen_Drift_var1",
+     "x": 96,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Frozen_Drift_var2",
+     "x": 112,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Frozen_Drift_var3",
+     "x": 128,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Taiga Bush",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "TaigaBush_var1",
+     "x": 48,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "TaigaBush_var2",
+     "x": 64,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "TaigaBush_var3",
+     "x": 80,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Taiga Flower",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "TaigaFlower_var1",
+     "x": 48,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "TaigaFlower_var2",
+     "x": 64,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "TaigaFlower_var3",
+     "x": 80,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Resourse_GPU_Stick ",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Stick_Var1",
+     "x": 144,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Stick_Var2",
+     "x": 144,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Stick_Var3",
+     "x": 144,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Resourse_GPU_Stone ",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Stone_Var1",
+     "x": 160,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Stone_Var2",
+     "x": 160,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Stone_Var3",
+     "x": 160,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Resourse_GPU_Flint ",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Flint_Var1",
+     "x": 176,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Flint_Var2",
+     "x": 176,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "GPU_Flint_Var3",
+     "x": 176,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "Sandy Grass",
+   "sprites": [
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Sandy_Grass_Var1",
+     "x": 192,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    },
+    {
+     "png": "Art_Sprites_World_Flora_Grass_GrassAtlas.png",
+     "png_w": 812,
+     "png_h": 256,
+     "name": "Sandy_Grass_Var2",
+     "x": 192,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "weight": 0.5
+    }
+   ]
+  }
+ ]
+}
