@@ -1,6 +1,6 @@
-# Builds data/block_structures.json from the exported BlockStructuresDatabase asset (parameters)
+﻿# Builds data/block_structures.json from the exported BlockStructuresDatabase asset (parameters)
 # and the block templates printed by ClaudeFloraDump (BS / BB lines, in database order).
-$db = Get-Content 'S:\UNITY\Projects\_OldProjects\RustPort\export\assets\Prefabs_World_BlockStructures_BlockStructuresDatabase.asset.json' -Raw | ConvertFrom-Json
+$db = Get-Content (Join-Path $PSScriptRoot '..\export\assets\Prefabs_World_BlockStructures_BlockStructuresDatabase.asset.json') -Raw | ConvertFrom-Json
 $static = Get-Content "$env:TEMP\flora_dump3\flora_static.txt"
 $templates = @{}
 $cur = $null
@@ -23,5 +23,5 @@ foreach ($p in $db.data.prototypes) {
     [void]$out.Add($o)
 }
 $json = '{"protos":[' + ($out -join ",`n") + ']}'
-[IO.File]::WriteAllText('S:\UNITY\Projects\_OldProjects\RustPort\data\block_structures.json', $json, (New-Object Text.UTF8Encoding $false))
+[IO.File]::WriteAllText((Join-Path $PSScriptRoot '..\data\block_structures.json'), $json, (New-Object Text.UTF8Encoding $false))
 "exported $($out.Count) block structure prototypes"
