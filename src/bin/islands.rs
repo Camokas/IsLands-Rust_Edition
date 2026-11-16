@@ -6,7 +6,10 @@ use islands::mapgen::MapGenConfig;
 use islands::mesher::{mesh_chunk, Vertex};
 use islands::player::{Player, FIXED_DT, MOVE_SPEED};
 use islands::store::World;
+use islands::daynight::ClockRole;
+use islands::sky::SkyState;
 use islands::text;
+use islands::weather::NetRole;
 use islands::world::WorldGenConfig;
 use std::collections::{HashMap, HashSet};
 use std::sync::mpsc::{channel, Receiver, Sender};
@@ -137,6 +140,10 @@ struct App {
     total_frames: u64,
     quit: bool,
     min_fps: f32,
+    /// Day/night clock, sky colours, fog (`sky.rs`); advanced once per frame.
+    sky: SkyState,
+    /// xorshift state for the weather `roll` callback.
+    weather_rng: u32,
 }
 
 fn arg_value(name: &str) -> Option<String> {
@@ -223,6 +230,8 @@ impl App {
             total_frames: 0,
             quit: false,
             min_fps: f32::MAX,
+            sky: SkyState::scene_default(NetRole::OFFLINE),
+            weather_rng: 0x2545_F491,
         }
     }
 
@@ -359,6 +368,20 @@ impl App {
         self.stream_chunks();
         self.upload_built();
 
+        // day/night + sky (offline clock, no weather roll sources beyond a xorshift)
+        let mut rs = self.weather_rng;
+        let mut roll = move || {
+            rs ^= rs << 13;
+            rs ^= rs >> 17;
+            rs ^= rs << 5;
+            rs as f32 / u32::MAX as f32
+        };
+        self.sky.update(dt, dt, ClockRole::Authoritative, None, self.player.pos, &mut roll);
+        self.weather_rng = rs;
+        let sky = self.sky.frame();
+        // ambient term of the shader: 0.15 at night, ~0.5 at full sun
+        let ambient = (sky.ambient_intensity * 0.3).clamp(0.15, 0.6);
+
         // camera (left-handed like Unity)
         let target = Vec3::new(self.player.pos[0], self.player.pos[1] + 1.0, self.player.pos[2]);
         let yaw_for_sprite = self.yaw;
@@ -378,8 +401,8 @@ impl App {
         let globals = Globals {
             view_proj: vp.to_cols_array_2d(),
             cam_pos: [cam.x, cam.y, cam.z, 1.0],
-            fog: [0.62, 0.74, 0.88, 0.0025],
-            sun_dir: [0.35, 0.85, 0.40, 0.45],
+            fog: [sky.fog_color[0], sky.fog_color[1], sky.fog_color[2], sky.fog_density],
+            sun_dir: [sky.sun_dir[0], sky.sun_dir[1], sky.sun_dir[2], ambient],
         };
         gfx.queue.write_buffer(&gfx.globals_buf, 0, bytemuck::bytes_of(&globals));
         if let Some(ov) = &gfx.overlay {
@@ -403,7 +426,12 @@ impl App {
                     depth_slice: None,
                     resolve_target: None,
                     ops: wgpu::Operations {
-                        load: wgpu::LoadOp::Clear(wgpu::Color { r: 0.30, g: 0.50, b: 0.80, a: 1.0 }),
+                        load: wgpu::LoadOp::Clear(wgpu::Color {
+                            r: sky.sky_color[0].clamp(0.0, 1.0) as f64,
+                            g: sky.sky_color[1].clamp(0.0, 1.0) as f64,
+                            b: sky.sky_color[2].clamp(0.0, 1.0) as f64,
+                            a: 1.0,
+                        }),
                         store: wgpu::StoreOp::Store,
                     },
                 })],
@@ -1098,6 +1126,10 @@ fn main() {
     let event_loop = EventLoop::new().expect("event loop");
     event_loop.set_control_flow(ControlFlow::Poll);
     let mut app = App::new();
+    // --time 0.0..1.0 sets a fixed time of day (0.0 midnight, 0.25 sunrise, 0.5 noon, 0.75 sunset)
+    if let Some(t) = arg_value("--time").and_then(|s| s.parse::<f32>().ok()) {
+        app.sky.daynight.set_time_external01(t);
+    }
     let _ = app.start;
     event_loop.run_app(&mut app).expect("run");
 }
