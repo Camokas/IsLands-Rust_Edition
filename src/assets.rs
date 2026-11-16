@@ -97,7 +97,8 @@ impl Assets {
                 }
             }
         }
-        let dev = PathBuf::from("S:/UNITY/Projects/_OldProjects/RustPort/export");
+        // development runs: the export folder inside this repository
+        let dev = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("export");
         if dev.join("textures.json").exists() {
             return Some(dev);
         }
