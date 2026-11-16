@@ -122,3 +122,17 @@ impl Assets {
         self.dir.join("textures").join(&t.png)
     }
 }
+
+#[cfg(test)]
+mod load_check {
+    use super::*;
+    #[test]
+    fn export_parses() {
+        let s = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/export/textures.json")).unwrap();
+        let r: Result<Vec<TextureEntry>, _> = serde_json::from_str(&s);
+        if let Err(e) = &r { println!("TEXTURES ERR: {e}"); }
+        let a: Result<Vec<Clip>, _> = serde_json::from_str(&std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/export/animations.json")).unwrap());
+        if let Err(e) = &a { println!("ANIMS ERR: {e}"); }
+        assert!(r.is_ok() && a.is_ok());
+    }
+}

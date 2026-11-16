@@ -9,6 +9,9 @@ use islands::store::World;
 use islands::daynight::ClockRole;
 use islands::sky::SkyState;
 use islands::text;
+use islands::flora::{load_all_protos, trees_for_chunk, FloraProto};
+use islands::structures::Occupancy;
+use islands::tree_visual::{instance_batches, load_visuals, LocalMesh, TreeBatch};
 use islands::weather::NetRole;
 use islands::world::WorldGenConfig;
 use std::collections::{HashMap, HashSet};
@@ -55,6 +58,7 @@ struct Gfx {
     sprite: SpriteGpu,
     char_atlas: Option<AtlasGpu>,
     overlay: Option<OverlayGpu>,
+    tree: Option<TreeGfx>,
 }
 
 /// Screen-space HUD text: one pre-rasterised texture drawn as a quad in the top-left corner.
@@ -106,6 +110,21 @@ struct Built {
     cz: i32,
     vertices: Vec<Vertex>,
     indices: Vec<u32>,
+    trees: Vec<TreeBatch>,
+}
+
+/// Tree batch uploaded to the GPU for one chunk.
+struct TreeGpuBatch {
+    texture: String,
+    vb: wgpu::Buffer,
+    ib: wgpu::Buffer,
+    count: u32,
+}
+
+/// Tree render pipeline and one bind group per tree texture.
+struct TreeGfx {
+    pipeline: wgpu::RenderPipeline,
+    binds: HashMap<String, wgpu::BindGroup>,
 }
 
 struct App {
@@ -113,6 +132,7 @@ struct App {
     world: Arc<World>,
     player: Player,
     chunks: HashMap<(i32, i32), GpuChunk>,
+    tree_chunks: HashMap<(i32, i32), Vec<TreeGpuBatch>>,
     pending: HashSet<(i32, i32)>,
     req_tx: Sender<Request>,
     built_rx: Receiver<Built>,
@@ -169,19 +189,23 @@ impl App {
         println!("world seed {seed}: {} islands in {:.1} ms", world.island_count(), t.elapsed().as_secs_f64() * 1000.0);
 
         // spawn on top of the central island
-        let (sx, sz) = (0, 0);
+        let (sx, sz) = arg_value("--spawn").and_then(|s| { let mut it = s.split(","); Some((it.next()?.trim().parse::<i32>().ok()?, it.next()?.trim().parse::<i32>().ok()?)) }).unwrap_or((0, 0));
         let sy = world.surface_y(sx, sz).unwrap_or(64);
         let player = Player::new([sx as f32 + 0.5, sy as f32 + 1.0, sz as f32 + 0.5]);
 
         // worker threads
         let (req_tx, req_rx) = channel::<Request>();
         let (built_tx, built_rx) = channel::<Built>();
+        let visuals = Arc::new(load_visuals(include_str!("../../data/trees_visual.json")));
+        let protos = Arc::new(load_all_protos(include_str!("../../data/flora_protos.json")));
         let req_rx = Arc::new(Mutex::new(req_rx));
         let workers = std::thread::available_parallelism().map(|n| n.get().saturating_sub(1).max(1)).unwrap_or(2);
         for _ in 0..workers {
             let rx = req_rx.clone();
             let tx = built_tx.clone();
             let w = world.clone();
+            let vis = visuals.clone();
+            let pro = protos.clone();
             std::thread::spawn(move || loop {
                 let r = { rx.lock().unwrap().recv() };
                 let r = match r { Ok(r) => r, Err(_) => break };
@@ -192,7 +216,8 @@ impl App {
                     }
                     None => (Vec::new(), Vec::new()),
                 };
-                if tx.send(Built { cx: r.cx, cz: r.cz, vertices, indices }).is_err() {
+                let trees = tree_batches_for(&w, &pro, &vis, r.cx, r.cz);
+                if tx.send(Built { cx: r.cx, cz: r.cz, vertices, indices, trees }).is_err() {
                     break;
                 }
             });
@@ -203,6 +228,7 @@ impl App {
             world,
             player,
             chunks: HashMap::new(),
+            tree_chunks: HashMap::new(),
             pending: HashSet::new(),
             req_tx,
             built_rx,
@@ -268,7 +294,8 @@ impl App {
         let char_atlas = self.assets.as_ref().and_then(|a| load_atlas(&device, &queue, &sprite, &globals_buf, a, "Art_Sprites_Player_CharFullSprite.png"));
 
         let overlay = build_overlay(&device, &queue, format);
-        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas, overlay });
+        let tree = build_tree_gfx(&device, &queue, format, &globals_buf, &sprite, self.assets.as_ref());
+        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas, overlay, tree });
     }
 
     fn stream_chunks(&mut self) {
@@ -300,6 +327,7 @@ impl App {
             // unload far chunks
             let keep = r + 2;
             self.chunks.retain(|&(x, z), _| (x - pcx).abs() <= keep && (z - pcz).abs() <= keep);
+            self.tree_chunks.retain(|&(x, z), _| (x - pcx).abs() <= keep && (z - pcz).abs() <= keep);
             self.world.forget_far(pcx, pcz, keep + 2);
         }
     }
@@ -309,6 +337,16 @@ impl App {
         let mut n = 0;
         while let Ok(b) = self.built_rx.try_recv() {
             self.pending.remove(&(b.cx, b.cz));
+            let mut tb = Vec::new();
+            for t in &b.trees {
+                if t.idx.is_empty() {
+                    continue;
+                }
+                let vb = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&t.verts), usage: wgpu::BufferUsages::VERTEX });
+                let ib = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor { label: None, contents: bytemuck::cast_slice(&t.idx), usage: wgpu::BufferUsages::INDEX });
+                tb.push(TreeGpuBatch { texture: t.texture.clone(), vb, ib, count: t.idx.len() as u32 });
+            }
+            self.tree_chunks.insert((b.cx, b.cz), tb);
             if !b.indices.is_empty() {
                 let vb = gfx.device.create_buffer_init(&wgpu::util::BufferInitDescriptor {
                     label: None,
@@ -451,6 +489,19 @@ impl App {
                 pass.set_index_buffer(c.ib.slice(..), wgpu::IndexFormat::Uint32);
                 pass.draw_indexed(0..c.index_count, 0, 0..1);
             }
+            if let Some(tg) = &gfx.tree {
+                pass.set_pipeline(&tg.pipeline);
+                for batches in self.tree_chunks.values() {
+                    for b in batches {
+                        if let Some(bg) = tg.binds.get(&b.texture) {
+                            pass.set_bind_group(0, bg, &[]);
+                            pass.set_vertex_buffer(0, b.vb.slice(..));
+                            pass.set_index_buffer(b.ib.slice(..), wgpu::IndexFormat::Uint32);
+                            pass.draw_indexed(0..b.count, 0, 0..1);
+                        }
+                    }
+                }
+            }
             if let (Some(sv), Some(at)) = (&sprite_vb, &gfx.char_atlas) {
                 pass.set_pipeline(&gfx.sprite.pipeline);
                 pass.set_bind_group(0, &at.bind_group, &[]);
@@ -477,8 +528,8 @@ impl App {
         if let Some(limit) = self.autoquit {
             if self.start.elapsed().as_secs_f32() >= limit {
                 let secs = self.start.elapsed().as_secs_f32();
-                println!("autoquit after {:.1}s: {} frames, avg {:.0} FPS, min 0.5s-window {:.0} FPS, chunks {} (+{} pending), player pos {:.1} {:.1} {:.1}, grounded={}",
-                    secs, self.total_frames, self.total_frames as f32 / secs, self.min_fps, self.chunks.len(), self.pending.len(),
+                println!("autoquit after {:.1}s: {} frames, avg {:.0} FPS, min 0.5s-window {:.0} FPS, chunks {} (+{} pending), tree batches {} ({} indices), player pos {:.1} {:.1} {:.1}, grounded={}",
+                    secs, self.total_frames, self.total_frames as f32 / secs, self.min_fps, self.chunks.len(), self.pending.len(), self.tree_chunks.values().map(|v| v.len()).sum::<usize>(), self.tree_chunks.values().flat_map(|v| v.iter()).map(|b| b.count as usize).sum::<usize>(),
                     self.player.pos[0], self.player.pos[1], self.player.pos[2], self.player.grounded);
                 self.quit = true;
             }
@@ -810,6 +861,112 @@ fn overlay_quad(win_w: u32, win_h: u32, tex_w: u32, tex_h: u32) -> [[f32; 4]; 6]
     ]
 }
 
+/// Trees of chunk (cx, cz) as world-space batches. Occupancy is per chunk: a column belongs to one chunk,
+/// so the result does not depend on the order in which chunks are generated.
+fn tree_batches_for(world: &World, protos: &[FloraProto], visuals: &HashMap<String, Vec<LocalMesh>>, cx: i32, cz: i32) -> Vec<TreeBatch> {
+    let spawns = trees_for_chunk(world, protos, &mut Occupancy::new(), cx, cz, world.seed);
+    let mut out: Vec<TreeBatch> = Vec::new();
+    for s in spawns {
+        let meshes = match visuals.get(&protos[s.proto_index].id) {
+            Some(m) => m,
+            None => continue,
+        };
+        for b in instance_batches(meshes, s.pos, s.rot_y, s.scale) {
+            match out.iter_mut().find(|o| o.texture == b.texture) {
+                Some(o) => {
+                    let base = o.verts.len() as u32;
+                    o.verts.extend(b.verts);
+                    o.idx.extend(b.idx.iter().map(|i| i + base));
+                }
+                None => out.push(b),
+            }
+        }
+    }
+    out
+}
+
+/// Loads a tree texture (by asset path) into a bind group of the sprite layout.
+fn load_tree_texture(device: &wgpu::Device, queue: &wgpu::Queue, bgl: &wgpu::BindGroupLayout, globals_buf: &wgpu::Buffer, assets: &Assets, path: &str) -> Option<wgpu::BindGroup> {
+    let entry = assets.textures.iter().find(|t| t.path == path)?;
+    let file = std::fs::File::open(assets.texture_path(entry)).ok()?;
+    let mut reader = png::Decoder::new(std::io::BufReader::new(file)).read_info().ok()?;
+    let mut buf = vec![0u8; reader.output_buffer_size()?];
+    let info = reader.next_frame(&mut buf).ok()?;
+    let (w, h) = (info.width, info.height);
+    let tex = device.create_texture_with_data(
+        queue,
+        &wgpu::TextureDescriptor {
+            label: Some(path),
+            size: wgpu::Extent3d { width: w, height: h, depth_or_array_layers: 1 },
+            mip_level_count: 1,
+            sample_count: 1,
+            dimension: wgpu::TextureDimension::D2,
+            format: wgpu::TextureFormat::Rgba8UnormSrgb,
+            usage: wgpu::TextureUsages::TEXTURE_BINDING,
+            view_formats: &[],
+        },
+        wgpu::util::TextureDataOrder::LayerMajor,
+        &buf[..(w * h * 4) as usize],
+    );
+    let view = tex.create_view(&wgpu::TextureViewDescriptor::default());
+    Some(device.create_bind_group(&wgpu::BindGroupDescriptor {
+        label: None,
+        layout: bgl,
+        entries: &[
+            wgpu::BindGroupEntry { binding: 0, resource: globals_buf.as_entire_binding() },
+            wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::TextureView(&view) },
+        ],
+    }))
+}
+
+/// Tree pipeline (textured sprite quads in world space, alpha cut, fog) and the tree textures.
+fn build_tree_gfx(device: &wgpu::Device, queue: &wgpu::Queue, format: wgpu::TextureFormat, globals_buf: &wgpu::Buffer, sprite: &SpriteGpu, assets: Option<&Assets>) -> Option<TreeGfx> {
+    let assets = assets?;
+    let visuals = load_visuals(include_str!("../../data/trees_visual.json"));
+    let mut paths: Vec<String> = visuals.values().flat_map(|v| v.iter().map(|m| m.texture.clone())).collect();
+    paths.sort();
+    paths.dedup();
+    let mut binds = HashMap::new();
+    for p in paths {
+        if let Some(bg) = load_tree_texture(device, queue, &sprite.bgl, globals_buf, assets, &p) {
+            binds.insert(p, bg);
+        }
+    }
+    let shader = device.create_shader_module(wgpu::ShaderModuleDescriptor { label: Some("tree"), source: wgpu::ShaderSource::Wgsl(include_str!("../tree.wgsl").into()) });
+    let layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor { label: None, bind_group_layouts: &[Some(&sprite.bgl)], immediate_size: 0 });
+    let pipeline = device.create_render_pipeline(&wgpu::RenderPipelineDescriptor {
+        label: Some("tree pipeline"),
+        layout: Some(&layout),
+        vertex: wgpu::VertexState {
+            module: &shader,
+            entry_point: Some("vs_main"),
+            compilation_options: Default::default(),
+            buffers: &[Some(wgpu::VertexBufferLayout {
+                array_stride: 20,
+                step_mode: wgpu::VertexStepMode::Vertex,
+                attributes: &wgpu::vertex_attr_array![0 => Float32x3, 1 => Float32x2],
+            })],
+        },
+        fragment: Some(wgpu::FragmentState {
+            module: &shader,
+            entry_point: Some("fs_main"),
+            compilation_options: Default::default(),
+            targets: &[Some(wgpu::ColorTargetState { format, blend: None, write_mask: wgpu::ColorWrites::ALL })],
+        }),
+        primitive: wgpu::PrimitiveState { topology: wgpu::PrimitiveTopology::TriangleList, cull_mode: None, ..Default::default() },
+        depth_stencil: Some(wgpu::DepthStencilState {
+            format: wgpu::TextureFormat::Depth32Float,
+            depth_write_enabled: Some(true),
+            depth_compare: Some(wgpu::CompareFunction::Less),
+            stencil: Default::default(),
+            bias: Default::default(),
+        }),
+        multisample: Default::default(),
+        multiview_mask: None,
+        cache: None,
+    });
+    Some(TreeGfx { pipeline, binds })
+}
 fn create_sprite_pipeline(device: &wgpu::Device, format: wgpu::TextureFormat) -> SpriteGpu {
     let bgl = device.create_bind_group_layout(&wgpu::BindGroupLayoutDescriptor {
         label: None,
