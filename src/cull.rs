@@ -1,15 +1,18 @@
 //! Frustum culling of chunks, trees and grass. Only skips draw calls: what is drawn does not change.
 use crate::chunk::{DEPTH, HEIGHT, WIDTH};
 
-/// Far plane of the game camera (blocks).
-pub const FAR_PLANE: f32 = 1000.0;
+/// Default far plane of the game camera (blocks); the Rust settings tab can change it.
+pub const DEFAULT_FAR_PLANE: f32 = 1000.0;
+/// Limits of the far plane setting. Past about 2000 the 32-bit depth buffer gets coarse and far terrain can flicker.
+pub const FAR_PLANE_MIN: f32 = 64.0;
+pub const FAR_PLANE_MAX: f32 = 4096.0;
 /// Farthest the camera orbits from the player (blocks).
 pub const MAX_ORBIT: f32 = 80.0;
 
 /// Chunk radius beyond which nothing can reach the screen: the far plane plus the camera's distance from the player.
 /// Chunks past it are never visible, so they are not generated however large the draw distance is.
-pub fn visible_chunk_radius() -> i32 {
-    ((FAR_PLANE + MAX_ORBIT) / WIDTH as f32).ceil() as i32 + 2
+pub fn visible_chunk_radius(far_plane: f32) -> i32 {
+    ((far_plane + MAX_ORBIT) / WIDTH as f32).ceil() as i32 + 2
 }
 
 /// Side of a region in chunks (chunks are merged into one mesh per region).
@@ -96,9 +99,11 @@ mod tests {
     #[test]
     fn nothing_beyond_the_visible_radius_can_be_on_screen() {
         // the nearest edge of the first chunk outside the radius is past the far plane even with the camera at full orbit
-        let r = visible_chunk_radius() as f32 * WIDTH as f32;
-        assert!(r - MAX_ORBIT - WIDTH as f32 * 2.0 >= FAR_PLANE - WIDTH as f32 * 2.0);
-        assert!(visible_chunk_radius() < 128);
+        for far in [DEFAULT_FAR_PLANE, FAR_PLANE_MIN, FAR_PLANE_MAX] {
+            let r = visible_chunk_radius(far) as f32 * WIDTH as f32;
+            assert!(r - MAX_ORBIT >= far, "far plane {far}");
+        }
+        assert!(visible_chunk_radius(DEFAULT_FAR_PLANE) < 128);
     }
 
     #[test]

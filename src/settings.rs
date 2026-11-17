@@ -21,6 +21,10 @@ pub struct GameSettings {
     /// Canvas scale: the UI reference width is 1920 / UIScale.
     #[serde(rename = "UIScale")]
     pub ui_scale: f32,
+    /// Rust tab: far plane of the camera in blocks (the original camera uses 1000)
+    pub far_plane: f32,
+    /// Rust tab: new chunks fade in out of the mist (off: they simply appear)
+    pub chunk_fade_in: bool,
     /// The options below are shown like the original; the port does not act on them yet.
     pub pregenerated_area: i32,
     pub wait_all_chunks: bool,
@@ -45,6 +49,8 @@ impl Default for GameSettings {
             fps_limit: 1000,
             fog: true,
             ui_scale: 0.8,
+            far_plane: 1000.0,
+            chunk_fade_in: true,
             pregenerated_area: 4,
             wait_all_chunks: true,
             structures_draw_dist: 0.5,
@@ -67,6 +73,7 @@ impl GameSettings {
         self.grass_draw_dist = ((self.grass_draw_dist.clamp(0.0, 1.0)) * 10.0).round() / 10.0;
         self.fps_limit = self.fps_limit.clamp(1, 1000);
         self.ui_scale = normalize_ui_scale(self.ui_scale);
+        self.far_plane = self.far_plane.clamp(crate::cull::FAR_PLANE_MIN, crate::cull::FAR_PLANE_MAX).round();
         self.pregenerated_area = self.pregenerated_area.clamp(0, 16);
         self.structures_draw_dist = round1(self.structures_draw_dist);
         self.npc_draw_distance = round1(self.npc_draw_distance);
@@ -140,7 +147,7 @@ mod tests {
     #[test]
     fn json_uses_the_original_field_names() {
         let text = serde_json::to_string(&GameSettings::default()).unwrap();
-        for key in ["\"Fullscreen\"", "\"VSync\"", "\"DrawDistance\"", "\"GrassDrawDist\"", "\"FPSLimit\"", "\"Fog\"", "\"UIScale\""] {
+        for key in ["\"Fullscreen\"", "\"VSync\"", "\"DrawDistance\"", "\"GrassDrawDist\"", "\"FPSLimit\"", "\"Fog\"", "\"UIScale\"", "\"FarPlane\"", "\"ChunkFadeIn\""] {
             assert!(text.contains(key), "{key} missing in {text}");
         }
         let back: GameSettings = serde_json::from_str(&text).unwrap();

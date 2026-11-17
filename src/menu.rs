@@ -51,6 +51,10 @@ pub enum Item {
     Language,
     /// Rust tab: draw distance typed as any number
     DrawExt,
+    /// Rust tab: far plane of the camera in blocks
+    FarPlane,
+    /// Rust tab: chunks fade in out of the mist
+    ChunkFade,
     TotalVol,
     UiVol,
     GameVol,
@@ -210,7 +214,11 @@ fn rows(cat: Category, win_w: f32, k: f32) -> Vec<Row> {
             mk(Item::MusicVol, "Music volume", 277.5, 46.7, 270.0, sl(0.0, 100.0, 1.0), s_track(277.5), Some((s_count(277.5), true))),
         ],
         Category::Controls => Vec::new(),
-        Category::Rust => vec![mk(Item::DrawExt, "Custom Draw Distance", 105.0, 53.55, 397.0, Kind::Input, input(105.0), None)],
+        Category::Rust => vec![
+            mk(Item::DrawExt, "Custom Draw Distance", 105.0, 53.55, 397.0, Kind::Input, input(105.0), None),
+            mk(Item::FarPlane, "Camera Far Plane", 175.0, 53.55, 397.0, Kind::Input, input(175.0), None),
+            mk(Item::ChunkFade, "Chunk Fade-In", 245.0, 53.55, 397.0, Kind::Toggle, toggle(245.0), None),
+        ],
     }
 }
 
@@ -483,11 +491,18 @@ pub fn build(menu: &Menu, s: &GameSettings, font: &Font, cache: &mut GlyphCache,
                     }
                     if cat == Category::Rust {
                         // the cap on generation is explained where the number is typed
-                        let hint = "Any number. Chunks past the camera's far plane (about 70) are never visible,";
-                        let hint2 = "so values above that cost nothing extra.";
-                        for (i, line) in [hint, hint2].iter().enumerate() {
-                            let px = fit_px(font, cache, line, 28.0 * k, 900.0 * k, k);
-                            draw_text(&mut rgba, w, h, font, cache, px, left + 10.0 * k, 95.7 * k + (175.0 + 34.0 * i as f32) * k, line, WHITE);
+                        let lines = [
+                            "Draw distance: any number of chunks. Chunks past the far plane can never be",
+                            "seen, so values above that cost nothing extra.",
+                            "Far plane: how far the camera sees, in blocks (64 to 4096, the original is 1000).",
+                            "Past about 2000 the depth buffer gets coarse and far terrain can flicker.",
+                            "Chunk fade-in: new chunks fade in out of the mist instead of appearing at once.",
+                        ];
+                        // one size for every line: the smallest at which the longest still fits
+                        let px = lines.iter().map(|l| fit_px(font, cache, l, 28.0 * k, 900.0 * k, k)).fold(f32::MAX, f32::min);
+                        for (i, line) in lines.iter().enumerate() {
+                            let gap = if i >= 2 { 12.0 } else { 0.0 };
+                            draw_text(&mut rgba, w, h, font, cache, px, left + 10.0 * k, 95.7 * k + (320.0 + gap + 34.0 * i as f32) * k, line, WHITE);
                         }
                     }
                     for row in rows(cat, wf, k) {
@@ -501,6 +516,7 @@ pub fn build(menu: &Menu, s: &GameSettings, font: &Font, cache: &mut GlyphCache,
                                     Item::Fog => s.fog,
                                     Item::WaitAll => s.wait_all_chunks,
                                     Item::MusicPanel => s.music_panel,
+                                    Item::ChunkFade => s.chunk_fade_in,
                                     _ => false,
                                 };
                                 toggle_box(&mut rgba, w, h, row.control, on, k, font, cache);
@@ -510,6 +526,7 @@ pub fn build(menu: &Menu, s: &GameSettings, font: &Font, cache: &mut GlyphCache,
                                 let text = match (&menu.editing, editing) {
                                     (Some(t), true) => t.clone(),
                                     _ if row.item == Item::DrawExt => s.draw_distance.to_string(),
+                                    _ if row.item == Item::FarPlane => format!("{}", s.far_plane.round() as i32),
                                     _ => format_ui_scale(s.ui_scale),
                                 };
                                 let r = row.control;
@@ -666,7 +683,7 @@ mod tests {
     #[test]
     fn rust_tab_has_the_custom_draw_distance_field() {
         let names: Vec<&str> = rows(Category::Rust, 1920.0, 0.8).iter().map(|r| r.label).collect();
-        assert_eq!(names, ["Custom Draw Distance"]);
+        assert_eq!(names, ["Custom Draw Distance", "Camera Far Plane", "Chunk Fade-In"]);
     }
 
     #[test]

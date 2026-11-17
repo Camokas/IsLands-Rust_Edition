@@ -15,7 +15,7 @@ use islands::chat_view;
 use islands::grass::{instances_for_chunk, load_grass_protos, GRASS_ATLAS_PNG, INSTANCE_FLOATS};
 use islands::menu::{self, Item, Menu, Screen};
 use islands::info::{self, InfoData};
-use islands::cull::{aabb_visible, chunk_aabb, frustum_planes, region_aabb, visible_chunk_radius, FAR_PLANE, MAX_ORBIT, REGION};
+use islands::cull::{aabb_visible, chunk_aabb, frustum_planes, region_aabb, visible_chunk_radius, DEFAULT_FAR_PLANE, MAX_ORBIT, REGION};
 use islands::stream::{self, WorkQueue};
 use islands::settings::{self, GameSettings};
 use islands::chunk::{DEPTH, WIDTH};
@@ -442,7 +442,7 @@ impl App {
         self.last_stream_check = Instant::now();
         self.last_stream_chunk = (pcx, pcz);
         // chunks past the far plane can never be seen, so the draw distance is capped at what can reach the screen
-        let r = self.draw_dist.min(visible_chunk_radius());
+        let r = self.draw_dist.min(visible_chunk_radius(self.settings.far_plane));
         let wanted = {
             let flying = self.inflight.lock().unwrap();
             stream::wanted((pcx, pcz), r, |k| self.cpu.contains_key(&k) || flying.contains(&k))
@@ -663,7 +663,7 @@ impl App {
         let fwd = Vec3::new(sy, 0.0, cy);
         let cam = target - fwd * (cp * self.radius) + Vec3::new(0.0, sp * self.radius, 0.0);
         let view = glam::camera::lh::view::look_at_mat4(cam, target, Vec3::Y);
-        let proj = glam::camera::lh::proj::directx::perspective(45.0_f32.to_radians(), w as f32 / h as f32, 0.3, FAR_PLANE);
+        let proj = glam::camera::lh::proj::directx::perspective(45.0_f32.to_radians(), w as f32 / h as f32, 0.3, self.settings.far_plane);
         let vp = proj * view;
         let planes = frustum_planes(vp.to_cols_array_2d());
 
@@ -674,7 +674,8 @@ impl App {
         let gfx = self.gfx.as_ref().unwrap();
         let globals = Globals {
             view_proj: vp.to_cols_array_2d(),
-            cam_pos: [cam.x, cam.y, cam.z, 1.0],
+            // w tells the shaders whether chunks fade in out of the mist
+            cam_pos: [cam.x, cam.y, cam.z, if self.settings.chunk_fade_in { 1.0 } else { 0.0 }],
             fog: [sky.fog_color[0], sky.fog_color[1], sky.fog_color[2], if self.settings.fog { sky.fog_density } else { 0.0 }],
             sun_dir: [sky.sun_dir[0], sky.sun_dir[1], sky.sun_dir[2], ambient],
             misc: [self.anim_time, w as f32, h as f32, 1.0],
@@ -761,7 +762,7 @@ impl App {
                 pass.set_index_buffer(gg.quad_ib.slice(..), wgpu::IndexFormat::Uint32);
                 let (px, pz) = (self.player.pos[0], self.player.pos[2]);
                 // GrassGPUManager: (DrawDistance + 2) * ChunkData.Width * GrassDrawDist
-                let grass_r = (self.draw_dist.min(visible_chunk_radius()) as f32 + 2.0) * WIDTH as f32 * self.settings.grass_draw_dist;
+                let grass_r = (self.draw_dist.min(visible_chunk_radius(self.settings.far_plane)) as f32 + 2.0) * WIDTH as f32 * self.settings.grass_draw_dist;
                 let r2 = grass_r * grass_r;
                 for (&(cx, cz), c) in &self.grass_chunks {
                     // GrassGPUManager: chunk centre within the view distance of the player
@@ -827,7 +828,7 @@ impl App {
                 let secs = self.start.elapsed().as_secs_f32();
                 println!("stage max ms: stream {:.1}, upload {:.1}, submit+present {:.1}", self.stage_max[0], self.stage_max[1], self.stage_max[2]);
                 let center = ((self.player.pos[0].floor() as i32).div_euclid(16), (self.player.pos[2].floor() as i32).div_euclid(16));
-                let holes = stream::wanted(center, self.draw_dist.min(visible_chunk_radius()), |k| self.cpu.contains_key(&k)).len();
+                let holes = stream::wanted(center, self.draw_dist.min(visible_chunk_radius(self.settings.far_plane)), |k| self.cpu.contains_key(&k)).len();
                 println!("holes (wanted chunks not loaded) {}, regions waiting for a rebuild {}", holes, self.dirty.len());
                 println!("autoquit after {:.1}s: {} frames, avg {:.0} FPS, min 0.5s-window {:.0} FPS, chunks {} (+{} pending), tree batches {} ({} indices), player pos {:.1} {:.1} {:.1}, grounded={}",
                     secs, self.total_frames, self.total_frames as f32 / secs, self.min_fps, self.cpu.len(), self.pending_count(), self.regions.values().map(|r| r.trees.len()).sum::<usize>(), self.regions.values().flat_map(|r| r.trees.iter()).map(|b| b.count as usize).sum::<usize>(),
@@ -1127,6 +1128,13 @@ impl App {
                     self.apply_settings();
                 }
             }
+            Some(Item::FarPlane) => {
+                if let Ok(v) = text.parse::<f32>() {
+                    // `normalize` limits it to the range of the setting
+                    self.settings.far_plane = v;
+                    self.apply_settings();
+                }
+            }
             _ => {
                 if let Ok(v) = text.parse::<f32>() {
                     self.settings.ui_scale = settings::normalize_ui_scale(v);
@@ -1179,6 +1187,10 @@ impl App {
                 self.settings.music_panel = !self.settings.music_panel;
                 self.apply_settings();
             }
+            Some(Item::ChunkFade) => {
+                self.settings.chunk_fade_in = !self.settings.chunk_fade_in;
+                self.apply_settings();
+            }
             Some(Item::UiScale) => {
                 self.menu.editing = Some(menu::format_ui_scale(self.settings.ui_scale));
                 self.menu.editing_item = Some(Item::UiScale);
@@ -1186,6 +1198,10 @@ impl App {
             Some(Item::DrawExt) => {
                 self.menu.editing = Some(self.settings.draw_distance.to_string());
                 self.menu.editing_item = Some(Item::DrawExt);
+            }
+            Some(Item::FarPlane) => {
+                self.menu.editing = Some(format!("{}", self.settings.far_plane.round() as i32));
+                self.menu.editing_item = Some(Item::FarPlane);
             }
             Some(slider) => {
                 self.menu.drag = Some(slider);
@@ -1836,7 +1852,7 @@ fn compute_globals(player: &Player, yaw: f32, pitch: f32, radius: f32, w: u32, h
     let fwd = Vec3::new(sy, 0.0, cy);
     let cam = target - fwd * (cp * radius) + Vec3::new(0.0, sp * radius, 0.0);
     let view = glam::camera::lh::view::look_at_mat4(cam, target, Vec3::Y);
-    let proj = glam::camera::lh::proj::directx::perspective(45.0_f32.to_radians(), w as f32 / h as f32, 0.3, FAR_PLANE);
+    let proj = glam::camera::lh::proj::directx::perspective(45.0_f32.to_radians(), w as f32 / h as f32, 0.3, DEFAULT_FAR_PLANE);
     let vp = proj * view;
     (
         Globals {
