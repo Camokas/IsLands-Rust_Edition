@@ -606,7 +606,7 @@ fn triangle_down(rgba: &mut [u8], w: usize, h: usize, r: Rect, color: [u8; 4]) {
 }
 
 /// Copies an icon of the UI atlas into `dst` with nearest-neighbour scaling (pixel art stays sharp).
-fn draw_icon(rgba: &mut [u8], w: usize, h: usize, icons: &IconAtlas, (ix, iy, iw, ih): (usize, usize, usize, usize), dst: Rect) {
+pub fn draw_icon(rgba: &mut [u8], w: usize, h: usize, icons: &IconAtlas, (ix, iy, iw, ih): (usize, usize, usize, usize), dst: Rect) {
     // Unity sprite rects count rows from the bottom of the atlas; the exported PNG counts from the top
     let top = icons.h - iy - ih;
     let (dw, dh) = (dst.w.max(1.0) as usize, dst.h.max(1.0) as usize);

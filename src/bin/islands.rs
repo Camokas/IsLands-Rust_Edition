@@ -15,6 +15,7 @@ use islands::chat_view;
 use islands::grass::{instances_for_chunk, load_grass_protos, GRASS_ATLAS_PNG, INSTANCE_FLOATS};
 use islands::menu::{self, Item, Menu, Screen};
 use islands::info::{self, InfoData};
+use islands::hud;
 use islands::cull::{aabb_visible, chunk_aabb, frustum_planes, region_aabb, visible_chunk_radius, DEFAULT_FAR_PLANE, MAX_ORBIT, REGION};
 use islands::stream::{self, WorkQueue};
 use islands::settings::{self, GameSettings};
@@ -78,6 +79,8 @@ struct Gfx {
     menu_gfx: Option<ChatGfx>,
     /// F1 info screen
     info_gfx: Option<ChatGfx>,
+    /// in-game HUD: hotbar and stat bars (drawn under the menus)
+    hud_gfx: Option<ChatGfx>,
 }
 
 
@@ -208,6 +211,8 @@ struct App {
     cursor: (f64, f64),
     /// category icons of the settings screen (UIAtlas)
     icons: Option<menu::IconAtlas>,
+    /// HUD atlas (GameUIAtlas): hotbar slot and stat bar cells
+    hud_atlas: Option<menu::IconAtlas>,
     /// F1 info screen state (`GameInfoScript`): shown or hidden, FPS samples
     info_open: bool,
     info_fps_now: i32,
@@ -253,6 +258,9 @@ impl App {
     fn new() -> Self {
         let settings = settings::load();
         let loaded_assets = Assets::locate().and_then(|d| Assets::load(&d));
+        let hud_atlas_loaded = loaded_assets
+            .as_ref()
+            .and_then(|a| a.texture_by_png("Art_Sprites_UI_Atlases_GameUIAtlas.png").and_then(|e| menu::IconAtlas::load(&a.texture_path(e))));
         let icons = loaded_assets
             .as_ref()
             .and_then(|a| a.texture_by_png("Art_Sprites_UI_Atlases_UIAtlas.png").and_then(|e| menu::IconAtlas::load(&a.texture_path(e))));
@@ -360,6 +368,7 @@ impl App {
             menu: Menu::default(),
             cursor: (0.0, 0.0),
             icons,
+            hud_atlas: hud_atlas_loaded,
             info_open: false,
             info_fps_now: 0,
             info_fps_avg: 0,
@@ -427,7 +436,8 @@ impl App {
         let chat = build_chat_gfx(&device, format);
         let menu_layer = build_chat_gfx(&device, format);
         let info_layer = build_chat_gfx(&device, format);
-        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas, tree, grass, chat: Some(chat), menu_gfx: Some(menu_layer), info_gfx: Some(info_layer) });
+        let hud_layer = build_chat_gfx(&device, format);
+        self.gfx = Some(Gfx { window, surface, device, queue, config, pipeline, bind_group, globals_buf, depth, sprite, char_atlas, tree, grass, chat: Some(chat), menu_gfx: Some(menu_layer), info_gfx: Some(info_layer), hud_gfx: Some(hud_layer) });
     }
 
     /// Chunks wanted around the player are queued nearest first. The queue is replaced whenever the player enters a new
@@ -620,6 +630,7 @@ impl App {
         self.prepare_chat(w, h);
         self.prepare_menu(w, h);
         self.prepare_info(w, h);
+        self.prepare_hud(w, h);
 
         let now = Instant::now();
         let dt = (now - self.last_frame).as_secs_f32();
@@ -794,6 +805,14 @@ impl App {
                     pass.set_pipeline(&cg.pipeline);
                     pass.set_bind_group(0, bg, &[]);
                     pass.set_vertex_buffer(0, cg.vb.slice(..));
+                    pass.draw(0..6, 0..1);
+                }
+            }
+            if let Some(hg) = &gfx.hud_gfx {
+                if let Some(bg) = &hg.bind_group {
+                    pass.set_pipeline(&hg.pipeline);
+                    pass.set_bind_group(0, bg, &[]);
+                    pass.set_vertex_buffer(0, hg.vb.slice(..));
                     pass.draw(0..6, 0..1);
                 }
             }
@@ -1015,6 +1034,53 @@ impl App {
             real: pos,
             chunk: (chunk[0], chunk[2]),
             biomes,
+        }
+    }
+
+    /// The HUD is static: it is rendered once per window size and canvas scale.
+    fn prepare_hud(&mut self, win_w: u32, win_h: u32) {
+        let k = win_w as f32 * self.settings.ui_scale / 1920.0;
+        let key = format!("{win_w}x{win_h}|{k}");
+        let Some(gfx) = self.gfx.as_mut() else { return };
+        let Some(hg) = gfx.hud_gfx.as_mut() else { return };
+        let Some(atlas) = self.hud_atlas.as_ref() else { return };
+        if key != hg.key {
+            hg.key = key;
+            hg.bind_group = None;
+            // full HP and hunger, no freezing: the values the original starts with; no items yet
+            let bmp = hud::build(atlas, win_w, win_h, k, 1.0, 1.0, 0.0, 0);
+            let size = wgpu::Extent3d { width: bmp.width, height: bmp.height, depth_or_array_layers: 1 };
+            let tex = gfx.device.create_texture(&wgpu::TextureDescriptor {
+                label: Some("hud"),
+                size,
+                mip_level_count: 1,
+                sample_count: 1,
+                dimension: wgpu::TextureDimension::D2,
+                format: wgpu::TextureFormat::Rgba8UnormSrgb,
+                usage: wgpu::TextureUsages::TEXTURE_BINDING | wgpu::TextureUsages::COPY_DST,
+                view_formats: &[],
+            });
+            gfx.queue.write_texture(
+                wgpu::TexelCopyTextureInfo { texture: &tex, mip_level: 0, origin: wgpu::Origin3d::ZERO, aspect: wgpu::TextureAspect::All },
+                &bmp.rgba,
+                wgpu::TexelCopyBufferLayout { offset: 0, bytes_per_row: Some(bmp.width * 4), rows_per_image: Some(bmp.height) },
+                size,
+            );
+            let view = tex.create_view(&wgpu::TextureViewDescriptor::default());
+            hg.bind_group = Some(gfx.device.create_bind_group(&wgpu::BindGroupDescriptor {
+                label: Some("hud bg"),
+                layout: &hg.bgl,
+                entries: &[
+                    wgpu::BindGroupEntry { binding: 0, resource: wgpu::BindingResource::TextureView(&view) },
+                    wgpu::BindGroupEntry { binding: 1, resource: wgpu::BindingResource::Sampler(&hg.sampler) },
+                ],
+            }));
+            hg.tex_w = win_w;
+            hg.tex_h = win_h;
+        }
+        if hg.bind_group.is_some() {
+            let quad = pixel_quad(win_w, win_h, 0.0, 0.0, win_w as f32, win_h as f32);
+            gfx.queue.write_buffer(&hg.vb, 0, bytemuck::cast_slice(&quad));
         }
     }
 

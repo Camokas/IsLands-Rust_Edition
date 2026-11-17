@@ -36,5 +36,6 @@ pub mod grass;
 pub mod settings;
 pub mod menu;
 pub mod info;
+pub mod hud;
 pub mod cull;
 pub mod stream;
