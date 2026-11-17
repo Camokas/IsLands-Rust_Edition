@@ -21,7 +21,12 @@ pub enum Category {
     Game,
     Sound,
     Controls,
+    /// Options only the Rust edition has
+    Rust,
 }
+
+/// The tabs in the order they are listed.
+pub const CATEGORIES: [Category; 4] = [Category::Game, Category::Sound, Category::Controls, Category::Rust];
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Item {
@@ -44,6 +49,8 @@ pub enum Item {
     UiScale,
     MusicPanel,
     Language,
+    /// Rust tab: draw distance typed as any number
+    DrawExt,
     TotalVol,
     UiVol,
     GameVol,
@@ -72,11 +79,13 @@ pub struct Menu {
     pub category: Category,
     pub drag: Option<Item>,
     pub editing: Option<String>,
+    /// which input field the text belongs to (UI scale or the Rust draw distance)
+    pub editing_item: Option<Item>,
 }
 
 impl Default for Menu {
     fn default() -> Self {
-        Menu { screen: None, category: Category::Game, drag: None, editing: None }
+        Menu { screen: None, category: Category::Game, drag: None, editing: None, editing_item: None }
     }
 }
 
@@ -90,6 +99,7 @@ impl Menu {
         self.screen = Some(Screen::Pause);
         self.drag = None;
         self.editing = None;
+        self.editing_item = None;
     }
 }
 
@@ -147,6 +157,7 @@ fn tab_rect(cat: Category, win_w: f32, k: f32) -> Rect {
         Category::Game => 477.5,
         Category::Sound => 587.5,
         Category::Controls => 697.5,
+        Category::Rust => 807.5,
     };
     Rect { x: left - 110.0 * k, y: y * k - 45.0 * k, w: 90.0 * k, h: 90.0 * k }
 }
@@ -199,6 +210,7 @@ fn rows(cat: Category, win_w: f32, k: f32) -> Vec<Row> {
             mk(Item::MusicVol, "Music volume", 277.5, 46.7, 270.0, sl(0.0, 100.0, 1.0), s_track(277.5), Some((s_count(277.5), true))),
         ],
         Category::Controls => Vec::new(),
+        Category::Rust => vec![mk(Item::DrawExt, "Custom Draw Distance", 105.0, 53.55, 397.0, Kind::Input, input(105.0), None)],
     }
 }
 
@@ -234,7 +246,7 @@ pub fn hit_items(menu: &Menu, s: &GameSettings, win_w: f32, win_h: f32) -> Vec<(
         Some(Screen::Pause) => pause_buttons(win_w, win_h, k).into_iter().map(|(i, _, r)| (i, r)).collect(),
         Some(Screen::Settings) => {
             let mut v: Vec<(Item, Rect)> = Vec::new();
-            for cat in [Category::Game, Category::Sound, Category::Controls] {
+            for cat in CATEGORIES {
                 v.push((Item::Tab(cat), tab_rect(cat, win_w, k)));
             }
             match menu.category {
@@ -364,6 +376,7 @@ fn icon_of(cat: Category) -> (usize, usize, usize, usize) {
         Category::Game => (22, 0, 11, 11),     // Gear_Icon
         Category::Sound => (11, 0, 11, 11),    // Sound_Icon
         Category::Controls => (33, 0, 11, 11), // Gamepad_Icon
+        Category::Rust => (0, 0, 11, 11),      // Console_Icon
     }
 }
 
@@ -424,11 +437,12 @@ pub fn build(menu: &Menu, s: &GameSettings, font: &Font, cache: &mut GlyphCache,
                 Category::Game => "Game Settings",
                 Category::Sound => "Sound Setttings",
                 Category::Controls => "Controls Settings",
+                Category::Rust => "Rust Settings",
             };
             text_centered(&mut rgba, w, h, font, cache, 85.7 * k, k, title, title_text, WHITE);
 
             // category tabs with their icons
-            for cat in [Category::Game, Category::Sound, Category::Controls] {
+            for cat in CATEGORIES {
                 let t = tab_rect(cat, wf, k);
                 round_rect(&mut rgba, w, h, t, 8.0 * k, [255, 255, 255, 230]);
                 if let Some(icons) = icons {
@@ -459,12 +473,22 @@ pub fn build(menu: &Menu, s: &GameSettings, font: &Font, cache: &mut GlyphCache,
                     // group headers: Graphics and UI on the Game tab, Volume on the Sound tab
                     let headers: &[(f32, &str)] = match cat {
                         Category::Game => &[(35.0, "Graphics"), (781.0, "UI")],
+                        Category::Rust => &[(35.0, "Rendering")],
                         _ => &[(35.0, "Volume")],
                     };
                     for (off, label) in headers {
                         let r = Rect { x: left, y: 95.7 * k + off * k - 35.0 * k, w: 920.0 * k, h: 70.0 * k };
                         fill(&mut rgba, w, h, r.x, r.y, r.x + r.w, r.y + r.h, [255, 255, 255, 180]);
                         text_centered(&mut rgba, w, h, font, cache, 65.0 * k, k, r, label, WHITE);
+                    }
+                    if cat == Category::Rust {
+                        // the cap on generation is explained where the number is typed
+                        let hint = "Any number. Chunks past the camera's far plane (about 70) are never visible,";
+                        let hint2 = "so values above that cost nothing extra.";
+                        for (i, line) in [hint, hint2].iter().enumerate() {
+                            let px = fit_px(font, cache, line, 28.0 * k, 900.0 * k, k);
+                            draw_text(&mut rgba, w, h, font, cache, px, left + 10.0 * k, 95.7 * k + (175.0 + 34.0 * i as f32) * k, line, WHITE);
+                        }
                     }
                     for row in rows(cat, wf, k) {
                         let label_px = fit_px(font, cache, row.label, row.font * k, row.label_w * k, k);
@@ -482,13 +506,15 @@ pub fn build(menu: &Menu, s: &GameSettings, font: &Font, cache: &mut GlyphCache,
                                 toggle_box(&mut rgba, w, h, row.control, on, k, font, cache);
                             }
                             Kind::Input => {
-                                let text = match &menu.editing {
-                                    Some(t) => t.clone(),
-                                    None => format_ui_scale(s.ui_scale),
+                                let editing = menu.editing.is_some() && menu.editing_item == Some(row.item);
+                                let text = match (&menu.editing, editing) {
+                                    (Some(t), true) => t.clone(),
+                                    _ if row.item == Item::DrawExt => s.draw_distance.to_string(),
+                                    _ => format_ui_scale(s.ui_scale),
                                 };
                                 let r = row.control;
                                 fill(&mut rgba, w, h, r.x, r.y, r.x + r.w, r.y + r.h, [255, 255, 255, 60]);
-                                let caret = if menu.editing.is_some() { "|" } else { "" };
+                                let caret = if editing { "|" } else { "" };
                                 text_centered(&mut rgba, w, h, font, cache, 50.0 * k, k, r, &format!("{text}{caret}"), WHITE);
                             }
                             Kind::Dropdown => {
@@ -638,6 +664,12 @@ mod tests {
     }
 
     #[test]
+    fn rust_tab_has_the_custom_draw_distance_field() {
+        let names: Vec<&str> = rows(Category::Rust, 1920.0, 0.8).iter().map(|r| r.label).collect();
+        assert_eq!(names, ["Custom Draw Distance"]);
+    }
+
+    #[test]
     fn controls_tab_lists_bindings_and_reset() {
         let v = settings_items(Category::Controls, &GameSettings::default());
         assert!(v.iter().any(|(i, _)| *i == Item::Reset));
@@ -647,7 +679,7 @@ mod tests {
     #[test]
     fn tabs_are_always_present() {
         let v = settings_items(Category::Sound, &GameSettings::default());
-        assert_eq!(v.iter().filter(|(i, _)| matches!(i, Item::Tab(_))).count(), 3);
+        assert_eq!(v.iter().filter(|(i, _)| matches!(i, Item::Tab(_))).count(), 4);
     }
 
     #[test]

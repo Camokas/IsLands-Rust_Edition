@@ -1,6 +1,17 @@
 //! Frustum culling of chunks, trees and grass. Only skips draw calls: what is drawn does not change.
 use crate::chunk::{DEPTH, HEIGHT, WIDTH};
 
+/// Far plane of the game camera (blocks).
+pub const FAR_PLANE: f32 = 1000.0;
+/// Farthest the camera orbits from the player (blocks).
+pub const MAX_ORBIT: f32 = 80.0;
+
+/// Chunk radius beyond which nothing can reach the screen: the far plane plus the camera's distance from the player.
+/// Chunks past it are never visible, so they are not generated however large the draw distance is.
+pub fn visible_chunk_radius() -> i32 {
+    ((FAR_PLANE + MAX_ORBIT) / WIDTH as f32).ceil() as i32 + 2
+}
+
 /// Side of a region in chunks (chunks are merged into one mesh per region).
 pub const REGION: i32 = 4;
 
@@ -80,6 +91,14 @@ mod tests {
         let planes = frustum_planes(test_vp());
         // 45 degree vertical FOV, 1:1 aspect: at z = 10 the half width is about 10
         assert!(!aabb_visible(&planes, [50.0, -1.0, 9.0], [52.0, 1.0, 11.0]));
+    }
+
+    #[test]
+    fn nothing_beyond_the_visible_radius_can_be_on_screen() {
+        // the nearest edge of the first chunk outside the radius is past the far plane even with the camera at full orbit
+        let r = visible_chunk_radius() as f32 * WIDTH as f32;
+        assert!(r - MAX_ORBIT - WIDTH as f32 * 2.0 >= FAR_PLANE - WIDTH as f32 * 2.0);
+        assert!(visible_chunk_radius() < 128);
     }
 
     #[test]

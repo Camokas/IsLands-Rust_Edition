@@ -62,7 +62,8 @@ impl Default for GameSettings {
 impl GameSettings {
     /// Clamps every value to the range of its control and rounds it the way the original does.
     pub fn normalize(&mut self) {
-        self.draw_distance = self.draw_distance.clamp(1, 64);
+        // the original slider ends at 64; the Rust tab accepts any number (nothing past ~70 chunks is visible anyway)
+        self.draw_distance = self.draw_distance.clamp(1, 1024);
         self.grass_draw_dist = ((self.grass_draw_dist.clamp(0.0, 1.0)) * 10.0).round() / 10.0;
         self.fps_limit = self.fps_limit.clamp(1, 1000);
         self.ui_scale = normalize_ui_scale(self.ui_scale);
@@ -148,10 +149,10 @@ mod tests {
 
     #[test]
     fn missing_fields_take_defaults_and_values_are_clamped() {
-        let mut s: GameSettings = serde_json::from_str(r#"{"DrawDistance": 500, "GrassDrawDist": 0.37, "UIScale": 5.0}"#).unwrap();
+        let mut s: GameSettings = serde_json::from_str(r#"{"DrawDistance": 5000, "GrassDrawDist": 0.37, "UIScale": 5.0}"#).unwrap();
         assert!(s.fullscreen);
         s.normalize();
-        assert_eq!(s.draw_distance, 64);
+        assert_eq!(s.draw_distance, 1024);
         assert_eq!(s.grass_draw_dist, 0.4);
         assert_eq!(s.ui_scale, 2.0);
     }
