@@ -3,10 +3,24 @@ struct Globals {
     cam_pos: vec4<f32>,
     fog: vec4<f32>,      // rgb = fog color (linear), a = density
     sun_dir: vec4<f32>,  // xyz = direction towards the sun, w = ambient
+    misc: vec4<f32>,     // x = clock (s)
 };
 
 @group(0) @binding(0) var<uniform> g: Globals;
 @group(0) @binding(1) var atlas: texture_2d<f32>;
+
+// Chunk appearance: terrain, trees and grass rise out of the mist when a chunk is fully generated.
+// The birth time comes from the CPU (BIRTH_STEP in islands.rs is 0.05 s).
+const APPEAR_SECONDS: f32 = 0.9;
+const APPEAR_RISE: f32 = 12.0;
+const APPEAR_HAZE: f32 = 0.92;
+
+// 1 at birth, easing to 0 (cubic ease-out): how far the chunk still has to rise and how misty it still is
+fn appear(birth: f32) -> f32 {
+    let a = clamp((g.misc.x - birth) / APPEAR_SECONDS, 0.0, 1.0);
+    let r = 1.0 - a;
+    return r * r * r;
+}
 
 struct VIn {
     @location(0) pos: vec3<f32>,
@@ -22,16 +36,23 @@ struct VOut {
     @location(1) @interpolate(flat) tile: vec2<f32>,
     @location(2) @interpolate(flat) face: f32,
     @location(3) world: vec3<f32>,
+    @location(4) haze: f32,
 };
 
 @vertex
 fn vs_main(v: VIn) -> VOut {
     var o: VOut;
-    o.clip = g.view_proj * vec4<f32>(v.pos, 1.0);
+    // the face index carries the birth step above its three low bits: face + 8 * step
+    let fi = i32(round(v.face));
+    let e = appear(f32(fi >> 3u) * 0.05);
+    var p = v.pos;
+    p.y = p.y - e * APPEAR_RISE;
+    o.clip = g.view_proj * vec4<f32>(p, 1.0);
     o.uv = v.uv;
     o.tile = v.tile;
-    o.face = v.face;
-    o.world = v.pos;
+    o.face = f32(fi & 7);
+    o.world = p;
+    o.haze = e;
     return o;
 }
 
@@ -65,5 +86,6 @@ fn fs_main(i: VOut) -> @location(0) vec4<f32> {
     let d = distance(i.world, g.cam_pos.xyz);
     let fog_amt = 1.0 - exp(-(d * g.fog.a) * (d * g.fog.a));
     col = mix(col, g.fog.rgb, clamp(fog_amt, 0.0, 1.0));
+    col = mix(col, g.fog.rgb, i.haze * APPEAR_HAZE);
     return vec4<f32>(col, 1.0);
 }

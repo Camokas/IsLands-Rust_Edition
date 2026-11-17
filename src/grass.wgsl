@@ -16,6 +16,19 @@ struct Globals {
 @group(0) @binding(0) var<uniform> g: Globals;
 @group(0) @binding(1) var tex: texture_2d<f32>;
 
+// Chunk appearance: terrain, trees and grass rise out of the mist when a chunk is fully generated.
+// The birth time comes from the CPU (BIRTH_STEP in islands.rs is 0.05 s).
+const APPEAR_SECONDS: f32 = 0.9;
+const APPEAR_RISE: f32 = 12.0;
+const APPEAR_HAZE: f32 = 0.92;
+
+// 1 at birth, easing to 0 (cubic ease-out): how far the chunk still has to rise and how misty it still is
+fn appear(birth: f32) -> f32 {
+    let a = clamp((g.misc.x - birth) / APPEAR_SECONDS, 0.0, 1.0);
+    let r = 1.0 - a;
+    return r * r * r;
+}
+
 struct VIn {
     @location(0) v: vec3<f32>,      // quad corner, -0.5..0.5
     @location(1) uv: vec2<f32>,     // quad uv, 0..1 (v = 0 at the bottom)
@@ -24,6 +37,7 @@ struct VIn {
     @location(4) c1: vec3<f32>,
     @location(5) c2: vec3<f32>,
     @location(6) rect: vec4<f32>,   // atlas rect: x, y (top row), w, h in pixels
+    @location(7) birth: f32,        // time the chunk appeared
 };
 
 struct VOut {
@@ -31,6 +45,7 @@ struct VOut {
     @location(0) uv: vec2<f32>,
     @location(1) world: vec3<f32>,
     @location(2) @interpolate(flat) rect: vec4<f32>,
+    @location(3) haze: f32,
 };
 
 @vertex
@@ -45,12 +60,15 @@ fn vs_main(a: VIn) -> VOut {
     let s = sin(th);
     let c = cos(th);
     let r = vec3<f32>(c * vs.x + s * vs.z, vs.y, c * vs.z - s * vs.x);
-    let world = a.o + a.c0 * r.x + a.c1 * r.y + a.c2 * r.z;
+    var world = a.o + a.c0 * r.x + a.c1 * r.y + a.c2 * r.z;
+    let e = appear(a.birth);
+    world.y = world.y - e * APPEAR_RISE;
     var o: VOut;
     o.clip = g.view_proj * vec4<f32>(world, 1.0);
     o.uv = a.uv;
     o.world = world;
     o.rect = a.rect;
+    o.haze = e;
     return o;
 }
 
@@ -118,5 +136,6 @@ fn fs_grass(i: VOut) -> @location(0) vec4<f32> {
     if (texel.a < 0.5) {
         discard;
     }
-    return fog(texel.rgb, i.world);
+    let c = fog(texel.rgb, i.world);
+    return vec4<f32>(mix(c.rgb, g.fog.rgb, i.haze * APPEAR_HAZE), 1.0);
 }

@@ -53,7 +53,7 @@ impl GlyphCache {
         self.glyphs.entry((c, (px * 100.0) as u32)).or_insert_with(|| font.rasterize(c, px))
     }
 
-    fn advance(&mut self, font: &Font, text: &str, px: f32) -> f32 {
+    pub fn advance(&mut self, font: &Font, text: &str, px: f32) -> f32 {
         text.chars().map(|c| self.get(font, c, px).0.advance_width).sum()
     }
 }
@@ -107,7 +107,7 @@ fn over(dst: &mut [u8], i: usize, src: [u8; 4]) {
     dst[i + 3] = (oa * 255.0).round().clamp(0.0, 255.0) as u8;
 }
 
-fn fill(dst: &mut [u8], bw: usize, bh: usize, x0: f32, y0: f32, x1: f32, y1: f32, color: [u8; 4]) {
+pub fn fill(dst: &mut [u8], bw: usize, bh: usize, x0: f32, y0: f32, x1: f32, y1: f32, color: [u8; 4]) {
     let (x0, y0) = (x0.max(0.0) as usize, y0.max(0.0) as usize);
     let (x1, y1) = ((x1.ceil() as usize).min(bw), (y1.ceil() as usize).min(bh));
     for y in y0..y1 {
@@ -119,7 +119,7 @@ fn fill(dst: &mut [u8], bw: usize, bh: usize, x0: f32, y0: f32, x1: f32, y1: f32
 
 /// Draws `text` with its top-left at (x, top) in bitmap pixels; returns nothing (clipped to the bitmap).
 #[allow(clippy::too_many_arguments)]
-fn draw_text(
+pub fn draw_text(
     dst: &mut [u8],
     bw: usize,
     bh: usize,
