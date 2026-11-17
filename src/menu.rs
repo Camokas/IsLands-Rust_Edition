@@ -630,7 +630,7 @@ pub fn draw_icon(rgba: &mut [u8], w: usize, h: usize, icons: &IconAtlas, (ix, iy
 }
 
 /// Filled rectangle with rounded corners of radius `rad`.
-fn round_rect(rgba: &mut [u8], w: usize, h: usize, r: Rect, rad: f32, color: [u8; 4]) {
+pub fn round_rect(rgba: &mut [u8], w: usize, h: usize, r: Rect, rad: f32, color: [u8; 4]) {
     let (x0, y0, x1, y1) = (r.x.max(0.0) as usize, r.y.max(0.0) as usize, (r.x + r.w).ceil().min(w as f32) as usize, (r.y + r.h).ceil().min(h as f32) as usize);
     for y in y0..y1 {
         for x in x0..x1 {
